@@ -8,11 +8,11 @@ LOGO = re.sub(r'<\?xml[^>]*>', '', LOGO)
 LOGO_URI = 'data:image/svg+xml;base64,' + base64.b64encode((HERE / 'logo.svg').read_bytes()).decode()
 
 T = {
- 'es': dict(title='Manual de usuario y configuración', sub='Portal en línea · Mociones y citas · Lecciones de la firma · CaseReady Local',
-            ver='Versión del portal v12 · 7 de diciembre de 2026', toc='Contenido', note='Apoyo documental, no asesoría legal. Toda conclusión requiere revisión del profesional autorizado.',
+ 'es': dict(title='Manual de usuario y configuración', sub='Portal en línea · Formularios y reglas USCIS · Mociones y citas · Lecciones · CaseReady Local',
+            ver='Versión del portal v13.5 · 8 de diciembre de 2026', toc='Contenido', note='Apoyo documental, no asesoría legal. Toda conclusión requiere revisión del profesional autorizado.',
             pg='Página', file='CaseReady - Manual de usuario (ES) - con marca.pdf'),
- 'en': dict(title='User & Setup Guide', sub='Online portal · Motions and citations · Firm lessons · CaseReady Local',
-            ver='Portal version v12 · December 7, 2026', toc='Contents', note='Document support, not legal advice. Every conclusion requires review by an authorized professional.',
+ 'en': dict(title='User & Setup Guide', sub='Online portal · USCIS forms and rules · Motions and citations · Lessons · CaseReady Local',
+            ver='Portal version v13.5 · December 8, 2026', toc='Contents', note='Document support, not legal advice. Every conclusion requires review by an authorized professional.',
             pg='Page', file='CaseReady - User Guide (EN) - branded.pdf'),
 }
 

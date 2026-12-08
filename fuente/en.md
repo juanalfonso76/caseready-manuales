@@ -74,12 +74,27 @@ Documents are loaded as a **batch** for the case. Text extraction and OCR run on
 
 The form check places the **form** (the filled-in form, for example the I-589) side by side with the identity documents (passport, I-94, I-220A, certificates). The first extraction uses local rules, without AI.
 
-1. Open **Form check**. CaseReady suggests the form (the document with the most typed data, or with I-589, I-485, I-130, I-765 or N-400 in its name) and detects the form type.
+1. Open **Form check**. CaseReady suggests the form (the document with the most typed data, or with the form number in its name) and detects the form type.
 2. Read the hint under the form. If it says the document **"has little typed data"**, you picked a document that is not the filled-in form: change it.
 3. Confirm the documents selected for comparison (the rest of the batch comes selected) and click **Check**.
 4. Review each row. Every value shows its page and source sentence.
 
 [[IMG cotejo.png|An I-589 checked against a passport (test data).]]
+
+**Supported forms**
+
+| Form | What it compares |
+| --- | --- |
+| I-589 · Asylum | Name, date and country of birth, A-number, passport, I-94 and last entry |
+| I-485 · Adjustment of status | Identity, A-number, passport and I-94 |
+| I-130 · Petition for alien relative | Petitioner and beneficiary data |
+| I-130A · Spouse beneficiary | Identity, address and the parents (Parent 1 and Parent 2) against the birth certificate, whether the mother or the father comes first |
+| I-864 · Affidavit of support | Sponsor and sponsored immigrant data |
+| I-864A · Household member contract | Household member and sponsored immigrant data |
+| I-131 · Travel document | Identity, A-number, receipt, nationality and I-94 |
+| I-693 · Medical exam | Identity, A-number and U.S. address |
+| I-765 · Employment authorization | Identity, A-number, receipt and I-94 |
+| N-400 · Naturalization | Identity, A-number and residence data |
 
 | Stamp | Meaning | What to do |
 | --- | --- | --- |
@@ -97,7 +112,33 @@ The form check places the **form** (the filled-in form, for example the I-589) s
 
 **Pre-filing review**
 
-Below the check is a checklist: empty required fields, expired or expiring passport, form edition and fee according to saved rules, signatures and manual confirmations. Resolve the high alerts and tick the confirmations before filing.
+Below the check is a checklist: empty required fields, expired or expiring passport, form edition and fee according to saved rules, missing evidence, signatures and manual confirmations. Resolve the high alerts and tick the confirmations before filing.
+
+**Filing rules**
+
+Each form stores its accepted editions, current fee, the official USCIS page they come from and the date they were verified. The review warns **"Filing rules not configured"** if they are missing, **"out of date"** if they are older than 30 days, and raises a high alert if the form uses an edition that is not on the list. Always confirm the form's page on uscis.gov before filing.
+
+| Form | Accepted editions | Fee (G-1055, verified December 8, 2026) |
+| --- | --- | --- |
+| I-130 | 04/01/24 | $675 paper / $625 online |
+| I-130A | 04/01/24 | No separate fee; filed with the I-130 |
+| I-131 | 04/22/26 (01/20/25 only until 12/20/2026) | Advance parole: $630 paper; $580 online with a pending I-485 |
+| I-485 | 09/18/26 | $1,440 paper / $1,390 online; under 14 with a parent $950 / $900 |
+| I-589 | — | $100 + annual asylum fee while the case is pending |
+| I-693 | 01/20/25 (03/09/23 only if the doctor signed by 07/02/2025) | $0 to USCIS; the civil surgeon charges separately |
+| I-765 | 08/21/25 (09/15/26 not accepted) | $520 paper / $470 online; initial asylum (c)(8) $0 + $570 additional |
+| I-864 and I-864A | 08/24/26 | $0 to USCIS |
+| N-400 | 01/20/25 | $760 paper / $710 online; reduced $380 paper only |
+
+**Form-specific alerts**
+
+| Form | Alert | Level |
+| --- | --- | --- |
+| I-131 | Advance parole: since *Matter of Delcarmen-Lara* (BIA 2026), leaving on an I-512L counts as a departure for the 3- or 10-year bar; the attorney assesses it | High |
+| I-485 | New mailing addresses since 12/1/2026 (grace period for postmarks through 1/4/2027); the I-765 and I-131 pay separate fees | Medium / Info |
+| I-693 | Must be in the same package as the I-485; civil surgeon's sealed envelope (online: keep the original and envelope); 03/09/23 edition depends on the signature date | High / Medium |
+| I-765 | 09/15/26 edition not accepted; asylum (c)(8): 150 days of pending I-589 and a separate $570 additional fee; new addresses | High / Medium |
+| N-400 | Part 10 and fee (full, reduced or waiver); reduced fee and waiver paper only; may file 90 days before meeting the residence requirement | Medium / Info |
 
 **Fillable I-589:** when the PDF's fields have generic names, CaseReady reads the current address, last entry date, I-94 and passport number by their position. Check these values against their quotation.
 
@@ -258,6 +299,8 @@ Automatic phases cannot be marked by hand, so no one skips the preparer or attor
 ## 8. CaseReady Local (Mac)
 
 CaseReady Local keeps cases and text on the Mac. It opens as the **CaseReady Local** app and runs in the browser at http://127.0.0.1:3217.
+
+**Included rules:** Local comes with the verified filing rules preloaded (chapter 4). To change one, use **Edit** in the **Filing rules** table; your change is kept when the app updates.
 
 **Updating the app**
 

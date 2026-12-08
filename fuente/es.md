@@ -74,12 +74,27 @@ Los documentos se cargan como un **lote** del expediente. La extracción de text
 
 El cotejo pone lado a lado los datos de la **planilla** (el formulario llenado, por ejemplo el I-589) y los de los documentos de identidad (pasaporte, I-94, I-220A, actas). La extracción inicial usa reglas locales, sin IA.
 
-1. Abre **Cotejo de formulario**. CaseReady propone la planilla (el documento con más datos escritos o con I-589, I-485, I-130, I-765 o N-400 en el nombre) y detecta el tipo de formulario.
+1. Abre **Cotejo de formulario**. CaseReady propone la planilla (el documento con más datos escritos o con el número del formulario en el nombre) y detecta el tipo de formulario.
 2. Revisa la línea de ayuda bajo la planilla. Si dice **«tiene pocos datos escritos»**, elegiste un documento que no es el formulario llenado: cámbialo.
 3. Confirma los documentos marcados para comparar (los demás del lote vienen marcados) y pulsa **Cotejar**.
 4. Revisa cada fila. Cada valor muestra la página y la frase de origen.
 
 [[IMG cotejo.png|Cotejo de un I-589 con el pasaporte (datos de prueba).]]
+
+**Formularios que reconoce**
+
+| Formulario | Qué compara |
+| --- | --- |
+| I-589 · Asilo | Nombre, fecha y país de nacimiento, número A, pasaporte, I-94 y última entrada |
+| I-485 · Ajuste de estatus | Identidad, número A, pasaporte e I-94 |
+| I-130 · Petición de familiar | Datos del peticionario y del beneficiario |
+| I-130A · Cónyuge beneficiario | Identidad, dirección y los padres (Parent 1 y Parent 2) contra el acta de nacimiento, sin importar si la madre o el padre va primero |
+| I-864 · Declaración de patrocinio | Datos del patrocinador y del inmigrante patrocinado |
+| I-864A · Miembro del hogar | Datos del miembro del hogar y del inmigrante patrocinado |
+| I-131 · Documento de viaje | Identidad, número A, recibo, nacionalidad e I-94 |
+| I-693 · Examen médico | Identidad, número A y dirección en EE. UU. |
+| I-765 · Permiso de trabajo | Identidad, número A, recibo e I-94 |
+| N-400 · Naturalización | Identidad, número A y datos de residencia |
 
 | Sello | Significado | Qué hacer |
 | --- | --- | --- |
@@ -97,7 +112,33 @@ El cotejo pone lado a lado los datos de la **planilla** (el formulario llenado, 
 
 **Revisión previa a la presentación**
 
-Bajo el cotejo aparece una lista de control: campos obligatorios vacíos, pasaporte vencido o por vencer, edición del formulario y tasa según las reglas guardadas, firmas y confirmaciones manuales. Resuelve las alertas altas y marca las confirmaciones antes de presentar.
+Bajo el cotejo aparece una lista de control: campos obligatorios vacíos, pasaporte vencido o por vencer, edición del formulario y tasa según las reglas guardadas, pruebas que faltan, firmas y confirmaciones manuales. Resuelve las alertas altas y marca las confirmaciones antes de presentar.
+
+**Reglas de presentación**
+
+Cada formulario guarda sus ediciones aceptadas, la tasa vigente, la página oficial de USCIS de donde salen y la fecha en que se verificaron. La revisión avisa **«Reglas de presentación sin configurar»** si faltan, **«desactualizadas»** si tienen más de 30 días y da una alerta alta si la planilla usa una edición que no está en la lista. Antes de presentar, confirma siempre la página del formulario en uscis.gov.
+
+| Formulario | Ediciones aceptadas | Tasa (G-1055, verificada el 8 de diciembre de 2026) |
+| --- | --- | --- |
+| I-130 | 04/01/24 | $675 en papel / $625 en línea |
+| I-130A | 04/01/24 | Sin tasa propia; va con el I-130 |
+| I-131 | 04/22/26 (la 01/20/25 solo hasta el 20/12/2026) | Permiso de viaje: $630 en papel; $580 en línea con I-485 pendiente |
+| I-485 | 09/18/26 | $1,440 en papel / $1,390 en línea; menor de 14 con un padre $950 / $900 |
+| I-589 | — | $100 + tasa anual de asilo si el caso sigue pendiente |
+| I-693 | 01/20/25 (la 03/09/23 solo si el médico firmó hasta el 2/7/2025) | $0 a USCIS; el cirujano civil cobra aparte |
+| I-765 | 08/21/25 (la 09/15/26 no se acepta) | $520 en papel / $470 en línea; asilo (c)(8) inicial $0 + $570 adicional |
+| I-864 e I-864A | 08/24/26 | $0 ante USCIS |
+| N-400 | 01/20/25 | $760 en papel / $710 en línea; reducida $380 solo en papel |
+
+**Alertas propias de cada formulario**
+
+| Formulario | Alerta | Nivel |
+| --- | --- | --- |
+| I-131 | Permiso de viaje: desde *Matter of Delcarmen-Lara* (BIA 2026) salir con un I-512L cuenta como salida para la inadmisibilidad de 3 o 10 años; lo valora el abogado | Alta |
+| I-485 | Direcciones de envío nuevas desde el 1/12/2026 (plazo de gracia con matasellos hasta el 4/1/2027); el I-765 y el I-131 pagan aparte | Media / Info |
+| I-693 | Debe ir en el mismo paquete que el I-485; sobre sellado del cirujano civil (en línea: guardar original y sobre); edición 03/09/23 según la fecha de firma | Alta / Media |
+| I-765 | Edición 09/15/26 no aceptada; asilo (c)(8): 150 días de I-589 pendiente y tarifa adicional de $570 en pago separado; direcciones nuevas | Alta / Media |
+| N-400 | Parte 10 y tarifa (completa, reducida o exención); la reducción y la exención solo en papel; se puede presentar 90 días antes de cumplir la residencia | Media / Info |
 
 **I-589 rellenable:** cuando el PDF tiene campos con nombres genéricos, CaseReady lee por su posición la dirección actual, la fecha de la última entrada, el I-94 y el número de pasaporte. Revisa estos valores con su cita.
 
@@ -256,6 +297,8 @@ Las fases automáticas no se pueden marcar a mano: así nadie se salta la revisi
 ## 8. CaseReady Local (Mac)
 
 CaseReady Local guarda los expedientes y el texto en la Mac. Se abre como la app **CaseReady Local** y funciona en el navegador en http://127.0.0.1:3217.
+
+**Reglas incluidas:** Local trae precargadas las reglas de presentación verificadas (capítulo 4). Para cambiar una, usa **Editar** en la tabla **Reglas de presentación**; tu cambio se conserva al actualizar la app.
 
 **Actualizar la app**
 
