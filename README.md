@@ -21,3 +21,13 @@ Repositorio con todas las ediciones del manual de usuario de CaseReady by formsp
 Para ver una edición anterior: `git checkout manual-v12` (y `git checkout main` para volver).
 
 Todas las capturas usan datos ficticios.
+
+## Historial de git
+
+El historial completo (con las etiquetas `manual-v12` y `manual-v13.5`) está en `historial.gitbundle`. Para convertir esta carpeta en un repositorio de git, abre Terminal en ella y ejecuta:
+
+```
+git clone historial.gitbundle repo
+```
+
+Eso crea la carpeta `repo` con todo el historial. Si quieres, también se puede subir a un repositorio privado de GitHub.
