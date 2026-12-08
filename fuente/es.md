@@ -1,0 +1,346 @@
+## 1. Qué es CaseReady
+
+CaseReady by formspreparer.com organiza los documentos de un expediente de inmigración, compara los formularios con los documentos de identidad y prepara un borrador de revisión con citas literales. No da asesoría legal: todo informe es un borrador hasta que una persona lo revisa y lo aprueba.
+
+Hay dos ediciones con la misma imagen (barra lateral oscura, acentos dorados y el logotipo CaseReady):
+
+| Edición | Dónde corre | Para quién | IA disponible |
+| --- | --- | --- | --- |
+| Portal en línea | formspreparer.com/caseready | Administradores, preparadores, revisores y clientes | Claude (Anthropic), solo con autorización |
+| CaseReady Local | La Mac del preparador (http://127.0.0.1:3217) | Uso personal del preparador | Ollama en la Mac, o Claude, Gemini o ChatGPT con el botón IA |
+
+**Principios que aplican en todo el manual**
+
+- **Privacidad:** el texto de los documentos solo sale de la computadora o del servidor cuando autorizas una IA externa en cada análisis.
+- **Citas literales:** cada dato y cada observación muestra la página y la frase de donde sale.
+- **Revisión humana:** la IA sugiere; tú decides. Ningún informe se entrega al cliente sin tu revisión.
+- **Sin recortes silenciosos:** si un lote supera los límites, CaseReady lo rechaza y te lo dice; nunca corta texto sin avisar.
+
+## 2. Primeros pasos en el portal en línea
+
+Entra en **formspreparer.com/caseready** con tu cuenta de Google autorizada. El portal reconoce tu rol y muestra solo lo que te corresponde.
+
+| Rol | Qué ve y qué puede hacer |
+| --- | --- |
+| Administrador | Todos los expedientes, documentos, análisis, cotejo, revisión y entrega, revisores y administración general |
+| Preparador / abogado | Ve solo sus expedientes en «Mis expedientes»; el preparador avanza fases y ambos registran su revisión |
+| Cliente | Su propio expediente: estado de sus documentos e informe final cuando se entrega |
+
+**Pantalla principal**
+
+- **Barra lateral:** Expedientes, Documentos y Drive, Análisis, Cotejo de formulario, Revisión y entrega, Configuración, Revisores y Administración general.
+- **Cabecera:** el selector de idioma **ES / EN** cambia la interfaz y el idioma de los nuevos análisis; no traduce informes ya guardados.
+- **Indicadores:** expedientes, entregas pendientes, informes disponibles y documentos aprobados.
+- **Expediente activo:** el recuadro dorado indica con qué expediente trabajas. Usa **Cambiar expediente** antes de cargar documentos de otro cliente.
+
+[[IMG portal.png|Pantalla principal del portal (datos de prueba).]]
+
+**Abrir un expediente**
+
+1. Ve a **Expedientes**. Cada contratación pagada aparece con su código (por ejemplo, CR-E3FE1BF9) y el correo del cliente.
+2. Pulsa **Abrir documentos y análisis**.
+3. Comprueba en la parte superior que la contratación seleccionada es la correcta.
+
+## 3. Documentos y Drive
+
+Los documentos se cargan como un **lote** del expediente. La extracción de texto y el OCR se hacen en el servidor, sin IA; el archivo original temporal se elimina tras la lectura.
+
+1. En **Documentos y Drive**, pulsa **Nuevo lote de documentos reales**.
+2. Carga PDF, PNG o JPEG con **Cargar PDF, PNG o JPEG**, o impórtalos desde la **carpeta privada del expediente** en Google Drive.
+3. Revisa el texto de cada página. Las páginas marcadas **OCR: cotejo obligatorio** vienen de una imagen: compáralas con el original.
+4. Para cada documento elige **Aprobar**, **Marcar con observación** (con nota) o déjalo pendiente. El cliente ve este estado en su portal.
+
+| Límite por lote | Valor |
+| --- | --- |
+| Archivos | 12 |
+| Tamaño por archivo | 16 MB |
+| Páginas por PDF | 20 |
+| Páginas por análisis | 60 |
+| Texto por análisis | 160 KB |
+| Análisis por contratación | 3 |
+
+**PDF rellenables:** CaseReady lee también los valores escritos en los campos del formulario (por ejemplo, el número A del I-589). Aparecen al final de la página bajo «Datos escritos en los campos del formulario».
+
+**Duplicados**
+
+- Al cargar un archivo que ya está en el lote, aparece un aviso: **copia exacta** o **versión parecida en un X %**.
+- La tarjeta **Duplicados detectados** lista cada par. En una copia exacta, **Quitar D3 (copia)** deja solo el original; en una versión parecida puedes quitar cualquiera de las dos.
+- También señala **entradas repetidas en formularios**: el mismo valor en campos numerados, como «Child 1» y «Child 2».
+- Quitar un documento solo lo saca del lote; el archivo original no se toca.
+
+[[IMG duplicados.png|Tarjeta «Duplicados detectados» (datos de prueba).]]
+
+## 4. Cotejo de formulario
+
+El cotejo pone lado a lado los datos de la **planilla** (el formulario llenado, por ejemplo el I-589) y los de los documentos de identidad (pasaporte, I-94, I-220A, actas). La extracción inicial usa reglas locales, sin IA.
+
+1. Abre **Cotejo de formulario**. CaseReady propone la planilla (el documento con más datos escritos o con I-589, I-485, I-130, I-765 o N-400 en el nombre) y detecta el tipo de formulario.
+2. Revisa la línea de ayuda bajo la planilla. Si dice **«tiene pocos datos escritos»**, elegiste un documento que no es el formulario llenado: cámbialo.
+3. Confirma los documentos marcados para comparar (los demás del lote vienen marcados) y pulsa **Cotejar**.
+4. Revisa cada fila. Cada valor muestra la página y la frase de origen.
+
+[[IMG cotejo.png|Cotejo de un I-589 con el pasaporte (datos de prueba).]]
+
+| Sello | Significado | Qué hacer |
+| --- | --- | --- |
+| Coincide (verde) | El dato es igual en la planilla y el documento, aceptando formatos distintos de fecha, nombres incompletos o países como gentilicio | Nada |
+| No coincide (rojo) | Los valores son distintos | Corrige la planilla o anota la discrepancia |
+| Pendiente (ámbar) | Falta el dato en algún lado | Complétalo a mano o con la IA |
+
+**Acciones del cotejo**
+
+- **Editar un valor** y **Guardar cambios**: queda marcado como manual.
+- **Completar vacíos con IA** (requiere autorización): solo acepta valores que aparecen literalmente en la página.
+- **Revisar datos con IA:** da una opinión por fila (Coincide, No coincide, Dudoso). No cambia valores ni sellos.
+- **Añadir discrepancias al borrador:** pasa las filas en rojo al informe de revisión.
+- **Exportar CSV** (edición local) para abrirlo en Excel.
+
+**Revisión previa a la presentación**
+
+Bajo el cotejo aparece una lista de control: campos obligatorios vacíos, pasaporte vencido o por vencer, edición del formulario y tasa según las reglas guardadas, firmas y confirmaciones manuales. Resuelve las alertas altas y marca las confirmaciones antes de presentar.
+
+**I-589 rellenable:** cuando el PDF tiene campos con nombres genéricos, CaseReady lee por su posición la dirección actual, la fecha de la última entrada, el I-94 y el número de pasaporte. Revisa estos valores con su cita.
+
+## 5. Mociones y control de citas
+
+La pestaña **Mociones y citas** revisa escritos legales del expediente: mociones ante la corte de inmigración o la BIA, declaraciones suplementarias, cartas y otros escritos. Comprueba que las normas citadas existan y digan lo que el escrito afirma, y en una moción revisa además la forma, el contenido mínimo y el plazo. No valora el fondo ni la estrategia: eso corresponde al abogado responsable.
+
+1. Carga el escrito en el lote de documentos (PDF o imagen), como cualquier otro documento.
+2. Abre **Mociones y citas** y elige el **Documento**. CaseReady propone el que tenga «moción», «motion» o «suplementaria» en el nombre.
+3. Elige el **Tipo de revisión**: **Moción** (forma, plazo y citas) o **Solo citas** (declaración suplementaria, escrito o carta).
+4. En una moción, elige el **Tipo de moción** y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final).
+5. Pulsa **Revisar citas y moción**. El resultado queda guardado en **Revisiones guardadas** y se puede eliminar.
+
+**Control de citas con eCFR**
+
+Para cada reglamento citado (8 C.F.R. y otros títulos del C.F.R.), CaseReady consulta eCFR (ecfr.gov) y muestra el encabezado vigente de la sección y un enlace **Ver en eCFR**. Solo se envía a eCFR el número de la norma; el texto del escrito no sale del servidor ni de la Mac.
+
+| Estado | Significado | Qué hacer |
+| --- | --- | --- |
+| Verificada en eCFR (verde) | La sección existe y está vigente; el párrafo y, si se citó textualmente, el texto aparecen en la versión vigente | Nada |
+| Párrafo no encontrado (rojo) | La sección existe, pero no tiene el párrafo citado, por ejemplo (b)(9) | Corrige el párrafo en el escrito |
+| Texto citado no coincide (rojo) | Las palabras entre comillas no aparecen en la sección vigente | Copia el texto exacto desde eCFR |
+| No existe en eCFR / Sección derogada (rojo) | La norma no existe o ya no está vigente | Revisa la cita con el abogado |
+| Verificar en fuente oficial (ámbar) | Estatutos (INA, 8 U.S.C.) y jurisprudencia (Matter of…, casos federales): eCFR no los cubre | Verifícalos en la fuente oficial y su historial posterior |
+| Sin verificar (ámbar) | eCFR no respondió | Repite la revisión más tarde |
+
+[[IMG mociones-citas.png|Citas de una moción de prueba: dos verificadas, una con párrafo inexistente y tres para verificación manual.]]
+
+**Revisión de mociones**
+
+Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, reabrir y reconsiderar ante la BIA, aplazamiento (continuance), cambio de sede (venue) y otra moción.
+
+- **Plazo:** CaseReady calcula el vencimiento con la regla de cada tipo (por ejemplo, 90 días para reabrir y 30 para reconsiderar ante la corte, según 8 C.F.R. § 1003.23(b)(1)) y lo marca **A tiempo**, **Urgente** (7 días o menos) o **Vencido**. Son días naturales desde la fecha indicada: puede haber excepciones o reglas especiales, que confirma el abogado.
+- **Contenido mínimo:** por ejemplo, hechos nuevos y pruebas en una moción para reabrir, o errores de hecho o de derecho con autoridad pertinente en una moción para reconsiderar.
+- **Forma:** número A, título, portada, orden propuesta (corte de inmigración), certificado de notificación y firma. La comparecencia del abogado (EOIR-28 / EOIR-27) y la tasa o la exención quedan como **Verificar en fuente oficial** si no aparecen en el escrito.
+- **Anexos mencionados:** lista los «Exhibit», «Tab» o «Anexo» citados para que compruebes que estén adjuntos.
+- **Normas de esta revisión:** las reglas en las que se basa la revisión también se verifican en eCFR cada vez, con su encabezado vigente.
+
+[[IMG mociones-plazo.png|Plazo de una moción para reabrir de prueba: 90 días desde la orden final, calculado y marcado «A tiempo».]]
+
+En el portal en línea, la pestaña la usa el administrador. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
+
+## 6. Lecciones de la firma
+
+CaseReady aprende de las correcciones del equipo sin reentrenar ningún modelo. Cada vez que alguien corrige un valor del cotejo, aprueba u observa un documento, corrobora información o arregla una cita, CaseReady guarda una **señal** anonimizada (sin nombres, fechas, números A, recibos ni direcciones) durante 12 meses. Con esas señales escribes **lecciones**: reglas cortas que CaseReady aplica en adelante, solo cuando están aprobadas.
+
+**Tipos de lección**
+
+| Tipo | Qué hace | Dónde se aplica |
+| --- | --- | --- |
+| Etiqueta alternativa de un campo | Enseña al cotejo otra forma en que aparece un campo en los documentos, por ejemplo «Arribo al país» para la fecha de entrada. Es una regla fija: no usa IA | Cotejo de formulario |
+| Instrucción para la IA | Añade una regla a las indicaciones de la IA, por ejemplo qué dirección tomar del I-589. Se usan como máximo las 10 aprobadas más recientes de cada módulo | Cotejo de formulario (llenado con IA) y revisión previa a la presentación |
+
+**Crear una lección**
+
+1. Abre **Configuración** y elige la subpestaña **Lecciones**. No hace falta seleccionar un expediente.
+2. Elige el **Módulo**, el **Tipo**, el **Formulario** (o «Todos») y, si aplica, el **Campo**. Una etiqueta alternativa necesita el campo y la etiqueta tal como aparece en el documento (3 caracteres o más).
+3. Escribe la regla. Si quieres, añade un ejemplo de **antes** y **después**: se anonimiza al guardarse.
+4. Pulsa **Proponer lección**. Queda como **Propuesta** y todavía no se aplica.
+
+Atajo: en **Señales recientes**, el botón **Crear lección** abre el formulario con el formulario, el campo y el ejemplo de esa corrección ya puestos; solo falta escribir la regla.
+
+**Aprobar, editar y retirar**
+
+- **Aprobar** activa la lección desde ese momento. En el portal en línea solo puede aprobar el propietario (info@preparadordeformularios.com); otro administrador puede proponer, pero no aprobar. En CaseReady Local apruebas tú.
+- **Editar** una lección aprobada la devuelve a **Propuesta** con una versión nueva (v2, v3…): hay que aprobarla otra vez.
+- **Retirar** deja de aplicarla sin borrarla. **Borrar** solo está disponible para lecciones propuestas.
+- Cada lección muestra cuántas veces se ha usado («usada N veces»).
+
+[[IMG lecciones.png|Lecciones de prueba: una etiqueta alternativa propuesta y una instrucción aprobada, con los botones para compartir con Local.]]
+
+**Compartir con CaseReady Local**
+
+Las lecciones se comparten entre el portal en línea y CaseReady Local con un archivo:
+
+1. En la edición de origen, pulsa **Exportar lecciones**. Se descarga un archivo JSON con las lecciones aprobadas y retiradas (las propuestas no se exportan).
+2. En la otra edición, pulsa **Importar lecciones** y elige ese archivo. CaseReady indica cuántas lecciones son nuevas, cuántas se actualizaron y cuántas no cambiaron.
+3. Una lección solo se actualiza si llega una versión más nueva; una retirada en el origen también queda retirada en el destino.
+
+En el portal en línea, exportar e importar es solo para el propietario. Las señales nunca se exportan: se quedan en el servidor o en la Mac donde se generaron.
+
+**Qué no hace todavía:** el análisis general con IA (cronología y observaciones) no usa las lecciones. La pestaña está solo en la administración: clientes y revisores no la ven.
+
+## 7. Análisis, corroboración, revisión y entrega
+
+El análisis lee todo el lote y genera un borrador: resumen, clasificación de documentos, cronología (de lo más antiguo a lo más reciente) y observaciones, cada una con su cita.
+
+1. En **Análisis**, elige el idioma de salida con **ES / EN**.
+2. Marca que revisaste el texto extraído y autoriza el uso de la IA. Sin esa autorización no se envía nada.
+3. Pulsa **Analizar documentos**. La barra de progreso muestra el avance.
+4. Revisa el borrador. Las observaciones sin cita literal se descartan solas.
+
+**Corroborar información:** marca cada dato del borrador como confirmado, corregido o pendiente, con nota. Las citas prueban lo que dice un documento, no que el hecho sea cierto.
+
+**Revisión y entrega**
+
+- Registra la revisión del preparador y, para cerrar el expediente, la revisión de un abogado.
+- Genera la vista del informe para el cliente. Los modelos de IA no aparecen en el informe del cliente.
+- Entrega el informe: el cliente lo ve en su portal junto al estado de sus documentos.
+
+**Revisores:** el administrador da acceso a revisores por correo y les asigna expedientes. Cada revisor ve solo lo asignado.
+
+**Portal del cliente**
+
+El cliente entra con su cuenta de Google en la misma dirección y solo ve su expediente: **Mi portal**, **Mis documentos** y **Mi informe**. No ve otros clientes, el cotejo, las notas internas ni los controles de administración.
+
+- **Fases:** las 7 fases del expediente, cada una con su fecha.
+- **Estado de sus documentos:** cada documento que aprobaste o marcaste con observación, con su nota.
+- **Mi informe:** la descarga en PDF y Excel (.csv) se habilita solo cuando entregas el informe.
+
+La tarjeta **Estado del expediente** cambia según el avance:
+
+| Situación | Título que ve el cliente | Mensaje |
+| --- | --- | --- |
+| Ningún documento revisado | Esperando tus documentos | Carga los documentos en tu carpeta privada para iniciar la preparación |
+| Documentos aprobados u observados | Documentos en revisión | Cuántos documentos se revisaron, aprobaron y tienen observación; si hay observaciones, le pide revisarlas en Mis documentos |
+| Análisis registrado | Revisión en curso | El equipo completa su revisión antes de habilitar la entrega |
+| Informe entregado | Tu informe está disponible | Puede abrirlo y guardarlo en PDF desde Mi informe |
+
+El portal cuenta solo los documentos que ya aprobaste o marcaste con observación: el texto de los documentos no se guarda en el servidor.
+
+[[IMG portal-cliente.png|Portal del cliente con las 7 fases (datos de prueba).]]
+
+**Fases del expediente y avisos por correo**
+
+Cada expediente avanza por 7 fases. El cliente, el preparador y el abogado asignados reciben un correo cada vez que el expediente avanza. Los correos salen desde info@preparadordeformularios.com, solo enlazan al portal y nunca llevan documentos ni el informe.
+
+| Fase | Cómo se completa | Quién recibe el correo |
+| --- | --- | --- |
+| Pago confirmado | Automática al confirmarse el pago en Stripe; el administrador puede marcarla a mano | Cliente y equipo |
+| Documentos recibidos | Automática con la primera decisión sobre un documento, o a mano | Cliente y equipo |
+| Documentos aprobados | A mano, por el administrador o el preparador asignado | Cliente y equipo |
+| Análisis documental | Automática al guardar el análisis | Cliente y equipo |
+| Revisión del preparador | Automática al registrar la revisión del preparador | Cliente y equipo |
+| Revisión del abogado | Automática al registrar la revisión del abogado | Cliente y equipo |
+| Informe final entregado | Automática al entregar el informe | Cliente, preparador y abogado, con enlace seguro al portal |
+
+1. Abre el expediente y ve a **Revisión y entrega**. El panel **Fases del expediente** muestra las fases, el equipo asignado y el registro de correos.
+2. Para una fase manual, pulsa **Avanzar a «…» y avisar al cliente**. Las fases anteriores quedan completas.
+3. **Reenviar acceso al equipo** vuelve a enviar el acceso al preparador y al abogado; **Reintentar correos pendientes** reenvía los que fallaron.
+
+Las fases automáticas no se pueden marcar a mano: así nadie se salta la revisión del preparador o del abogado. Los expedientes que ya existían antes de la v8 no reciben correos de fases pasadas.
+
+[[IMG fases-admin.png|Panel de fases del administrador (datos de prueba).]]
+
+[[IMG correo-cliente.png|Correo al cliente cuando se entrega el informe final.]]
+
+**Portal del preparador y del abogado**
+
+1. En **Revisores**, registra al preparador y al abogado con su correo de Google y asígnalos al expediente. Cada uno recibe un correo con acceso.
+2. Entran en formspreparer.com/caseready con esa cuenta y ven **Mis expedientes**: solo los casos asignados, con sus fases.
+3. Con **Abrir expediente** ven las fases, el estado de los documentos y la revisión. El preparador puede avanzar las fases manuales; el abogado las ve pero no las avanza.
+
+[[IMG portal-preparador.png|Portal del preparador (datos de prueba).]]
+
+## 8. CaseReady Local (Mac)
+
+CaseReady Local guarda los expedientes y el texto en la Mac. Se abre como la app **CaseReady Local** y funciona en el navegador en http://127.0.0.1:3217.
+
+**Actualizar la app**
+
+1. En Finder, abre la carpeta **caseready-local** (iCloud Drive › Documentos › Codex › 2026-08-05 › ha › personal).
+2. Haz doble clic en **actualizar.command**. Si macOS lo bloquea: clic derecho › **Abrir** › **Abrir**.
+3. Espera al mensaje «Listo». La app se reabre actualizada; expedientes, claves y base de datos no se tocan.
+
+**Los dos botones de análisis**
+
+| Botón | Motor | Qué sale de la Mac | Cuándo usarlo |
+| --- | --- | --- | --- |
+| Analizar en este Mac | Ollama (qwen3:4b) | Nada | Expedientes pequeños o muy sensibles |
+| Analizar con IA · proveedor | Claude, Gemini o ChatGPT, el que esté activo | El texto seleccionado, no el PDF | Expedientes grandes o cuando Ollama tarda demasiado |
+
+Antes de enviar a una IA externa aparece una confirmación con la empresa, el modelo, los documentos, las páginas y las llamadas. Puedes **Cancelar** un análisis en curso.
+
+**Configuración IA**
+
+1. Abre **Configuración** y elige la subpestaña **Configuración IA**. Hay una tarjeta para Claude (Anthropic), Gemini (Google) y ChatGPT (OpenAI).
+2. Escribe tú la clave de API del proveedor y, si quieres, cambia el modelo.
+3. Marca la aceptación de la política de datos de esa empresa y pulsa **Guardar**. La aceptación es por proveedor.
+4. Pulsa **Usar … en el botón IA** para elegir el proveedor activo. **Quitar clave** borra la clave.
+
+[[IMG config-ia.png|Configuración IA en CaseReady Local (claves de prueba, nunca se muestran).]]
+
+Las claves se guardan en un archivo que solo tu usuario de la Mac puede leer y nunca se envían a la página.
+
+**Papelera del expediente:** en Local, **Eliminar documento** (o **Eliminar D3 (copia)** desde Duplicados) pide una segunda confirmación y mueve el documento a la papelera, al final de **Documentos**. **Recuperar** lo devuelve con su aprobación u observación.
+
+**Lecciones en Local:** la subpestaña **Configuración › Lecciones** funciona como en el capítulo 6; las señales y lecciones de Local se quedan en la Mac hasta que las exportes.
+
+**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5). Solo consulta ecfr.gov con el número de cada norma; el texto no sale de la Mac.
+
+**Fases del expediente en Local**
+
+La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada tarjeta de **Expedientes** las resume.
+
+1. **Documentos recibidos**, **Documentos aprobados** y **Análisis documental** se marcan solas con lo que ya hay en la Mac. Las demás las marcas con **Marcar**; al marcar una fase, las anteriores quedan completas.
+2. **Desmarcar** quita esa fase y las siguientes que marcaste a mano.
+3. **Avisar al cliente** abre un borrador de correo en tu app de correo, con la fase alcanzada y la lista de fases, en el idioma elegido con ES / EN. CaseReady Local no envía nada: tú revisas y envías el correo.
+
+[[IMG local-fases.png|Pestaña Fases en CaseReady Local (datos de prueba).]]
+
+## 9. Configuración, administración y solución de problemas
+
+**Reglas de presentación de formularios**
+
+1. En **Cotejo de formulario**, busca la tabla **Reglas de presentación de formularios**.
+2. Pulsa **Editar** en el formulario. Escribe las ediciones aceptadas (MM/DD/AA, separadas por comas), la tasa vigente y la página oficial de origen (uscis.gov, federalregister.gov o justice.gov).
+3. Pulsa **Guardar y marcar como verificadas hoy**. Las reglas se marcan como desactualizadas a los 30 días: vuelve a verificarlas en uscis.gov.
+
+**Configuración (portal en línea)**
+
+El módulo **Configuración** agrupa dos subpestañas:
+
+- **Configuración IA:** muestra, solo para consulta, si el análisis con IA está activado, el proveedor (Claude), el modelo, si se permiten documentos reales y el presupuesto mensual. La clave y el modelo se cambian en la configuración privada del servidor, nunca desde el navegador.
+- **Lecciones:** las lecciones de la firma (capítulo 6).
+
+[[IMG config-portal.png|Configuración del portal en línea: subpestaña Configuración IA, solo lectura (datos de prueba).]]
+
+**Administración general (portal en línea)**
+
+- **Revisores:** da o quita acceso por correo y asigna expedientes.
+- **Presupuesto de IA:** el servidor limita el gasto mensual de IA y reserva el costo máximo antes de cada llamada. Si el plan supera el presupuesto, no se envía nada.
+- **Seguridad:** solo cuentas de Google autorizadas; el cliente no ve el cotejo ni las notas internas; cada acción queda en la auditoría; la base se respalda antes de cada actualización del servidor.
+
+**Envío de correos (CaseReady Mailer)**
+
+Los avisos salen por el Apps Script **CaseReady Mailer** de info@preparadordeformularios.com. El servidor firma cada envío con una clave compartida y el script rechaza cualquier solicitud sin firma válida.
+
+- La clave está guardada en el servidor y en la propiedad `MAIL_SECRET` del script. No la compartas.
+- Si cambias el script, vuelve a implementarlo como **Aplicación web** (Ejecutar como: yo · Acceso: cualquiera). Si la URL cambia, hay que conectarla de nuevo en el servidor.
+- Si un correo falla, aparece como **Error** en el registro de correos; usa **Reintentar correos pendientes**.
+
+**Solución de problemas**
+
+| Síntoma | Causa probable | Solución |
+| --- | --- | --- |
+| La columna Planilla sale casi vacía | Se eligió como planilla un documento que no es el formulario llenado | Crea un cotejo nuevo con el formulario como planilla; borra el anterior con **Eliminar este cotejo** |
+| «El texto supera el límite» | El lote pasa de 160 KB o 60 páginas | Quita documentos o divide el análisis |
+| El análisis con Ollama parece detenido | Expediente grande para la memoria de la Mac | **Cancelar** y usar **Analizar con IA** |
+| El botón IA está gris | Ningún proveedor tiene clave y aceptación | Configúralo en **Configuración › Configuración IA** |
+| actualizar.command no abre | macOS bloquea archivos nuevos | Clic derecho › **Abrir** › **Abrir** |
+| No se lee el número A de un PDF | El PDF es una imagen escaneada | Revisa el texto OCR y escribe el valor a mano |
+| Una cita sale «Sin verificar» | eCFR no respondió en ese momento | Repite la revisión más tarde; las demás citas no se ven afectadas |
+| Una lección no se aplica | Sigue Propuesta o está retirada | Apruébala; revisa la lista de Aprobadas |
+| Importar dice «no es una exportación de lecciones» | El archivo no es una exportación de lecciones o se modificó | Vuelve a exportar desde la otra edición e importa ese archivo sin cambios |
+| El plazo de la moción no aparece | Falta la fecha de la decisión | Escribe la fecha y vuelve a pulsar **Revisar** |

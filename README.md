@@ -1,0 +1,23 @@
+# Manuales de CaseReady
+
+Repositorio con todas las ediciones del manual de usuario de CaseReady by formspreparer.com, en español e inglés.
+
+| Carpeta | Contenido |
+| --- | --- |
+| `ultima-edicion/` | El manual vigente (ES y EN). Ábrelo desde aquí. |
+| `versiones/` | Cada edición publicada, en una carpeta con su versión y fecha. No se modifican. |
+| `fuente/` | Texto (`es.md`, `en.md`), capturas con datos de prueba y `build.py`, que genera los PDF. |
+| `CHANGELOG.md` | Qué cambió en cada edición. |
+
+**Edición vigente:** v12 · 7 de diciembre de 2026
+
+## Cómo publicar una edición nueva
+
+1. Edita `fuente/es.md` y `fuente/en.md` (y la versión y fecha en `fuente/build.py`).
+2. Genera los PDF con `python3 build.py`.
+3. Copia los PDF a `versiones/<versión>-<fecha>/` y reemplaza los de `ultima-edicion/`.
+4. Añade la entrada en `CHANGELOG.md`, haz un commit y crea la etiqueta `manual-<versión>` (por ejemplo `git tag manual-v13.5`).
+
+Para ver una edición anterior: `git checkout manual-v12` (y `git checkout main` para volver).
+
+Todas las capturas usan datos ficticios.
