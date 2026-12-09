@@ -8,11 +8,11 @@ LOGO = re.sub(r'<\?xml[^>]*>', '', LOGO)
 LOGO_URI = 'data:image/svg+xml;base64,' + base64.b64encode((HERE / 'logo.svg').read_bytes()).decode()
 
 T = {
- 'es': dict(title='Manual de usuario y configuración', sub='Portal en línea · Formularios y reglas USCIS · Mociones y citas · Lecciones · CaseReady Local',
-            ver='Versión del portal v13.5 · 8 de diciembre de 2026', toc='Contenido', note='Apoyo documental, no asesoría legal. Toda conclusión requiere revisión del profesional autorizado.',
+ 'es': dict(title='Manual de usuario y configuración', sub='Portal en línea · Documentos y manuscritos · Formularios y reglas USCIS · Mociones, citas y corroboración · Lecciones · CaseReady Local',
+            ver='Versión del portal v17.3 · CaseReady Local 2026.12.09.2 · 9 de diciembre de 2026', toc='Contenido', note='Apoyo documental, no asesoría legal. Toda conclusión requiere revisión del profesional autorizado.',
             pg='Página', file='CaseReady - Manual de usuario (ES) - con marca.pdf'),
- 'en': dict(title='User & Setup Guide', sub='Online portal · USCIS forms and rules · Motions and citations · Lessons · CaseReady Local',
-            ver='Portal version v13.5 · December 8, 2026', toc='Contents', note='Document support, not legal advice. Every conclusion requires review by an authorized professional.',
+ 'en': dict(title='User & Setup Guide', sub='Online portal · Documents and handwriting · USCIS forms and rules · Motions, citations and corroboration · Lessons · CaseReady Local',
+            ver='Portal version v17.3 · CaseReady Local 2026.12.09.2 · December 9, 2026', toc='Contents', note='Document support, not legal advice. Every conclusion requires review by an authorized professional.',
             pg='Page', file='CaseReady - User Guide (EN) - branded.pdf'),
 }
 
@@ -109,7 +109,7 @@ async def main():
             w = PdfWriter()
             for part in ['cover.pdf', 'body.pdf']:
                 for page in PdfReader(str(HERE / part)).pages: w.add_page(page)
-            out = Path('/mnt/user-data/outputs') / t['file']
+            OUTDIR = HERE / 'out'; OUTDIR.mkdir(exist_ok=True); out = OUTDIR / t['file']
             w.add_metadata({'/Title': 'CaseReady · ' + t['title'], '/Author': 'CaseReady by formspreparer.com'})
             with open(out, 'wb') as fh: w.write(fh)
             print(out)

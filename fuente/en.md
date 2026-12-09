@@ -9,6 +9,8 @@ There are two editions with the same look (dark sidebar, gold accents and the Ca
 | Online portal | formspreparer.com/caseready | Administrators, preparers, reviewers and clients | Claude (Anthropic), only with authorization |
 | CaseReady Local | The preparer's Mac (http://127.0.0.1:3217) | The preparer's personal use | Ollama on the Mac, or Claude, Gemini or ChatGPT through the AI button |
 
+The online portal serves both the **Per-case review** (the US$99 service done by the Forms Preparer team) and **CaseReady Team**, the per-user subscription for firms. Each firm works in its own space and only sees its own data. Firm-specific features (team, invitations, branding, subscription and support access) are covered in the **CaseReady Team Guide**.
+
 **Principles that apply throughout this guide**
 
 - **Privacy:** document text leaves the computer or server only when you authorize an external AI for each analysis.
@@ -22,18 +24,21 @@ Sign in at **formspreparer.com/caseready** with your authorized Google account. 
 
 | Role | What they see and can do |
 | --- | --- |
-| Administrator | Every case, documents, analysis, form check, review and delivery, reviewers and general administration |
+| Firm owner | Everything an administrator can do, plus the team, branding, subscription, support access and lesson approval |
+| Administrator | Every case of their firm: documents, analysis, form check, motions, corroboration, review and delivery, reviewers and administration |
 | Preparer / attorney | Sees only their cases in “My cases”; the preparer advances phases and both record their review |
 | Client | Their own case: the status of their documents and the final report once delivered |
 
+If you work with more than one firm, the firm box in the sidebar shows **Switch firm**: pick the firm and the portal shows only its cases.
+
 **Main screen**
 
-- **Sidebar:** Cases, Documents and Drive, Analysis, Form check, Review and delivery, Settings (Configuración), Reviewers and General administration.
+- **Sidebar:** Cases, Documents & Drive, Analysis, Form check, Motions & citations, Corroborate information, Review & delivery, Team, Subscription (subscribed firms) or Firms (platform administration), Settings, Reviewers and General administration.
 - **Header:** the **ES / EN** switch changes the interface and the language of new analyses; it does not translate saved reports.
 - **Counters:** cases, pending deliveries, available reports and approved documents.
 - **Active case:** the gold box shows which case you are working on. Use **Change case** before loading another client's documents.
 
-[[IMG portal.png|Portal main screen (test data; shown in Spanish, switch to EN in the header).]]
+[[IMG en-u-portal.png|Portal main screen with a case open (fictitious data).]]
 
 **Opening a case**
 
@@ -41,11 +46,11 @@ Sign in at **formspreparer.com/caseready** with your authorized Google account. 
 2. Click **Open documents and analysis**.
 3. Check at the top that the selected engagement is the right one.
 
-## 3. Documents and Drive
+## 3. Documents & Drive
 
 Documents are loaded as a **batch** for the case. Text extraction and OCR run on the server, without AI; the temporary original file is deleted after reading.
 
-1. In **Documents and Drive**, click **New batch of real documents**.
+1. In **Documents & Drive**, click **New batch of real documents**.
 2. Load PDF, PNG or JPEG files, or import them from the case's **private Google Drive folder**.
 3. Review each page's text. Pages marked **OCR: check required** come from an image: compare them with the original.
 4. For each document choose **Approve**, **Mark with observation** (with a note) or leave it pending. The client sees this status in their portal.
@@ -54,10 +59,27 @@ Documents are loaded as a **batch** for the case. Text extraction and OCR run on
 | --- | --- |
 | Files | 12 |
 | Size per file | 16 MB |
-| Pages per PDF | 20 |
-| Pages per analysis | 60 |
-| Text per analysis | 160 KB |
+| Pages per PDF | 50 |
+| Pages per analysis | 100 |
+| Text per analysis | 300 KB |
 | Analyses per engagement | 3 |
+
+**Long readings:** reading a large PDF or a handwritten document keeps running on the server even if it takes several minutes; meanwhile you will see "Processing privately…". Keep the page open until the document appears in the batch.
+
+**Blank pages:** a page with no legible text (a separator, signature page or stamp) no longer stops the reading. It stays in the batch with the notice **"[Página N sin texto legible: revisa el original]"** (page N has no legible text: check the original) and the label **No legible text: check the original**. A document is rejected only if no page has text.
+
+**Handwritten documents (read with AI)**
+
+Standard OCR does not handle handwriting well. For a handwritten document:
+
+1. Tick **Handwritten document (read with AI)**, next to the file upload or the Drive import.
+2. Tick **The client authorized sending the images of this document to Anthropic Claude.** Nothing is sent without that authorization.
+3. Upload or import the document. The image of each page is sent to Claude for transcription; it is not stored there or on the server.
+4. Check the text against the original: uncertain words appear as **[¿word?]**, unreadable ones as **[ilegible]**, and **[firma]** (signature), **[sello]** (stamp) and **[página en blanco]** (blank page) are marked too. Pages read this way carry the label **Handwriting read with AI: verification required**.
+
+Each page counts against the monthly AI budget. Use this option only for handwritten documents: a typed document reads fine with standard OCR, at no cost.
+
+[[IMG en-u-hw.png|The "Handwritten document" option with the client's authorization.]]
 
 **Fillable PDFs:** CaseReady also reads the values typed into form fields (for example, the A-Number on the I-589). They appear at the end of the page under "Data written in the form fields".
 
@@ -148,9 +170,13 @@ The **Motions & citations** tab reviews legal filings in the case: motions befor
 
 1. Upload the filing to the document batch (PDF or image), like any other document.
 2. Open **Motions & citations** and choose the **Document**. CaseReady suggests the one with "motion", "moción" or "supplemental" in its name.
-3. Choose the **Review type**: **Motion** (format, deadline and citations) or **Citations only** (supplemental statement, brief or letter).
+3. Choose the **Review type** by clicking one of the two cards: **Motion** (checks form, required content, deadline and citations) or **Citations only** (supplemental declaration, brief or letter).
+
+[[IMG en-u-mode.png|The "Review type" cards.]]
+
 4. For a motion, choose the **Motion type** and enter the date the form asks for (for example, the date of the final administrative order).
 5. Click **Review citations and motion**. The result is kept under **Saved reviews** and can be deleted.
+6. At the end of the result you will see **Next step: corroborate information**. Click **Continue to corroborate information** to record the source you used to confirm each missing requirement and each citation that could not be verified (chapter 7).
 
 **Citation check with eCFR**
 
@@ -176,6 +202,8 @@ Available types: reopen and reconsider before the immigration court, reopen and 
 - **Format:** A-number, title, cover page, proposed order (immigration court), certificate of service and signature. The attorney's appearance (EOIR-28 / EOIR-27) and the fee or waiver show **Check the official source** when they are not in the filing.
 - **Exhibits mentioned:** lists the "Exhibit", "Tab" or "Anexo" references so you can confirm each one is attached.
 - **Rules used in this review:** the rules the review relies on are also verified in eCFR each time, with their current heading.
+
+[[IMG en-u-legal-next.png|Citations in the filing and the next step: "Continue to corroborate information" (fictitious data).]]
 
 [[IMG mociones-plazo.png|Deadline of a test motion to reopen: 90 days from the final order, computed and marked on time (the screen is in Spanish).]]
 
@@ -205,7 +233,7 @@ Shortcut: in **Recent signals**, the **Create lesson** button opens the form wit
 
 **Approve, edit and retire**
 
-- **Approve** activates the lesson immediately. In the online portal only the owner (info@preparadordeformularios.com) can approve; another administrator can propose but not approve. In CaseReady Local you approve.
+- **Approve** activates the lesson immediately. In the online portal, platform lessons are approved only by their owner (info@preparadordeformularios.com), and each firm's lessons by that firm's owner; administrators can propose but not approve. Each firm also uses the platform's approved lessons, read-only. In CaseReady Local you approve.
 - **Editing** an approved lesson returns it to **Proposed** with a new version (v2, v3…); it must be approved again.
 - **Retire** stops applying it without deleting it. **Delete** is only available for proposed lessons.
 - Each lesson shows how many times it has been used.
@@ -230,12 +258,21 @@ The analysis reads the whole batch and produces a draft: summary, document class
 
 1. In **Analysis**, choose the output language with **ES / EN**.
 2. Confirm you reviewed the extracted text and authorize the AI. Without that authorization nothing is sent.
-3. Click **Analyze documents**. The progress bar shows the status.
+3. Click **Analyze documents**. The analysis runs in the background on the server and the screen checks its status every few seconds, so it can take several minutes without being cut off. Keep the page open until the draft appears.
 4. Review the draft. Observations without a literal quotation are dropped automatically.
 
-**Corroborate information:** mark each item in the draft as confirmed, corrected or pending, with a note. Quotations prove what a document says, not that the fact is true.
+**Corroborate information**
 
-**Review and delivery**
+The **Corroborate information** tab records which source you used to confirm each point. It has two parts:
+
+- **Report observations:** each observation in the saved draft.
+- **Motion and citations review:** the points from the case's most recent motion review: each requirement marked **Missing** or **Check the official source**, and each citation that was not **Verified in eCFR**. If everything was found and verified, it says so and there is nothing left.
+
+For each point choose the **Evidence status** (Pending, Corroborated against source, Discrepancy found or Unable to corroborate) and the **Source type**, enter the document, page, reference or URL, and what was checked with its result and limitations. Tick the confirmation and click **Save evidence check**. A client statement does not count as independent corroboration. Corroborating does not approve the report or enable delivery. If you review the same motion again, the points of the new review are shown.
+
+[[IMG en-u-corro.png|Corroborating a missing requirement in a test motion (fictitious data).]]
+
+**Review & delivery**
 
 - Record the preparer's review and, to close the case, an attorney's review.
 - Generate the client report view. AI models do not appear in the client's report.
@@ -278,7 +315,7 @@ Every case moves through 7 phases. The client and the assigned preparer and atto
 | Attorney review | Automatically when the attorney review is recorded | Client and team |
 | Final report delivered | Automatically when the report is delivered | Client, preparer and attorney, with a secure link to the portal |
 
-1. Open the case and go to **Review and delivery**. The **Case phases** panel shows the phases, the assigned team and the email log.
+1. Open the case and go to **Review & delivery**. The **Case phases** panel shows the phases, the assigned team and the email log.
 2. For a manual phase, click **Advance to "…" and notify the client**. Earlier phases are marked complete.
 3. **Resend access to the team** sends the preparer and attorney their access again; **Retry pending emails** resends failed ones.
 
@@ -302,11 +339,20 @@ CaseReady Local keeps cases and text on the Mac. It opens as the **CaseReady Loc
 
 **Included rules:** Local comes with the verified filing rules preloaded (chapter 4). To change one, use **Edit** in the **Filing rules** table; your change is kept when the app updates.
 
-**Updating the app**
+**Automatic updates**
 
-1. In Finder, open the **caseready-local** folder (iCloud Drive › Documents › Codex › 2026-08-05 › ha › personal).
-2. Double-click **actualizar.command**. If macOS blocks it: right-click › **Open** › **Open**.
-3. Wait for the "Listo" message. The app reopens updated; cases, keys and the database are untouched.
+Since December 9, 2026, CaseReady Local updates itself when it opens:
+
+1. When the app opens, it checks whether a new version has been published on the CaseReady server.
+2. It only installs packages signed with the CaseReady key. Before installing it keeps a copy of the current version and, if anything fails, rolls back on its own.
+3. If an analysis is running, it waits until the next launch.
+4. When done, macOS shows a notification with the installed version. Cases, keys and the database are untouched.
+
+To turn them on for a new Mac, run **Activar actualizaciones automaticas.command** once. The log is kept in **update.log**, in the app's data folder.
+
+**PDF reader:** the PDF reader is compiled on each Mac, so it does not arrive through automatic updates. When there is a new reader, open **Actualizar lector PDF.command** on the main Mac: it compiles and installs the reader and leaves a **Lector PDF para MacBook Air** folder on the Desktop with an installer for the Intel Mac.
+
+**Full reinstall:** if ever needed, the **caseready-local** folder (iCloud Drive › Documents › Codex › 2026-08-05 › ha › personal) still has **actualizar.command**. If macOS blocks a .command file, go to **System Settings › Privacy & Security** and click **Open Anyway**.
 
 **The two analysis buttons**
 
@@ -332,7 +378,9 @@ Keys are stored in a file only your Mac user can read and are never sent to the 
 
 **Lessons in Local:** the **Configuración › Lecciones** sub-tab works as in chapter 6; Local signals and lessons stay on the Mac until you export them.
 
-**Motions and citations in Local:** the **Mociones y citas** tab reviews the filings stored on the Mac (chapter 5). It only queries ecfr.gov with each rule number; the text never leaves the Mac.
+**Motions and citations in Local:** the **Mociones y citas** tab reviews the filings stored on the Mac (chapter 5), with the same **Review type** cards and the **Continue to corroborate information** button. It only queries ecfr.gov with each rule number; the text never leaves the Mac. **Corroborate information** also shows the points from the most recent motion review.
+
+**Blank pages in Local:** with the updated PDF reader, a page without text is marked "no legible text" and does not stop the reading. Reading handwriting with AI is available only in the online portal.
 
 **Case phases in Local**
 
@@ -359,7 +407,7 @@ The **Settings** module (**Configuración**) groups two sub-tabs:
 - **AI settings:** shows, read-only, whether AI analysis is on, the provider (Claude), the model, whether real documents are allowed and the monthly budget. The key and model are changed in the server's private settings, never from the browser.
 - **Firm lessons:** the firm's lessons (chapter 6).
 
-[[IMG config-portal.png|Online portal settings: the AI settings sub-tab, read-only (test data, shown in Spanish).]]
+[[IMG config-portal.png|Online portal settings: the AI settings sub-tab, read-only (test data; captured in Spanish).]]
 
 **General administration (online portal)**
 
@@ -380,10 +428,14 @@ Notifications are sent by the **CaseReady Mailer** Apps Script of info@preparado
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
 | The Form column is almost empty | A document that is not the filled-in form was chosen as the form | Create a new check with the form as the form document; delete the old one with **Delete this check** |
-| "Text exceeds the limit" | The batch is over 160 KB or 60 pages | Remove documents or split the analysis |
+| "Text exceeds the limit" | The batch is over 300 KB or 100 pages, or a PDF over 50 pages | Remove documents or split the analysis |
+| "Your session expired. Reload the page…" | The Google sign-in expired | Reload the page and sign in again; no data was lost |
+| "The server is updating or didn't respond…" | A new portal version was being installed | Wait a few seconds and repeat the action; no data was lost |
+| A page says "no legible text" | It is a blank or signature page, or an image without text | Check that page in the original; if it is handwritten, reload the document with **Handwritten document** |
+| Reading a handwritten document is slow | Claude transcribes page by page | Wait with the page open; each page counts against the AI budget |
 | The Ollama analysis seems stuck | The case is too large for the Mac's memory | **Cancel** and use **Analyze with AI** |
 | The AI button is grey | No provider has a key and acceptance | Set one up in **Settings › AI settings** |
-| actualizar.command won't open | macOS blocks new files | Right-click › **Open** › **Open** |
+| A .command file won't open | macOS blocks downloaded files | **System Settings › Privacy & Security › Open Anyway** |
 | The A-Number isn't read from a PDF | The PDF is a scanned image | Check the OCR text and type the value by hand |
 | A citation shows "Not verified" | eCFR did not respond at that moment | Run the review again later; other citations are not affected |
 | A lesson is not applied | It is still Proposed, or it is retired | Approve it; check the Approved list |

@@ -1,5 +1,20 @@
 # Historial de ediciones del manual
 
+## v17.3 · 9 de diciembre de 2026
+- Capítulo 1: Revisión por caso y CaseReady Equipo en el mismo portal; remite al nuevo Manual de CaseReady Equipo.
+- Capítulo 2: roles con **Dueño de la firma**, selector **Cambiar de firma** y barra lateral actual (Mociones y citas, Corroborar información, Equipo, Suscripción o Firmas). Captura nueva de la pantalla principal (ES y EN).
+- Capítulo 3: límites nuevos (50 páginas por PDF, 100 por análisis, 300 KB de texto), lecturas largas en segundo plano, páginas en blanco marcadas y **documentos manuscritos leídos con IA** con autorización del cliente.
+- Capítulo 5: tarjetas de **Tipo de revisión** y paso siguiente **Continuar a corroborar información**.
+- Capítulo 6: aprobación de lecciones por el dueño de cada firma; la plataforma comparte sus lecciones aprobadas.
+- Capítulo 7: análisis en segundo plano; **Corroborar información** incluye los puntos de la revisión de moción más reciente.
+- Capítulo 8: **actualizaciones automáticas** de CaseReady Local (firmadas, con aviso del Mac), actualización del lector de PDF para las dos Mac.
+- Capítulo 9: problemas nuevos (sesión expirada, servidor actualizándose, páginas sin texto, manuscritos, archivos .command bloqueados).
+- Capturas del manual en inglés tomadas con la interfaz en inglés.
+- Corresponde al portal v17.3 y a CaseReady Local 2026.12.09.2.
+
+## Manual de CaseReady Equipo v17.3 · 9 de diciembre de 2026 (nuevo)
+- Primera edición, en español e inglés (`equipo/`): solicitud de acceso, invitaciones, roles, marca, suscripción y pagos con Stripe, estados de la suscripción, acceso de soporte, registro de accesos, trabajo diario, administración de la plataforma (firmas y solicitudes) y problemas frecuentes.
+
 ## v13.5 · 8 de diciembre de 2026
 - Capítulo 4: tabla **Formularios que reconoce** con los nuevos I-130A (padres contra el acta), I-864, I-864A, I-131 e I-693, además de I-589, I-485, I-130, I-765 y N-400.
 - Capítulo 4: **Reglas de presentación** verificadas en uscis.gov y el G-1055 el 8/12/2026 (ediciones y tasas de I-130, I-130A, I-131, I-485, I-589, I-693, I-765, I-864, I-864A y N-400).

@@ -9,6 +9,8 @@ Hay dos ediciones con la misma imagen (barra lateral oscura, acentos dorados y e
 | Portal en línea | formspreparer.com/caseready | Administradores, preparadores, revisores y clientes | Claude (Anthropic), solo con autorización |
 | CaseReady Local | La Mac del preparador (http://127.0.0.1:3217) | Uso personal del preparador | Ollama en la Mac, o Claude, Gemini o ChatGPT con el botón IA |
 
+El portal en línea sirve a la vez para la **Revisión por caso** (el servicio de US$99 que hace el equipo de Forms Preparer) y para **CaseReady Equipo**, la suscripción por usuario para firmas. Cada firma trabaja en su propio espacio y solo ve sus datos. Lo propio de las firmas (equipo, invitaciones, marca, suscripción y acceso de soporte) está en el **Manual de CaseReady Equipo**.
+
 **Principios que aplican en todo el manual**
 
 - **Privacidad:** el texto de los documentos solo sale de la computadora o del servidor cuando autorizas una IA externa en cada análisis.
@@ -22,18 +24,21 @@ Entra en **formspreparer.com/caseready** con tu cuenta de Google autorizada. El 
 
 | Rol | Qué ve y qué puede hacer |
 | --- | --- |
-| Administrador | Todos los expedientes, documentos, análisis, cotejo, revisión y entrega, revisores y administración general |
+| Dueño de la firma | Todo lo del administrador, más el equipo, la marca, la suscripción, el acceso de soporte y la aprobación de lecciones |
+| Administrador | Todos los expedientes de su firma: documentos, análisis, cotejo, mociones, corroboración, revisión y entrega, revisores y administración |
 | Preparador / abogado | Ve solo sus expedientes en «Mis expedientes»; el preparador avanza fases y ambos registran su revisión |
 | Cliente | Su propio expediente: estado de sus documentos e informe final cuando se entrega |
 
+Si trabajas con más de una firma, el recuadro con el nombre de la firma en la barra lateral muestra **Cambiar de firma**: elige la firma y el portal muestra solo sus expedientes.
+
 **Pantalla principal**
 
-- **Barra lateral:** Expedientes, Documentos y Drive, Análisis, Cotejo de formulario, Revisión y entrega, Configuración, Revisores y Administración general.
+- **Barra lateral:** Expedientes, Documentos y Drive, Análisis, Cotejo de formulario, Mociones y citas, Corroborar información, Revisión y entrega, Equipo, Suscripción (firmas suscritas) o Firmas (administración de la plataforma), Configuración, Revisores y Administración general.
 - **Cabecera:** el selector de idioma **ES / EN** cambia la interfaz y el idioma de los nuevos análisis; no traduce informes ya guardados.
 - **Indicadores:** expedientes, entregas pendientes, informes disponibles y documentos aprobados.
 - **Expediente activo:** el recuadro dorado indica con qué expediente trabajas. Usa **Cambiar expediente** antes de cargar documentos de otro cliente.
 
-[[IMG portal.png|Pantalla principal del portal (datos de prueba).]]
+[[IMG es-u-portal.png|Pantalla principal del portal con un expediente abierto (datos ficticios).]]
 
 **Abrir un expediente**
 
@@ -54,10 +59,27 @@ Los documentos se cargan como un **lote** del expediente. La extracción de text
 | --- | --- |
 | Archivos | 12 |
 | Tamaño por archivo | 16 MB |
-| Páginas por PDF | 20 |
-| Páginas por análisis | 60 |
-| Texto por análisis | 160 KB |
+| Páginas por PDF | 50 |
+| Páginas por análisis | 100 |
+| Texto por análisis | 300 KB |
 | Análisis por contratación | 3 |
+
+**Lecturas largas:** la lectura de un PDF grande o de un manuscrito sigue en el servidor aunque tarde varios minutos; mientras, verás «Procesando de forma privada…». Mantén la página abierta hasta que el documento aparezca en el lote.
+
+**Páginas en blanco:** una página sin texto legible (separador, página de firmas o sello) ya no detiene la lectura. Queda en el lote con el aviso **«[Página N sin texto legible: revisa el original]»** y la etiqueta **Sin texto legible: revisa el original**. Solo se rechaza el documento si ninguna página tiene texto.
+
+**Documentos manuscritos (leer con IA)**
+
+El OCR normal no reconoce bien la escritura a mano. Para un documento manuscrito:
+
+1. Marca **Documento manuscrito (leer con IA)**, junto a la carga de archivos o a la importación desde Drive.
+2. Marca **El cliente autorizó enviar las imágenes de este documento a Anthropic Claude.** Sin esa autorización no se envía nada.
+3. Carga o importa el documento. Las imágenes de cada página se envían a Claude para transcribirlas; no se guardan allí ni en el servidor.
+4. Revisa el texto contra el original: las palabras dudosas aparecen como **[¿palabra?]**, las ilegibles como **[ilegible]**, y también se marcan **[firma]**, **[sello]** y **[página en blanco]**. Las páginas leídas así llevan la etiqueta **Manuscrito leído con IA: cotejo obligatorio**.
+
+Cada página cuenta contra el presupuesto mensual de IA. Usa esta opción solo para documentos escritos a mano: un documento a máquina se lee bien con el OCR normal, sin costo.
+
+[[IMG es-u-hw.png|Opción «Documento manuscrito» con la autorización del cliente.]]
 
 **PDF rellenables:** CaseReady lee también los valores escritos en los campos del formulario (por ejemplo, el número A del I-589). Aparecen al final de la página bajo «Datos escritos en los campos del formulario».
 
@@ -148,9 +170,13 @@ La pestaña **Mociones y citas** revisa escritos legales del expediente: mocione
 
 1. Carga el escrito en el lote de documentos (PDF o imagen), como cualquier otro documento.
 2. Abre **Mociones y citas** y elige el **Documento**. CaseReady propone el que tenga «moción», «motion» o «suplementaria» en el nombre.
-3. Elige el **Tipo de revisión**: **Moción** (forma, plazo y citas) o **Solo citas** (declaración suplementaria, escrito o carta).
+3. Elige el **Tipo de revisión** pulsando una de las dos tarjetas: **Moción** (revisa forma, contenido mínimo, plazo y citas) o **Solo citas** (declaración suplementaria, escrito o carta).
+
+[[IMG es-u-mode.png|Tarjetas de «Tipo de revisión».]]
+
 4. En una moción, elige el **Tipo de moción** y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final).
 5. Pulsa **Revisar citas y moción**. El resultado queda guardado en **Revisiones guardadas** y se puede eliminar.
+6. Al final del resultado aparece **Siguiente paso: corroborar información**. Pulsa **Continuar a corroborar información** para registrar la fuente con la que confirmas cada requisito que falta y cada cita que no se pudo verificar (capítulo 7).
 
 **Control de citas con eCFR**
 
@@ -176,6 +202,8 @@ Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, reabrir
 - **Forma:** número A, título, portada, orden propuesta (corte de inmigración), certificado de notificación y firma. La comparecencia del abogado (EOIR-28 / EOIR-27) y la tasa o la exención quedan como **Verificar en fuente oficial** si no aparecen en el escrito.
 - **Anexos mencionados:** lista los «Exhibit», «Tab» o «Anexo» citados para que compruebes que estén adjuntos.
 - **Normas de esta revisión:** las reglas en las que se basa la revisión también se verifican en eCFR cada vez, con su encabezado vigente.
+
+[[IMG es-u-legal-next.png|Citas del escrito y el paso siguiente: «Continuar a corroborar información» (datos ficticios).]]
 
 [[IMG mociones-plazo.png|Plazo de una moción para reabrir de prueba: 90 días desde la orden final, calculado y marcado «A tiempo».]]
 
@@ -203,7 +231,7 @@ Atajo: en **Señales recientes**, el botón **Crear lección** abre el formulari
 
 **Aprobar, editar y retirar**
 
-- **Aprobar** activa la lección desde ese momento. En el portal en línea solo puede aprobar el propietario (info@preparadordeformularios.com); otro administrador puede proponer, pero no aprobar. En CaseReady Local apruebas tú.
+- **Aprobar** activa la lección desde ese momento. En el portal en línea, las lecciones de la plataforma solo las aprueba su responsable (info@preparadordeformularios.com), y las de cada firma, el dueño de esa firma; los administradores pueden proponer, pero no aprobar. Cada firma usa también las lecciones aprobadas de la plataforma, solo para consulta. En CaseReady Local apruebas tú.
 - **Editar** una lección aprobada la devuelve a **Propuesta** con una versión nueva (v2, v3…): hay que aprobarla otra vez.
 - **Retirar** deja de aplicarla sin borrarla. **Borrar** solo está disponible para lecciones propuestas.
 - Cada lección muestra cuántas veces se ha usado («usada N veces»).
@@ -228,10 +256,19 @@ El análisis lee todo el lote y genera un borrador: resumen, clasificación de d
 
 1. En **Análisis**, elige el idioma de salida con **ES / EN**.
 2. Marca que revisaste el texto extraído y autoriza el uso de la IA. Sin esa autorización no se envía nada.
-3. Pulsa **Analizar documentos**. La barra de progreso muestra el avance.
+3. Pulsa **Analizar documentos**. El análisis corre en segundo plano en el servidor y la pantalla consulta su estado cada pocos segundos, así que puede tardar varios minutos sin cortarse. Mantén la página abierta hasta que aparezca el borrador.
 4. Revisa el borrador. Las observaciones sin cita literal se descartan solas.
 
-**Corroborar información:** marca cada dato del borrador como confirmado, corregido o pendiente, con nota. Las citas prueban lo que dice un documento, no que el hecho sea cierto.
+**Corroborar información**
+
+La pestaña **Corroborar información** registra con qué fuente confirmaste cada punto. Tiene dos partes:
+
+- **Observaciones del informe:** cada observación del borrador guardado.
+- **Revisión de moción y citas:** los puntos de la revisión de moción más reciente del expediente: cada requisito que **Falta** o que hay que **Verificar en fuente oficial**, y cada cita que no quedó **Verificada en eCFR**. Si todo se encontró y se verificó, lo indica y no quedan puntos.
+
+Para cada punto elige el **Estado de corroboración** (Pendiente, Corroborado contra fuente, Discrepancia encontrada o No se pudo corroborar), el **Tipo de fuente**, escribe el documento, la página, la referencia o la URL, y qué se cotejó con su resultado y limitaciones. Marca la confirmación y pulsa **Guardar corroboración**. La declaración del cliente no cuenta como corroboración independiente. Corroborar no aprueba el informe ni habilita la entrega. Si vuelves a revisar la misma moción, se muestran los puntos de la revisión nueva.
+
+[[IMG es-u-corro.png|Corroboración de un requisito que falta en una moción de prueba (datos ficticios).]]
 
 **Revisión y entrega**
 
@@ -300,11 +337,20 @@ CaseReady Local guarda los expedientes y el texto en la Mac. Se abre como la app
 
 **Reglas incluidas:** Local trae precargadas las reglas de presentación verificadas (capítulo 4). Para cambiar una, usa **Editar** en la tabla **Reglas de presentación**; tu cambio se conserva al actualizar la app.
 
-**Actualizar la app**
+**Actualizaciones automáticas**
 
-1. En Finder, abre la carpeta **caseready-local** (iCloud Drive › Documentos › Codex › 2026-08-05 › ha › personal).
-2. Haz doble clic en **actualizar.command**. Si macOS lo bloquea: clic derecho › **Abrir** › **Abrir**.
-3. Espera al mensaje «Listo». La app se reabre actualizada; expedientes, claves y base de datos no se tocan.
+Desde el 9 de diciembre de 2026, CaseReady Local se actualiza sola al abrirse:
+
+1. Al abrir la app, comprueba si hay una versión nueva publicada en el servidor de CaseReady.
+2. Solo instala paquetes firmados con la clave de CaseReady. Antes de instalar guarda una copia de la versión actual y, si algo falla, vuelve a ella sola.
+3. Si hay un análisis en curso, espera a la próxima apertura.
+4. Al terminar, macOS muestra una notificación con la versión instalada. Expedientes, claves y base de datos no se tocan.
+
+Para activarlas en una Mac nueva se usa una sola vez **Activar actualizaciones automaticas.command**. El registro queda en **update.log**, en la carpeta de datos de la app.
+
+**Lector de PDF:** el lector de PDF se compila en cada Mac, así que no llega por la actualización automática. Cuando haya un lector nuevo, abre **Actualizar lector PDF.command** en la Mac principal: compila el lector, lo instala y deja en el Escritorio la carpeta **Lector PDF para MacBook Air** con un instalador para la Mac Intel.
+
+**Reinstalar la app completa:** si hiciera falta, la carpeta **caseready-local** (iCloud Drive › Documentos › Codex › 2026-08-05 › ha › personal) conserva **actualizar.command**. Si macOS bloquea un archivo .command, ve a **Configuración del Sistema › Privacidad y seguridad** y pulsa **Abrir de todos modos**.
 
 **Los dos botones de análisis**
 
@@ -330,7 +376,9 @@ Las claves se guardan en un archivo que solo tu usuario de la Mac puede leer y n
 
 **Lecciones en Local:** la subpestaña **Configuración › Lecciones** funciona como en el capítulo 6; las señales y lecciones de Local se quedan en la Mac hasta que las exportes.
 
-**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5). Solo consulta ecfr.gov con el número de cada norma; el texto no sale de la Mac.
+**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5), con las mismas tarjetas de **Tipo de revisión** y el botón **Continuar a corroborar información**. Solo consulta ecfr.gov con el número de cada norma; el texto no sale de la Mac. **Corroborar información** muestra también los puntos de la revisión de moción más reciente.
+
+**Páginas en blanco en Local:** con el lector de PDF actualizado, una página sin texto queda marcada «sin texto legible» y no detiene la lectura. La lectura de manuscritos con IA es solo del portal en línea.
 
 **Fases del expediente en Local**
 
@@ -378,10 +426,14 @@ Los avisos salen por el Apps Script **CaseReady Mailer** de info@preparadordefor
 | Síntoma | Causa probable | Solución |
 | --- | --- | --- |
 | La columna Planilla sale casi vacía | Se eligió como planilla un documento que no es el formulario llenado | Crea un cotejo nuevo con el formulario como planilla; borra el anterior con **Eliminar este cotejo** |
-| «El texto supera el límite» | El lote pasa de 160 KB o 60 páginas | Quita documentos o divide el análisis |
+| «El texto supera el límite» | El lote pasa de 300 KB o 100 páginas, o un PDF de 50 páginas | Quita documentos o divide el análisis |
+| «Tu sesión expiró. Recarga la página…» | Venció el inicio de sesión de Google | Recarga la página y vuelve a entrar; no se perdió ningún dato |
+| «El servidor se está actualizando o no respondió…» | Se instalaba una versión nueva del portal | Espera unos segundos y repite la acción; no se perdió ningún dato |
+| Una página dice «sin texto legible» | Es una página en blanco, de firmas o una imagen sin texto | Revisa esa página en el original; si es manuscrita, vuelve a cargar el documento con **Documento manuscrito** |
+| La lectura de un manuscrito tarda | Claude transcribe página por página | Espera con la página abierta; cada página cuenta en el presupuesto de IA |
 | El análisis con Ollama parece detenido | Expediente grande para la memoria de la Mac | **Cancelar** y usar **Analizar con IA** |
 | El botón IA está gris | Ningún proveedor tiene clave y aceptación | Configúralo en **Configuración › Configuración IA** |
-| actualizar.command no abre | macOS bloquea archivos nuevos | Clic derecho › **Abrir** › **Abrir** |
+| Un archivo .command no abre | macOS bloquea archivos descargados | **Configuración del Sistema › Privacidad y seguridad › Abrir de todos modos** |
 | No se lee el número A de un PDF | El PDF es una imagen escaneada | Revisa el texto OCR y escribe el valor a mano |
 | Una cita sale «Sin verificar» | eCFR no respondió en ese momento | Repite la revisión más tarde; las demás citas no se ven afectadas |
 | Una lección no se aplica | Sigue Propuesta o está retirada | Apruébala; revisa la lista de Aprobadas |
