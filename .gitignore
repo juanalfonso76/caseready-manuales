@@ -1,2 +1,7 @@
 historial.gitbundle
 .DS_Store
+out/
+*-body.html
+*-cover.html
+body.pdf
+cover.pdf
