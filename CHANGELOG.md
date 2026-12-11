@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## v17.5 · 11 de diciembre de 2026
+- Capítulo 5: nuevo **Cotejo de datos** en Mociones y citas: qué datos se cotejan (identidad, dirección, proceso y representante), qué significa cada resultado y qué hacer, captura nueva (ES y EN) y la revisión opcional de datos dudosos con IA (Claude en línea, Ollama en Local).
+- Capítulo 5: el paso a corroborar incluye los datos que no coinciden.
+- Capítulo 8: el cotejo de datos en CaseReady Local.
+- Corresponde al portal v17.5 y a CaseReady Local 2026.12.11.1.
+
 ## v17.3 · 9 de diciembre de 2026
 - Capítulo 1: Revisión por caso y CaseReady Equipo en el mismo portal; remite al nuevo Manual de CaseReady Equipo.
 - Capítulo 2: roles con **Dueño de la firma**, selector **Cambiar de firma** y barra lateral actual (Mociones y citas, Corroborar información, Equipo, Suscripción o Firmas). Captura nueva de la pantalla principal (ES y EN).

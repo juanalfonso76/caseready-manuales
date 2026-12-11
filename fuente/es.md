@@ -175,8 +175,8 @@ La pestaña **Mociones y citas** revisa escritos legales del expediente: mocione
 [[IMG es-u-mode.png|Tarjetas de «Tipo de revisión».]]
 
 4. En una moción, elige el **Tipo de moción** y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final).
-5. Pulsa **Revisar citas y moción**. El resultado queda guardado en **Revisiones guardadas** y se puede eliminar.
-6. Al final del resultado aparece **Siguiente paso: corroborar información**. Pulsa **Continuar a corroborar información** para registrar la fuente con la que confirmas cada requisito que falta y cada cita que no se pudo verificar (capítulo 7).
+5. Deja marcada la casilla **Cotejar los datos del escrito** (viene marcada) y pulsa **Revisar citas y moción**. El resultado queda guardado en **Revisiones guardadas** y se puede eliminar.
+6. Al final del resultado aparece **Siguiente paso: corroborar información**. Pulsa **Continuar a corroborar información** para registrar la fuente con la que confirmas cada requisito que falta, cada cita que no se pudo verificar y cada dato que no coincide (capítulo 7).
 
 **Control de citas con eCFR**
 
@@ -206,6 +206,31 @@ Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, reabrir
 [[IMG es-u-legal-next.png|Citas del escrito y el paso siguiente: «Continuar a corroborar información» (datos ficticios).]]
 
 [[IMG mociones-plazo.png|Plazo de una moción para reabrir de prueba: 90 días desde la orden final, calculado y marcado «A tiempo».]]
+
+**Cotejo de datos**
+
+Con la casilla marcada, CaseReady compara los datos del escrito con los demás documentos del lote y, en el portal en línea, con el abogado asignado en el expediente. Cada dato muestra el valor, la página y la cita literal de cada lado.
+
+| Grupo | Datos que se cotejan |
+| --- | --- |
+| Identidad | Nombre completo, número A, fecha de nacimiento, nacionalidad |
+| Dirección | Dirección actual |
+| Proceso | Corte o sede, juez de inmigración, fecha de la audiencia, fecha de la orden o decisión |
+| Representante | Abogado o representante, EOIR ID, número de colegiatura (Bar) |
+
+| Resultado | Significado | Qué hacer |
+| --- | --- | --- |
+| Coincide (verde) | El dato del escrito coincide con todas las fuentes | Nada |
+| No coincide (rojo) | Difiere de todas las fuentes | Corrige el escrito o confirma cuál es el dato correcto |
+| Revisar (ámbar) | Coincide con una fuente y difiere de otra, o es una dirección distinta | Confirma con el documento más reciente; una dirección nueva, con el cliente y el EOIR-33 |
+| No aparece en el escrito (ámbar) | Está en los documentos, pero no en el escrito | Añádelo si el escrito lo necesita (el nombre y el número A siempre) |
+| Sin fuente en el lote (ámbar) | Está en el escrito, pero no en ningún documento | Verifícalo con el documento original |
+
+Los datos que no aparecen ni en el escrito ni en los documentos se listan debajo de la tabla. Las fechas se comparan por el día, aunque una lleve hora y la otra no.
+
+[[IMG es-u-datos.png|Cotejo de datos de una moción de prueba: número A y dirección para revisar (datos ficticios).]]
+
+**Revisar datos dudosos con IA (opcional).** Si hay datos que no coinciden o faltan, aparece **Revisar datos dudosos con IA**. En el portal en línea usa Claude y pide marcar la autorización para enviar el texto del escrito y de los documentos. En CaseReady Local usa Ollama y el texto no sale de la Mac. Solo se acepta un valor si aparece literalmente en la cita de la página indicada; el resto se descarta.
 
 En el portal en línea, la pestaña la usa el administrador. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
 
@@ -376,7 +401,7 @@ Las claves se guardan en un archivo que solo tu usuario de la Mac puede leer y n
 
 **Lecciones en Local:** la subpestaña **Configuración › Lecciones** funciona como en el capítulo 6; las señales y lecciones de Local se quedan en la Mac hasta que las exportes.
 
-**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5), con las mismas tarjetas de **Tipo de revisión** y el botón **Continuar a corroborar información**. Solo consulta ecfr.gov con el número de cada norma; el texto no sale de la Mac. **Corroborar información** muestra también los puntos de la revisión de moción más reciente.
+**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5), con las mismas tarjetas de **Tipo de revisión** y el botón **Continuar a corroborar información**. Solo consulta ecfr.gov con el número de cada norma; el texto no sale de la Mac. El cotejo de datos usa los documentos guardados en la Mac y, si lo pides, Ollama. **Corroborar información** muestra también los puntos de la revisión de moción más reciente.
 
 **Páginas en blanco en Local:** con el lector de PDF actualizado, una página sin texto queda marcada «sin texto legible» y no detiene la lectura. La lectura de manuscritos con IA es solo del portal en línea.
 

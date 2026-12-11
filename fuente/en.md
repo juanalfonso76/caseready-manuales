@@ -175,8 +175,8 @@ The **Motions & citations** tab reviews legal filings in the case: motions befor
 [[IMG en-u-mode.png|The "Review type" cards.]]
 
 4. For a motion, choose the **Motion type** and enter the date the form asks for (for example, the date of the final administrative order).
-5. Click **Review citations and motion**. The result is kept under **Saved reviews** and can be deleted.
-6. At the end of the result you will see **Next step: corroborate information**. Click **Continue to corroborate information** to record the source you used to confirm each missing requirement and each citation that could not be verified (chapter 7).
+5. Leave the **Check the filing's data** box ticked (it is on by default) and click **Review citations and motion**. The result is kept under **Saved reviews** and can be deleted.
+6. At the end of the result you will see **Next step: corroborate information**. Click **Continue to corroborate information** to record the source you used to confirm each missing requirement, each citation that could not be verified and each data point that does not match (chapter 7).
 
 **Citation check with eCFR**
 
@@ -206,6 +206,31 @@ Available types: reopen and reconsider before the immigration court, reopen and 
 [[IMG en-u-legal-next.png|Citations in the filing and the next step: "Continue to corroborate information" (fictitious data).]]
 
 [[IMG mociones-plazo.png|Deadline of a test motion to reopen: 90 days from the final order, computed and marked on time (the screen is in Spanish).]]
+
+**Data check**
+
+With the box ticked, CaseReady compares the data in the filing with the other documents in the batch and, in the online portal, with the attorney assigned in the case. Each data point shows the value, the page and the literal quote on each side.
+
+| Group | Data checked |
+| --- | --- |
+| Identity | Full name, A-number, date of birth, nationality |
+| Address | Current address |
+| Proceedings | Court or venue, immigration judge, hearing date, date of the order or decision |
+| Representative | Attorney or representative, EOIR ID, Bar number |
+
+| Result | Meaning | What to do |
+| --- | --- | --- |
+| Matches (green) | The filing's value matches every source | Nothing |
+| Does not match (red) | It differs from every source | Correct the filing or confirm which value is right |
+| Review (amber) | It matches one source and differs from another, or it is a different address | Confirm with the most recent document; a new address with the client and the EOIR-33 |
+| Not in the filing (amber) | It is in the documents but not in the filing | Add it if the filing needs it (always the name and A-number) |
+| No source in the batch (amber) | It is in the filing but in no document | Verify it against the original document |
+
+Data found in neither the filing nor the documents is listed under the table. Dates are compared by day, even when one carries a time and the other does not.
+
+[[IMG en-u-datos.png|Data check of a test motion: A-number and address to review (fictitious data).]]
+
+**Review uncertain data with AI (optional).** When data does not match or is missing, **Review uncertain data with AI** appears. In the online portal it uses Claude and asks you to tick the authorization to send the text of the filing and the documents. In CaseReady Local it uses Ollama and the text never leaves the Mac. A value is accepted only if it appears literally in the quote from the stated page; the rest is discarded.
 
 In the online portal the administrator uses this tab. In CaseReady Local it is in the sidebar as **Mociones y citas** and works the same way with the documents stored on the Mac.
 
@@ -378,7 +403,7 @@ Keys are stored in a file only your Mac user can read and are never sent to the 
 
 **Lessons in Local:** the **Configuración › Lecciones** sub-tab works as in chapter 6; Local signals and lessons stay on the Mac until you export them.
 
-**Motions and citations in Local:** the **Mociones y citas** tab reviews the filings stored on the Mac (chapter 5), with the same **Review type** cards and the **Continue to corroborate information** button. It only queries ecfr.gov with each rule number; the text never leaves the Mac. **Corroborate information** also shows the points from the most recent motion review.
+**Motions and citations in Local:** the **Mociones y citas** tab reviews the filings stored on the Mac (chapter 5), with the same **Review type** cards and the **Continue to corroborate information** button. It only queries ecfr.gov with each rule number; the text never leaves the Mac. The data check uses the documents stored on the Mac and, if you ask, Ollama. **Corroborate information** also shows the points from the most recent motion review.
 
 **Blank pages in Local:** with the updated PDF reader, a page without text is marked "no legible text" and does not stop the reading. Reading handwriting with AI is available only in the online portal.
 
