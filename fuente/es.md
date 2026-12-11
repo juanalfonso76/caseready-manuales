@@ -40,6 +40,12 @@ Si trabajas con más de una firma, el recuadro con el nombre de la firma en la b
 
 [[IMG es-u-portal.png|Pantalla principal del portal con un expediente abierto (datos ficticios).]]
 
+**Barra de progreso**
+
+Mientras el sistema procesa algo que tarda (leer documentos o archivos de Drive, analizar, cotejar, revisar una moción o la revisión previa), aparece una barra arriba del área de trabajo con el tiempo transcurrido. Cuando hay varios archivos muestra también el porcentaje, el archivo en curso y su nombre; en el resto de las fases la barra se mueve sin porcentaje. Sigue visible si cambias de pestaña y desaparece al terminar. CaseReady Local tiene la misma barra.
+
+[[IMG es-u-progress.png|Barra de progreso al leer dos documentos de prueba.]]
+
 **Abrir un expediente**
 
 1. Ve a **Expedientes**. Cada contratación pagada aparece con su código (por ejemplo, CR-E3FE1BF9) y el correo del cliente.

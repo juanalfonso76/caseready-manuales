@@ -40,6 +40,12 @@ If you work with more than one firm, the firm box in the sidebar shows **Switch 
 
 [[IMG en-u-portal.png|Portal main screen with a case open (fictitious data).]]
 
+**Progress bar**
+
+While the system works on something that takes time (reading documents or Drive files, analyzing, checking a form, reviewing a motion or the pre-filing review), a bar appears above the work area with the elapsed time. With several files it also shows the percentage, the current file and its name; in the other steps the bar moves without a percentage. It stays visible if you switch tabs and disappears when the work is done. CaseReady Local has the same bar.
+
+[[IMG en-u-progress.png|Progress bar while reading two test documents.]]
+
 **Opening a case**
 
 1. Go to **Cases**. Each paid engagement appears with its code (for example, CR-E3FE1BF9) and the client's email.

@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## v17.6 · 11 de diciembre de 2026
+- Capítulo 2: nueva **Barra de progreso** del portal en línea (tiempo transcurrido, porcentaje y archivo en curso al leer varios archivos), con captura en ES y EN.
+- Corresponde al portal v17.6 y a CaseReady Local 2026.12.11.1.
+
 ## v17.5 · 11 de diciembre de 2026
 - Capítulo 5: nuevo **Cotejo de datos** en Mociones y citas: qué datos se cotejan (identidad, dirección, proceso y representante), qué significa cada resultado y qué hacer, captura nueva (ES y EN) y la revisión opcional de datos dudosos con IA (Claude en línea, Ollama en Local).
 - Capítulo 5: el paso a corroborar incluye los datos que no coinciden.
