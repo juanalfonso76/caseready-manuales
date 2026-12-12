@@ -10,7 +10,7 @@ Repositorio con todas las ediciones del manual de usuario de CaseReady by formsp
 | `equipo/` | Manual de CaseReady Equipo para firmas: `ultima-edicion/` y `versiones/`. Fuente en `fuente-equipo/`. |
 | `CHANGELOG.md` | Qué cambió en cada edición. |
 
-**Edición vigente:** Manual de usuario v17.6 · 11 de diciembre de 2026; Manual de CaseReady Equipo v17.3 · 9 de diciembre de 2026
+**Edición vigente:** Manual de usuario v17.10 · 12 de diciembre de 2026; Manual de CaseReady Equipo v17.3 · 9 de diciembre de 2026
 
 ## Cómo publicar una edición nueva
 

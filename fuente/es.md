@@ -227,12 +227,32 @@ Con la casilla marcada, CaseReady compara los datos del escrito con los demás d
 | Resultado | Significado | Qué hacer |
 | --- | --- | --- |
 | Coincide (verde) | El dato del escrito coincide con todas las fuentes | Nada |
-| No coincide (rojo) | Difiere de todas las fuentes | Corrige el escrito o confirma cuál es el dato correcto |
+| No coincide (rojo) | Difiere de todas las fuentes, o el escrito usa dos números A distintos (se indica la página de cada uno) | Corrige el escrito o confirma cuál es el dato correcto; usa un solo número A en todas las páginas |
 | Revisar (ámbar) | Coincide con una fuente y difiere de otra, o es una dirección distinta | Confirma con el documento más reciente; una dirección nueva, con el cliente y el EOIR-33 |
-| No aparece en el escrito (ámbar) | Está en los documentos, pero no en el escrito | Añádelo si el escrito lo necesita (el nombre y el número A siempre) |
+| No aparece en el escrito (ámbar) | Está en los documentos, pero no en el escrito. El nombre completo y el número A se marcan siempre que falten, aunque ningún documento del lote los tenga | Añádelo si el escrito lo necesita (el nombre y el número A siempre, en el encabezado) |
 | Sin fuente en el lote (ámbar) | Está en el escrito, pero no en ningún documento | Verifícalo con el documento original |
 
 Los datos que no aparecen ni en el escrito ni en los documentos se listan debajo de la tabla. Las fechas se comparan por el día, aunque una lleve hora y la otra no.
+
+**Cómo lee CaseReady el escrito.** Los datos se buscan en el propio escrito, sin IA, con estos formatos de encabezado:
+
+| Formato del escrito | Ejemplo (datos ficticios) |
+| --- | --- |
+| Encabezado a dos columnas separadas por «)» | In the Matter of: ) LUCIA EJEMPLO GARCIA, ) File No.: A 123 456 789 ) Respondent. |
+| Encabezado que el PDF entrega en una sola línea | IMMIGRATION COURT MIAMI, FLORIDA In the Matter of: ) ) LUCIA EJEMPLO GARCIA … |
+| Apellido primero | Respondent: GARCIA, Lucia Ejemplo |
+| Mayúsculas con el número A al lado | IN THE MATTER OF: LUCIA EJEMPLO GARCIA      A# 123-456-789 |
+| Encabezado en español | En el asunto de: Lucía Ejemplo García · Número A: 123456789 |
+| Nombre dentro del texto | Respondent Lucia Ejemplo Garcia (A123456789) respectfully requests… |
+
+- **Número A:** acepta A 123 456 789, A-123-456-789, A# 123-456-789, A123456789, File No., Alien No., A-Number y Número A.
+- **Juez:** acepta Immigration Judge, Judge, Hon., Honorable y Juez de Inmigración, y guarda solo el nombre (sin «Hon.»).
+- **Próxima audiencia:** acepta Next Hearing, Hearing Date, Master/Individual Hearing, Próxima audiencia y Fecha de la audiencia, con o sin hora.
+- **Corte:** guarda la sede completa (por ejemplo, MIAMI, FLORIDA).
+- **Nombres:** se comparan sin importar mayúsculas, acentos ni el orden apellido-nombre, así que «GARCIA, Lucia Ejemplo» coincide con «Lucía Ejemplo García».
+- Las fórmulas de cortesía («Respondent respectfully requests…») no se toman como nombre.
+
+Las revisiones guardadas antes del 12 de diciembre de 2026 conservan su resultado; vuelve a ejecutar la revisión de la moción para ver el cotejo con estas reglas.
 
 [[IMG es-u-datos.png|Cotejo de datos de una moción de prueba: número A y dirección para revisar (datos ficticios).]]
 

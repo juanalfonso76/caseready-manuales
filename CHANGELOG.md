@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## v17.10 · 12 de diciembre de 2026
+- Capítulo 5, **Cotejo de datos**: nueva sección «Cómo lee CaseReady el escrito» con los formatos de encabezado que reconoce (dos columnas con «)», una sola línea, apellido primero, mayúsculas, español y nombre dentro del texto) y las variantes de número A, juez, próxima audiencia y corte.
+- Resultados: el nombre y el número A se marcan siempre que falten en el escrito, y dos números A distintos en el mismo escrito se marcan como «No coincide» con la página de cada uno.
+- Corresponde al portal v17.10 y a CaseReady Local 2026.12.12.1.
+
 ## v17.6 · 11 de diciembre de 2026
 - Capítulo 2: nueva **Barra de progreso** del portal en línea (tiempo transcurrido, porcentaje y archivo en curso al leer varios archivos), con captura en ES y EN.
 - Corresponde al portal v17.6 y a CaseReady Local 2026.12.11.1.

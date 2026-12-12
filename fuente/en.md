@@ -227,12 +227,32 @@ With the box ticked, CaseReady compares the data in the filing with the other do
 | Result | Meaning | What to do |
 | --- | --- | --- |
 | Matches (green) | The filing's value matches every source | Nothing |
-| Does not match (red) | It differs from every source | Correct the filing or confirm which value is right |
+| Does not match (red) | It differs from every source, or the filing uses two different A-numbers (the page of each is shown) | Correct the filing or confirm which value is right; use a single A-number on every page |
 | Review (amber) | It matches one source and differs from another, or it is a different address | Confirm with the most recent document; a new address with the client and the EOIR-33 |
-| Not in the filing (amber) | It is in the documents but not in the filing | Add it if the filing needs it (always the name and A-number) |
+| Not in the filing (amber) | It is in the documents but not in the filing. The full name and A-number are always flagged when missing, even if no document in the batch has them | Add it if the filing needs it (always the name and A-number, in the caption) |
 | No source in the batch (amber) | It is in the filing but in no document | Verify it against the original document |
 
 Data found in neither the filing nor the documents is listed under the table. Dates are compared by day, even when one carries a time and the other does not.
+
+**How CaseReady reads the filing.** The data is found in the filing itself, without AI, in these caption formats:
+
+| Filing format | Example (fictitious data) |
+| --- | --- |
+| Two-column caption separated by ")" | In the Matter of: ) LUCIA EJEMPLO GARCIA, ) File No.: A 123 456 789 ) Respondent. |
+| Caption that the PDF returns on a single line | IMMIGRATION COURT MIAMI, FLORIDA In the Matter of: ) ) LUCIA EJEMPLO GARCIA … |
+| Last name first | Respondent: GARCIA, Lucia Ejemplo |
+| Capitals with the A-number beside the name | IN THE MATTER OF: LUCIA EJEMPLO GARCIA      A# 123-456-789 |
+| Caption in Spanish | En el asunto de: Lucía Ejemplo García · Número A: 123456789 |
+| Name inside the text | Respondent Lucia Ejemplo Garcia (A123456789) respectfully requests… |
+
+- **A-number:** accepts A 123 456 789, A-123-456-789, A# 123-456-789, A123456789, File No., Alien No., A-Number and Número A.
+- **Judge:** accepts Immigration Judge, Judge, Hon., Honorable and Juez de Inmigración, and keeps only the name (without "Hon.").
+- **Next hearing:** accepts Next Hearing, Hearing Date, Master/Individual Hearing, Próxima audiencia and Fecha de la audiencia, with or without a time.
+- **Court:** keeps the full venue (for example, MIAMI, FLORIDA).
+- **Names:** compared regardless of capitals, accents or last-name-first order, so "GARCIA, Lucia Ejemplo" matches "Lucía Ejemplo García".
+- Courtesy phrases ("Respondent respectfully requests…") are not taken as a name.
+
+Reviews saved before December 12, 2026 keep their result; run the motion review again to see the data check with these rules.
 
 [[IMG en-u-datos.png|Data check of a test motion: A-number and address to review (fictitious data).]]
 
