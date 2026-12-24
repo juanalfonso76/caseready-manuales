@@ -299,6 +299,8 @@ Cada caso queda vigilado por la revisión de citas más reciente de cada escrito
 | Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento) |
 | Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario (por ejemplo, el asilo que se pide como alivio en una moción de cambio de sede) o una regla nueva sobre el tema |
 
+[[IMG es-u-news.png|Pestaña Novedades con avisos reales del 24/12/2026; los nombres de los casos se sustituyeron por «Caso 1…4».]]
+
 - El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación o Federal Register.
 - Pulsa el nombre de un caso para abrirlo en **Mociones y citas**; **Abrir la fuente** lleva a la decisión o al documento oficial.
 - **Casos que vigila** lista cada caso con su circuito, los precedentes citados y sus temas. Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito.

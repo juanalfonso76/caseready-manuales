@@ -299,6 +299,8 @@ Each case is watched through the most recent citation review of each filing: the
 | Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent covers the motion's main topic (change of venue, reopen or reconsider, in absentia order, continuance) |
 | For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic (for example, asylum requested as relief in a change of venue motion) or a new rule on the topic |
 
+[[IMG en-u-news.png|News tab with real alerts from 12/24/2026; case names were replaced with "Case 1…4".]]
+
 - The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals or Federal Register.
 - Click a case name to open it in **Motions & citations**; **Open the source** goes to the official decision or document.
 - **Cases being watched** lists each case with its circuit, cited precedents and topics. A review saved before December 24, 2026 has no court or topics: review the filing again.

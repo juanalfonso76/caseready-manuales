@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## v17.70 · 24 de diciembre de 2026
+- Capítulo 5, **Novedades**: captura nueva (ES y EN) con avisos reales del 24/12/2026 (precedentes de la BIA y decisiones de los circuitos); los nombres de los casos se sustituyeron por «Caso 1…4».
+- Corresponde al portal v17.70 (temas de cada aviso con su nombre, circuito traducido en inglés) y a CaseReady Local 2026.12.24.12.
+
 ## v17.69 · 24 de diciembre de 2026
 - Capítulo 1: CaseReady también verifica las citas legales contra sus fuentes oficiales y avisa a diario de precedentes y decisiones nuevas.
 - Capítulo 2: barra lateral con **Novedades**; el selector **ES / EN** traduce también los mensajes de cada revisión.
