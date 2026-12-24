@@ -1,5 +1,19 @@
 # Historial de ediciones del manual
 
+## v17.69 · 24 de diciembre de 2026
+- Capítulo 1: CaseReady también verifica las citas legales contra sus fuentes oficiales y avisa a diario de precedentes y decisiones nuevas.
+- Capítulo 2: barra lateral con **Novedades**; el selector **ES / EN** traduce también los mensajes de cada revisión.
+- Capítulo 4: reglas de presentación al día (I-131 solo 04/22/26, I-589 07/28/26, N-400 01/30/26 con la 01/20/25 hasta el 18/1/2027) y nueva sección **Instrucciones de llenado de uscis.gov** (I-130, I-485 por categoría e I-589).
+- Capítulo 5: **Control de citas** con todas las fuentes (eCFR, Título 8 oficial, índice de EOIR, índice federal propio y señales de los circuitos) y los estados nuevos; **Pro se** (EOIR-28 «No aplica», firma y contacto de la persona) con el selector **Representación**; fechas de certificados, firmas y presentación; EOIR-33 por secciones; nueva sección **Novedades** (BIA/AG, circuitos y Federal Register cruzados con los casos, tres niveles).
+- Capítulo 6: sincronización automática de lecciones y señales con CaseReady Local (código de conexión, hasta 3 Mac) y lecciones que propone CaseReady al reforzar alertas acertadas.
+- Capítulo 7: colores de cada corroboración y caja **Corroboraciones completadas**.
+- Capítulo 8: Ollama con qwen3:4b-instruct, interfaz en inglés, citas verificadas en Local con los índices descargados, **Avisar a la firma**.
+- Capítulo 9: copias de seguridad diarias y problemas nuevos (casos sin vigilar en Novedades, moción pro se).
+- Corresponde al portal v17.69 y a CaseReady Local 2026.12.24.11.
+
+## Manual de CaseReady Equipo v17.69 · 24 de diciembre de 2026
+- Capítulo 8: citas verificadas contra fuentes oficiales, mociones pro se y la pestaña **Novedades** para los casos de la firma.
+
 ## v17.10 · 12 de diciembre de 2026
 - Capítulo 5, **Cotejo de datos**: nueva sección «Cómo lee CaseReady el escrito» con los formatos de encabezado que reconoce (dos columnas con «)», una sola línea, apellido primero, mayúsculas, español y nombre dentro del texto) y las variantes de número A, juez, próxima audiencia y corte.
 - Resultados: el nombre y el número A se marcan siempre que falten en el escrito, y dos números A distintos en el mismo escrito se marcan como «No coincide» con la página de cada uno.

@@ -1,6 +1,6 @@
 ## 1. What CaseReady is
 
-CaseReady by formspreparer.com organizes the documents in an immigration case, compares forms against identity documents and prepares a review draft with literal quotations. It does not give legal advice: every report is a draft until a person reviews and approves it.
+CaseReady by formspreparer.com organizes the documents in an immigration case, compares forms against identity documents prepares a review draft with literal quotations and verifies the legal citations in motions and briefs against their official sources, with daily alerts on new precedents and decisions. It does not give legal advice: every report is a draft until a person reviews and approves it.
 
 There are two editions with the same look (dark sidebar, gold accents and the CaseReady logo):
 
@@ -33,8 +33,8 @@ If you work with more than one firm, the firm box in the sidebar shows **Switch 
 
 **Main screen**
 
-- **Sidebar:** Cases, Documents & Drive, Analysis, Form check, Motions & citations, Corroborate information, Review & delivery, Team, Subscription (subscribed firms) or Firms (platform administration), Settings, Reviewers and General administration.
-- **Header:** the **ES / EN** switch changes the interface and the language of new analyses; it does not translate saved reports.
+- **Sidebar:** Cases, Documents & Drive, Analysis, Form check, Motions & citations, Corroborate information, Review & delivery, News, Team, Subscription (subscribed firms) or Firms (platform administration), Settings, Reviewers and General administration.
+- **Header:** the **ES / EN** switch changes the interface, the messages of each review (alerts, citations, deadlines and data) and the language of new analyses; it does not translate saved reports or the text of the documents.
 - **Counters:** cases, pending deliveries, available reports and approved documents.
 - **Active case:** the gold box shows which case you are working on. Use **Change case** before loading another client's documents.
 
@@ -150,13 +150,13 @@ Each form stores its accepted editions, current fee, the official USCIS page the
 | --- | --- | --- |
 | I-130 | 04/01/24 | $675 paper / $625 online |
 | I-130A | 04/01/24 | No separate fee; filed with the I-130 |
-| I-131 | 04/22/26 (01/20/25 only until 12/20/2026) | Advance parole: $630 paper; $580 online with a pending I-485 |
+| I-131 | 04/22/26 | Advance parole: $630 paper; $580 online with a pending I-485 |
 | I-485 | 09/18/26 | $1,440 paper / $1,390 online; under 14 with a parent $950 / $900 |
-| I-589 | — | $100 + annual asylum fee while the case is pending |
+| I-589 | 07/28/26 | $100 + annual asylum fee while the case is pending |
 | I-693 | 01/20/25 (03/09/23 only if the doctor signed by 07/02/2025) | $0 to USCIS; the civil surgeon charges separately |
 | I-765 | 08/21/25 (09/15/26 not accepted) | $520 paper / $470 online; initial asylum (c)(8) $0 + $570 additional |
 | I-864 and I-864A | 08/24/26 | $0 to USCIS |
-| N-400 | 01/20/25 | $760 paper / $710 online; reduced $380 paper only |
+| N-400 | 01/30/26 (01/20/25 only until 1/18/2027) | $760 paper / $710 online; reduced $380 paper only |
 
 **Form-specific alerts**
 
@@ -166,7 +166,19 @@ Each form stores its accepted editions, current fee, the official USCIS page the
 | I-485 | New mailing addresses since 12/1/2026 (grace period for postmarks through 1/4/2027); the I-765 and I-131 pay separate fees | Medium / Info |
 | I-693 | Must be in the same package as the I-485; civil surgeon's sealed envelope (online: keep the original and envelope); 03/09/23 edition depends on the signature date | High / Medium |
 | I-765 | 09/15/26 edition not accepted; asylum (c)(8): 150 days of pending I-589 and a separate $570 additional fee; new addresses | High / Medium |
-| N-400 | Part 10 and fee (full, reduced or waiver); reduced fee and waiver paper only; may file 90 days before meeting the residence requirement | Medium / Info |
+| N-400 | New 01/30/26 edition (asks for social media usernames from the last 5 years); from 1/19/2027 only that edition. Part 10 and fee (full, reduced or waiver); reduced fee and waiver paper only; may file 90 days before meeting the residence requirement | Medium / Info |
+
+**Filing instructions from uscis.gov**
+
+Besides the filing rules, the pre-filing review applies each form's official instructions, with the page and section behind each alert and the date they were read on uscis.gov:
+
+| Form | What it checks from the instructions |
+| --- | --- |
+| I-130 (04/01/24) | Pages from mixed editions, complete translation certificate, third-party affidavits on the bona fides of the marriage |
+| I-485 (09/18/26) | Additional sheets with name and A-Number, certified police and court records, I-693 in the same package and category rules: K-1 (marriage certificate within 90 days of admission), asylee and refugee (one year of physical presence) and Cuban Adjustment Act (no Supplement A or local police certificates) |
+| I-589 (07/28/26) | Answers in English, no photos or extra copies when filing by mail, complete residence address (Part A.I, question 8) and attachments the form refers to |
+
+Confirm the edition, pages and section cited on uscis.gov before filing; when USCIS changes an instruction, the rule is updated on the day of the change.
 
 **Fillable I-589:** when the PDF's fields have generic names, CaseReady reads the current address, last entry date, I-94 and passport number by their position. Check these values against their quotation.
 
@@ -180,22 +192,36 @@ The **Motions & citations** tab reviews legal filings in the case: motions befor
 
 [[IMG en-u-mode.png|The "Review type" cards.]]
 
-4. For a motion, choose the **Motion type** and enter the date the form asks for (for example, the date of the final administrative order).
+4. For a motion, choose the **Motion type** and enter the date the form asks for (for example, the date of the final administrative order). Under **Representation**, leave **Detect in the filing** or choose **Pro se (no attorney)** or **With attorney or representative**.
 5. Leave the **Check the filing's data** box ticked (it is on by default) and click **Review citations and motion**. The result is kept under **Saved reviews** and can be deleted.
 6. At the end of the result you will see **Next step: corroborate information**. Click **Continue to corroborate information** to record the source you used to confirm each missing requirement, each citation that could not be verified and each data point that does not match (chapter 7).
 
-**Citation check with eCFR**
+**Citation check**
 
-For each cited regulation (8 C.F.R. and other C.F.R. titles), CaseReady queries eCFR (ecfr.gov) and shows the section's current heading and a **View in eCFR** link. Only the rule number is sent to eCFR; the text of the filing never leaves the server or the Mac.
+CaseReady verifies each citation against its official source. Only the rule number or the citation is looked up; the text of the filing never leaves the server or the Mac. Each citation shows its status, the explanation and a link to read it at the source.
+
+| Citation type | Source | Updated |
+| --- | --- | --- |
+| Regulations (8 C.F.R. and other titles) | eCFR (ecfr.gov), current version | At each review |
+| Statute: INA and 8 U.S.C. | Official text of Title 8 (Office of the Law Revision Counsel); reading link on GovInfo | Daily |
+| BIA and AG precedents (Matter of…, I&N Dec.) | EOIR's official index of decisions (volume 8 onward), with overrulings and modifications | Daily |
+| Federal cases (U.S., F.3d, F.4th, F. Supp.…) | Own index of more than 2 million federal cases, built from CourtListener's public bulk files | Weekly |
+| Circuit signals | Federal court of appeals decisions on GovInfo that reject or question a BIA precedent | Daily |
 
 | Status | Meaning | What to do |
 | --- | --- | --- |
-| Verified in eCFR (green) | The section exists and is in force; the paragraph and, if quoted, the text appear in the current version | Nothing |
+| Verified in eCFR / in the U.S. Code / in EOIR / in the federal index (green) | The citation exists with that number, paragraph and name; quoted text appears in the current version; a precedent is not listed as overruled | Nothing; for a precedent, still review its history in the federal courts |
 | Paragraph not found (red) | The section exists but has no such paragraph, e.g. (b)(9) | Fix the paragraph in the filing |
-| Quoted text does not match (red) | The words in quotation marks are not in the current section | Copy the exact text from eCFR |
-| Not in eCFR / Section removed (red) | The rule does not exist or is no longer in force | Review the citation with the attorney |
-| Check the official source (amber) | Statutes (INA, 8 U.S.C.) and case law (Matter of…, federal cases): eCFR does not cover them | Verify them in the official source and their later history |
-| Not verified (amber) | eCFR did not respond | Run the review again later |
+| Quoted text does not match (red) | The words in quotation marks are not in the current section | Copy the exact text from the source |
+| Not found / Section removed (red) | The rule, precedent or case does not exist, or the section is no longer in force | Review the citation with the attorney |
+| INA and 8 U.S.C. do not match (red) | The filing pairs an INA section with an 8 U.S.C. section that is not its counterpart | Correct one of them |
+| Name does not match (red) | The citation exists but belongs to another decision or case | Check the name and the number |
+| Overruled or modified (red) | EOIR lists a later decision that overruled or modified it (an overruling later vacated does not count) | Cite the decision that controls |
+| Review: a circuit questioned it (amber) | A federal court of appeals rejected or questioned the precedent; the sentence and link are shown | Read the decision: it binds in its circuit and is worth reviewing elsewhere |
+| Check the official source (amber) | Statutes outside Title 8 (for example, 28 U.S.C.) or citations CaseReady does not cover | Verify them at the official source |
+| Not verified (amber) | The source did not respond, or the federal volume is too recent for the index | Run the review again later |
+
+Circuit signals are alerts to review, not a full citator: CaseReady does not replace checking a case's history in Westlaw or Lexis.
 
 [[IMG mociones-citas.png|Citations in a test motion: two verified, one with a nonexistent paragraph and three for manual checking (the screen is in Spanish).]]
 
@@ -206,7 +232,10 @@ Available types: reopen and reconsider before the immigration court, reopen and 
 - **Deadline:** CaseReady computes the due date with each type's rule (for example, 90 days to reopen and 30 to reconsider before the court, under 8 C.F.R. § 1003.23(b)(1)) and marks it **On time**, **Urgent** (7 days or fewer) or **Expired**. These are calendar days from the date entered: exceptions or special rules may apply, and the attorney confirms them.
 - **Minimum content:** for example, new facts and evidence in a motion to reopen, or errors of fact or law with pertinent authority in a motion to reconsider.
 - **Format:** A-number, title, cover page, proposed order (immigration court), certificate of service and signature. The attorney's appearance (EOIR-28 / EOIR-27) and the fee or waiver show **Check the official source** when they are not in the filing.
-- **Exhibits mentioned:** lists the "Exhibit", "Tab" or "Anexo" references so you can confirm each one is attached.
+- **Exhibits mentioned:** lists the "Exhibit", "Tab" or "Anexo" references (once, even if a line break splits them) so you can confirm each one is attached.
+- **Pro se:** if the filing says the person appears without an attorney ("pro se", "appearing pro se", "por derecho propio"), or you choose it under **Representation**, the EOIR-28 / EOIR-27 appearance shows **N/A** (EOIR Policy Manual, Part I, ch. 5.3), and the review checks the **Respondent's signature (pro se)** in the "Respectfully submitted" block and the **Signer's address and phone**. It warns if a pro se filing mentions an EOIR-28, if the file shows a former attorney, or if you chose "with attorney" and the filing says pro se.
+- **Dates:** compares translation certificate dates with the signature of the translated document, each declaration's signature date with the events it describes (a future hearing does not count as a past event), and the year of the motion and the certificate of service with the filing year. A blank date is left to fill in at filing.
+- **Attached EOIR-33:** read by sections: the new address is the current one, and the old one ("My OLD/FORMER address") is checked against the address on record with the court.
 - **Rules used in this review:** the rules the review relies on are also verified in eCFR each time, with their current heading.
 
 [[IMG en-u-legal-next.png|Citations in the filing and the next step: "Continue to corroborate information" (fictitious data).]]
@@ -258,6 +287,23 @@ Reviews saved before December 12, 2026 keep their result; run the motion review 
 
 **Review uncertain data with AI (optional).** When data does not match or is missing, **Review uncertain data with AI** appears. In the online portal it uses Claude and asks you to tick the authorization to send the text of the filing and the documents. In CaseReady Local it uses Ollama and the text never leaves the Mac. A value is accepted only if it appears literally in the quote from the stated page; the rest is discarded.
 
+**News: new precedents, circuit decisions and rules**
+
+The **News** tab shows every morning what is new from three sources and which of the firm's cases it may affect: new BIA and AG precedents (EOIR), federal court of appeals decisions in immigration cases (GovInfo) and Federal Register documents on Title 8 of the C.F.R.
+
+Each case is watched through the most recent citation review of each filing: the precedents it cites, the circuit of its immigration court (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th) and the filing's topics.
+
+| Level | When it appears |
+| --- | --- |
+| Review now | A circuit rejects or questions a precedent the case cites, or the BIA or AG overrule or modify it |
+| Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent covers the motion's main topic (change of venue, reopen or reconsider, in absentia order, continuance) |
+| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic (for example, asylum requested as relief in a change of venue motion) or a new rule on the topic |
+
+- The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals or Federal Register.
+- Click a case name to open it in **Motions & citations**; **Open the source** goes to the official decision or document.
+- **Cases being watched** lists each case with its circuit, cited precedents and topics. A review saved before December 24, 2026 has no court or topics: review the filing again.
+- News never changes a saved review: it points to what is worth reading before filing.
+
 In the online portal the administrator uses this tab. In CaseReady Local it is in the sidebar as **Mociones y citas** and works the same way with the documents stored on the Mac.
 
 ## 6. Firm lessons
@@ -299,7 +345,11 @@ Lessons are shared between the online portal and CaseReady Local with a file:
 2. In the other edition, click **Import lessons** and choose that file. CaseReady reports how many lessons are new, updated or unchanged.
 3. A lesson is only updated when a newer version arrives; a lesson retired at the source is also retired at the destination.
 
-In the online portal, export and import are for the owner only. Signals are never exported: they stay on the server or the Mac where they were created.
+In the online portal, export and import are for the owner only. Signals are never included in the file.
+
+**Automatic sync with CaseReady Local:** in the portal, **Settings › Lessons › Sync with CaseReady Local** generates a **Connection code**. On the Mac, paste it in **Configuración › Lecciones › Sincronización con el servidor**. From then on, CaseReady Local sends on its own, after each corroboration or approval (and every 30 minutes), its already anonymized signals and its approved or retired lessons, and receives the server's. It never sends documents, cases or client text. Each Mac uses its own code (up to 3 connected; a fourth disconnects the oldest), and **Sincronizar ahora** forces a sync.
+
+**Lessons proposed by CaseReady:** when the team makes the same correction several times, CaseReady proposes the lesson. It also reinforces alerts that turn out right: if a motion requirement was truly missing in 2 or more filings (40% of the time or more), it proposes "do not dismiss it without a literal quote from the filing". Proposals apply only once approved.
 
 **Not yet covered:** the general AI analysis (timeline and observations) does not use lessons. The tab is only in administration: clients and reviewers do not see it.
 
@@ -319,7 +369,7 @@ The **Corroborate information** tab records which source you used to confirm eac
 - **Report observations:** each observation in the saved draft.
 - **Motion and citations review:** the points from the case's most recent motion review: each requirement marked **Missing** or **Check the official source**, and each citation that was not **Verified in eCFR**. If everything was found and verified, it says so and there is nothing left.
 
-For each point choose the **Evidence status** (Pending, Corroborated against source, Discrepancy found or Unable to corroborate) and the **Source type**, enter the document, page, reference or URL, and what was checked with its result and limitations. Tick the confirmation and click **Save evidence check**. A client statement does not count as independent corroboration. Corroborating does not approve the report or enable delivery. If you review the same motion again, the points of the new review are shown.
+For each point choose the **Evidence status** (Pending, Corroborated against source, Discrepancy found or Unable to corroborate) and the **Source type**, enter the document, page, reference or URL, and what was checked with its result and limitations. Tick the confirmation and click **Save evidence check**. Each point is coloured by its saved status: green when corroborated, red for a discrepancy and grey when it could not be corroborated; the **Completed corroborations** box lists them with a link to each. A client statement does not count as independent corroboration. Corroborating does not approve the report or enable delivery. If you review the same motion again, the points of the new review are shown.
 
 [[IMG en-u-corro.png|Corroborating a missing requirement in a test motion (fictitious data).]]
 
@@ -409,7 +459,7 @@ To turn them on for a new Mac, run **Activar actualizaciones automaticas.command
 
 | Button | Engine | What leaves the Mac | When to use it |
 | --- | --- | --- | --- |
-| Analyze on this Mac | Ollama (qwen3:4b) | Nothing | Small or very sensitive cases |
+| Analyze with Ollama | Ollama (qwen3:4b-instruct, recommended) | Nothing | Small or very sensitive cases |
 | Analyze with AI · provider | Claude, Gemini or ChatGPT, whichever is active | The selected text, not the PDF | Large cases, or when Ollama is too slow |
 
 Before sending to an external AI, a confirmation shows the company, model, documents, pages and calls. You can **Cancel** an analysis in progress.
@@ -427,9 +477,11 @@ Keys are stored in a file only your Mac user can read and are never sent to the 
 
 **Case trash:** in Local, **Delete document** (or **Delete D3 (copy)** from Duplicates) asks for a second confirmation and moves the document to the trash at the end of **Documents**. **Restore** brings it back with its approval or observation.
 
-**Lessons in Local:** the **Configuración › Lecciones** sub-tab works as in chapter 6; Local signals and lessons stay on the Mac until you export them.
+**Lessons in Local:** the **Configuración › Lecciones** sub-tab works as in chapter 6. With the connection code, Local syncs its anonymized signals and lessons with the server on its own; lessons you approve in Local apply to all firms.
 
-**Motions and citations in Local:** the **Mociones y citas** tab reviews the filings stored on the Mac (chapter 5), with the same **Review type** cards and the **Continue to corroborate information** button. It only queries ecfr.gov with each rule number; the text never leaves the Mac. The data check uses the documents stored on the Mac and, if you ask, Ollama. **Corroborate information** also shows the points from the most recent motion review.
+**English interface:** the **EN** button translates Local's whole interface, including alerts and citation explanations, and is remembered when you reopen; **ES** switches back to Spanish.
+
+**Motions and citations in Local:** the **Mociones y citas** tab reviews the filings stored on the Mac (chapter 5), with the same **Review type** cards and the **Continue to corroborate information** button. It verifies citations like the portal (chapter 5): eCFR, the official Title 8, the EOIR index and the circuit signals are downloaded to the Mac; federal cases are looked up on the CaseReady server with the connection code and send only the citation. The text never leaves the Mac. News is shown in the online portal. The data check uses the documents stored on the Mac and, if you ask, Ollama. **Corroborate information** also shows the points from the most recent motion review.
 
 **Blank pages in Local:** with the updated PDF reader, a page without text is marked "no legible text" and does not stop the reading. Reading handwriting with AI is available only in the online portal.
 
@@ -439,7 +491,7 @@ The **Phases** tab shows the same 7 phases as the online portal, and each card i
 
 1. **Documents received**, **Documents approved** and **Document analysis** are marked automatically from what is on the Mac. You mark the others with **Mark**; marking a phase also completes the earlier ones.
 2. **Unmark** removes that phase and the later ones you marked by hand.
-3. **Notify the client** opens an email draft in your mail app with the phase reached and the phase list, in the language chosen with ES / EN. CaseReady Local sends nothing: you review and send the email.
+3. **Notify the firm** opens an email draft for the firm (the firm's email is required when creating a case) in your mail app with the phase reached and the phase list, in the language chosen with ES / EN. CaseReady Local sends nothing: you review and send the email.
 
 [[IMG local-fases.png|Phases tab in CaseReady Local (test data, shown in Spanish).]]
 
@@ -464,7 +516,7 @@ The **Settings** module (**Configuración**) groups two sub-tabs:
 
 - **Reviewers:** grant or remove access by email and assign cases.
 - **AI budget:** the server caps monthly AI spending and reserves the maximum cost before each call. If a plan exceeds the budget, nothing is sent.
-- **Security:** authorized Google accounts only; clients do not see the form check or internal notes; every action is audited; the database is backed up before each server update.
+- **Security:** authorized Google accounts only; clients do not see the form check or internal notes; every action is audited; the database is backed up before each server update, every day (verified copy of the databases) and with a daily disk snapshot.
 
 **Email delivery (CaseReady Mailer)**
 
@@ -488,7 +540,9 @@ Notifications are sent by the **CaseReady Mailer** Apps Script of info@preparado
 | The AI button is grey | No provider has a key and acceptance | Set one up in **Settings › AI settings** |
 | A .command file won't open | macOS blocks downloaded files | **System Settings › Privacy & Security › Open Anyway** |
 | The A-Number isn't read from a PDF | The PDF is a scanned image | Check the OCR text and type the value by hand |
-| A citation shows "Not verified" | eCFR did not respond at that moment | Run the review again later; other citations are not affected |
+| A citation shows "Not verified" | The source did not respond at that moment, or the federal volume is very recent | Run the review again later; other citations are not affected |
+| A case is not under "Cases being watched" | It has no citation review, or it was saved before 12/24/2026 | Review the filing in **Motions & citations** |
+| A pro se motion asks for the attorney's signature | The filing does not say "pro se" | Choose **Pro se (no attorney)** under **Representation** and review again |
 | A lesson is not applied | It is still Proposed, or it is retired | Approve it; check the Approved list |
 | Import says the file is not a CaseReady lessons export | The file is not a lessons export, or it was edited | Export again from the other edition and import that file unchanged |
 | The motion deadline is missing | The decision date was not entered | Enter the date and click **Review** again |

@@ -157,9 +157,11 @@ Once the subscription is active, the work follows the User & Setup Guide:
 1. **Cases:** register the client's case with **Register case**, or open an existing one.
 2. **Reviewers:** assign the preparer and the attorney. Each gets an email with access.
 3. **Documents & Drive:** load the documents (handwritten ones too, with the client's authorization) and approve or annotate each one.
-4. **Form check** and **Motions & citations:** check the form against the documents and review filings and their citations.
+4. **Form check** and **Motions & citations:** check the form against the documents and review filings. Each citation is verified against its official source (eCFR, Title 8, the EOIR index, the federal index and circuit signals), and for pro se motions the EOIR-28 shows "N/A".
 5. **Corroborate information:** record the source that confirms each open point.
 6. **Analysis**, **Review & delivery:** generate the draft, record the preparer's and attorney's reviews and deliver the report to the client, who sees it in their portal with your firm's branding.
+
+**News:** every morning the **News** tab cross-checks new BIA and AG precedents, federal court of appeals decisions in immigration cases and Federal Register rules against your firm's cases (by their citations, their court's circuit and their topic), with alerts at three levels: Review now, Review and For your information (User & Setup Guide, chapter 5). Only your firm's cases are cross-checked.
 
 AI analysis is included in the plan. The server applies a monthly AI budget: if an analysis would exceed it, nothing is sent and CaseReady says so.
 

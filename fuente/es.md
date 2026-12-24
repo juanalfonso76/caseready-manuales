@@ -1,6 +1,6 @@
 ## 1. Qué es CaseReady
 
-CaseReady by formspreparer.com organiza los documentos de un expediente de inmigración, compara los formularios con los documentos de identidad y prepara un borrador de revisión con citas literales. No da asesoría legal: todo informe es un borrador hasta que una persona lo revisa y lo aprueba.
+CaseReady by formspreparer.com organiza los documentos de un expediente de inmigración, compara los formularios con los documentos de identidad prepara un borrador de revisión con citas literales y verifica las citas legales de mociones y escritos contra sus fuentes oficiales, con avisos diarios de precedentes y decisiones nuevas. No da asesoría legal: todo informe es un borrador hasta que una persona lo revisa y lo aprueba.
 
 Hay dos ediciones con la misma imagen (barra lateral oscura, acentos dorados y el logotipo CaseReady):
 
@@ -33,8 +33,8 @@ Si trabajas con más de una firma, el recuadro con el nombre de la firma en la b
 
 **Pantalla principal**
 
-- **Barra lateral:** Expedientes, Documentos y Drive, Análisis, Cotejo de formulario, Mociones y citas, Corroborar información, Revisión y entrega, Equipo, Suscripción (firmas suscritas) o Firmas (administración de la plataforma), Configuración, Revisores y Administración general.
-- **Cabecera:** el selector de idioma **ES / EN** cambia la interfaz y el idioma de los nuevos análisis; no traduce informes ya guardados.
+- **Barra lateral:** Expedientes, Documentos y Drive, Análisis, Cotejo de formulario, Mociones y citas, Corroborar información, Revisión y entrega, Novedades, Equipo, Suscripción (firmas suscritas) o Firmas (administración de la plataforma), Configuración, Revisores y Administración general.
+- **Cabecera:** el selector de idioma **ES / EN** cambia la interfaz, los mensajes de cada revisión (alertas, citas, plazos y datos) y el idioma de los nuevos análisis; no traduce informes ya guardados ni el texto de los documentos.
 - **Indicadores:** expedientes, entregas pendientes, informes disponibles y documentos aprobados.
 - **Expediente activo:** el recuadro dorado indica con qué expediente trabajas. Usa **Cambiar expediente** antes de cargar documentos de otro cliente.
 
@@ -150,13 +150,13 @@ Cada formulario guarda sus ediciones aceptadas, la tasa vigente, la página ofic
 | --- | --- | --- |
 | I-130 | 04/01/24 | $675 en papel / $625 en línea |
 | I-130A | 04/01/24 | Sin tasa propia; va con el I-130 |
-| I-131 | 04/22/26 (la 01/20/25 solo hasta el 20/12/2026) | Permiso de viaje: $630 en papel; $580 en línea con I-485 pendiente |
+| I-131 | 04/22/26 | Permiso de viaje: $630 en papel; $580 en línea con I-485 pendiente |
 | I-485 | 09/18/26 | $1,440 en papel / $1,390 en línea; menor de 14 con un padre $950 / $900 |
-| I-589 | — | $100 + tasa anual de asilo si el caso sigue pendiente |
+| I-589 | 07/28/26 | $100 + tasa anual de asilo si el caso sigue pendiente |
 | I-693 | 01/20/25 (la 03/09/23 solo si el médico firmó hasta el 2/7/2025) | $0 a USCIS; el cirujano civil cobra aparte |
 | I-765 | 08/21/25 (la 09/15/26 no se acepta) | $520 en papel / $470 en línea; asilo (c)(8) inicial $0 + $570 adicional |
 | I-864 e I-864A | 08/24/26 | $0 ante USCIS |
-| N-400 | 01/20/25 | $760 en papel / $710 en línea; reducida $380 solo en papel |
+| N-400 | 01/30/26 (la 01/20/25 solo hasta el 18/1/2027) | $760 en papel / $710 en línea; reducida $380 solo en papel |
 
 **Alertas propias de cada formulario**
 
@@ -166,7 +166,19 @@ Cada formulario guarda sus ediciones aceptadas, la tasa vigente, la página ofic
 | I-485 | Direcciones de envío nuevas desde el 1/12/2026 (plazo de gracia con matasellos hasta el 4/1/2027); el I-765 y el I-131 pagan aparte | Media / Info |
 | I-693 | Debe ir en el mismo paquete que el I-485; sobre sellado del cirujano civil (en línea: guardar original y sobre); edición 03/09/23 según la fecha de firma | Alta / Media |
 | I-765 | Edición 09/15/26 no aceptada; asilo (c)(8): 150 días de I-589 pendiente y tarifa adicional de $570 en pago separado; direcciones nuevas | Alta / Media |
-| N-400 | Parte 10 y tarifa (completa, reducida o exención); la reducción y la exención solo en papel; se puede presentar 90 días antes de cumplir la residencia | Media / Info |
+| N-400 | Edición nueva 01/30/26 (pide usuarios de redes sociales de los últimos 5 años); desde el 19/1/2027 solo esa edición. Parte 10 y tarifa (completa, reducida o exención); la reducción y la exención solo en papel; se puede presentar 90 días antes de cumplir la residencia | Media / Info |
+
+**Instrucciones de llenado de uscis.gov**
+
+Además de las reglas de presentación, la revisión previa aplica las instrucciones oficiales de cada formulario, con la página y la sección de donde sale cada alerta y la fecha en que se leyeron en uscis.gov:
+
+| Formulario | Qué revisa según sus instrucciones |
+| --- | --- |
+| I-130 (04/01/24) | Páginas de ediciones mezcladas, certificado de traducción completo, declaraciones de terceros sobre la buena fe del matrimonio |
+| I-485 (09/18/26) | Hojas adicionales con nombre y número A, registros policiales o judiciales en copia certificada, I-693 en el mismo paquete y reglas por categoría: K-1 (acta de matrimonio dentro de 90 días de la admisión), asilado y refugiado (un año de presencia física) y Ley de Ajuste Cubano (sin Suplemento A ni certificados de la policía local) |
+| I-589 (07/28/26) | Respuestas en inglés, sin fotografías ni copias adicionales por correo, dirección de residencia completa (Parte A.I, pregunta 8) y anexos a los que remite el formulario |
+
+La edición, las páginas y la sección citadas se confirman en uscis.gov antes de presentar; si USCIS cambia una instrucción, la regla se actualiza el día del cambio.
 
 **I-589 rellenable:** cuando el PDF tiene campos con nombres genéricos, CaseReady lee por su posición la dirección actual, la fecha de la última entrada, el I-94 y el número de pasaporte. Revisa estos valores con su cita.
 
@@ -180,22 +192,36 @@ La pestaña **Mociones y citas** revisa escritos legales del expediente: mocione
 
 [[IMG es-u-mode.png|Tarjetas de «Tipo de revisión».]]
 
-4. En una moción, elige el **Tipo de moción** y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final).
+4. En una moción, elige el **Tipo de moción** y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final). En **Representación** deja **Detectar en el escrito** o marca **Pro se (sin abogado)** o **Con abogado o representante**.
 5. Deja marcada la casilla **Cotejar los datos del escrito** (viene marcada) y pulsa **Revisar citas y moción**. El resultado queda guardado en **Revisiones guardadas** y se puede eliminar.
 6. Al final del resultado aparece **Siguiente paso: corroborar información**. Pulsa **Continuar a corroborar información** para registrar la fuente con la que confirmas cada requisito que falta, cada cita que no se pudo verificar y cada dato que no coincide (capítulo 7).
 
-**Control de citas con eCFR**
+**Control de citas**
 
-Para cada reglamento citado (8 C.F.R. y otros títulos del C.F.R.), CaseReady consulta eCFR (ecfr.gov) y muestra el encabezado vigente de la sección y un enlace **Ver en eCFR**. Solo se envía a eCFR el número de la norma; el texto del escrito no sale del servidor ni de la Mac.
+CaseReady verifica cada cita contra su fuente oficial. Solo se consulta el número de la norma o la cita; el texto del escrito no sale del servidor ni de la Mac. Cada cita muestra su estado, la explicación y un enlace para leerla en la fuente.
+
+| Tipo de cita | Fuente | Actualización |
+| --- | --- | --- |
+| Reglamentos (8 C.F.R. y otros títulos) | eCFR (ecfr.gov), versión vigente | En cada revisión |
+| Ley: INA y 8 U.S.C. | Texto oficial del Título 8 (Office of the Law Revision Counsel); enlace de lectura en GovInfo | Cada día |
+| Precedentes de la BIA y del AG (Matter of…, I&N Dec.) | Índice oficial de decisiones de EOIR (tomos 8 en adelante), con revocaciones y modificaciones | Cada día |
+| Casos federales (U.S., F.3d, F.4th, F. Supp.…) | Índice propio de más de 2 millones de casos federales, hecho con los archivos públicos de CourtListener | Cada semana |
+| Señales de los circuitos | Decisiones de los tribunales federales de apelación en GovInfo que rechazan o cuestionan un precedente de la BIA | Cada día |
 
 | Estado | Significado | Qué hacer |
 | --- | --- | --- |
-| Verificada en eCFR (verde) | La sección existe y está vigente; el párrafo y, si se citó textualmente, el texto aparecen en la versión vigente | Nada |
+| Verificada en eCFR / en el U.S. Code / en EOIR / en el índice federal (verde) | La cita existe con ese número, párrafo y nombre; un texto citado aparece en la versión vigente; un precedente no consta como revocado | Nada; en un precedente, revisa igualmente su historial en los tribunales federales |
 | Párrafo no encontrado (rojo) | La sección existe, pero no tiene el párrafo citado, por ejemplo (b)(9) | Corrige el párrafo en el escrito |
-| Texto citado no coincide (rojo) | Las palabras entre comillas no aparecen en la sección vigente | Copia el texto exacto desde eCFR |
-| No existe en eCFR / Sección derogada (rojo) | La norma no existe o ya no está vigente | Revisa la cita con el abogado |
-| Verificar en fuente oficial (ámbar) | Estatutos (INA, 8 U.S.C.) y jurisprudencia (Matter of…, casos federales): eCFR no los cubre | Verifícalos en la fuente oficial y su historial posterior |
-| Sin verificar (ámbar) | eCFR no respondió | Repite la revisión más tarde |
+| Texto citado no coincide (rojo) | Las palabras entre comillas no aparecen en la sección vigente | Copia el texto exacto de la fuente |
+| No existe / Sección derogada (rojo) | La norma, el precedente o el caso no existen, o la sección ya no está vigente | Revisa la cita con el abogado |
+| INA y 8 U.S.C. no coinciden (rojo) | El escrito empareja una sección del INA con una de 8 U.S.C. que no le corresponde | Corrige una de las dos |
+| El nombre no coincide (rojo) | La cita existe, pero corresponde a otra decisión o a otro caso | Revisa el nombre y el número |
+| Revocada o modificada (rojo) | EOIR indica que una decisión posterior la revocó o modificó (no cuenta si esa revocación se dejó sin efecto) | Cita la decisión vigente |
+| Revisar: un circuito la cuestionó (ámbar) | Un tribunal federal de apelación rechazó o cuestionó el precedente; se muestra la frase y el enlace | Lee la decisión: obliga en su circuito y conviene revisarla en los demás |
+| Verificar en fuente oficial (ámbar) | Leyes fuera del Título 8 (por ejemplo, 28 U.S.C.) o citas que CaseReady no cubre | Verifícalas en la fuente oficial |
+| Sin verificar (ámbar) | La fuente no respondió, o el tomo federal es muy reciente para el índice | Repite la revisión más tarde |
+
+Las señales de los circuitos son avisos para revisar, no un citador completo: CaseReady no sustituye la revisión del historial de un caso en Westlaw o Lexis.
 
 [[IMG mociones-citas.png|Citas de una moción de prueba: dos verificadas, una con párrafo inexistente y tres para verificación manual.]]
 
@@ -206,7 +232,10 @@ Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, reabrir
 - **Plazo:** CaseReady calcula el vencimiento con la regla de cada tipo (por ejemplo, 90 días para reabrir y 30 para reconsiderar ante la corte, según 8 C.F.R. § 1003.23(b)(1)) y lo marca **A tiempo**, **Urgente** (7 días o menos) o **Vencido**. Son días naturales desde la fecha indicada: puede haber excepciones o reglas especiales, que confirma el abogado.
 - **Contenido mínimo:** por ejemplo, hechos nuevos y pruebas en una moción para reabrir, o errores de hecho o de derecho con autoridad pertinente en una moción para reconsiderar.
 - **Forma:** número A, título, portada, orden propuesta (corte de inmigración), certificado de notificación y firma. La comparecencia del abogado (EOIR-28 / EOIR-27) y la tasa o la exención quedan como **Verificar en fuente oficial** si no aparecen en el escrito.
-- **Anexos mencionados:** lista los «Exhibit», «Tab» o «Anexo» citados para que compruebes que estén adjuntos.
+- **Anexos mencionados:** lista los «Exhibit», «Tab» o «Anexo» citados (una sola vez aunque un salto de línea los parta) para que compruebes que estén adjuntos.
+- **Pro se:** si el escrito dice que la persona comparece sin abogado («pro se», «appearing pro se», «por derecho propio»), o lo marcas en **Representación**, la comparecencia EOIR-28 / EOIR-27 queda **No aplica** (EOIR Policy Manual, Parte I, cap. 5.3), y se revisan la **Firma del solicitante (pro se)** en el bloque «Respectfully submitted» y la **Dirección y teléfono de quien firma**. Se avisa si el escrito pro se menciona un EOIR-28, si el expediente muestra un abogado anterior o si marcaste «con abogado» y el escrito dice pro se.
+- **Fechas:** compara la fecha de los certificados de traducción con la firma del documento traducido, la fecha de firma de cada declaración con los hechos que narra (una audiencia futura no cuenta como hecho pasado) y el año de la moción y del certificado de servicio con el año de presentación. Una fecha en blanco queda para completar al presentar.
+- **EOIR-33 adjunto:** se lee por secciones: la dirección nueva es la actual y la anterior («My OLD/FORMER address») se coteja con la que consta ante la corte.
 - **Normas de esta revisión:** las reglas en las que se basa la revisión también se verifican en eCFR cada vez, con su encabezado vigente.
 
 [[IMG es-u-legal-next.png|Citas del escrito y el paso siguiente: «Continuar a corroborar información» (datos ficticios).]]
@@ -258,6 +287,23 @@ Las revisiones guardadas antes del 12 de diciembre de 2026 conservan su resultad
 
 **Revisar datos dudosos con IA (opcional).** Si hay datos que no coinciden o faltan, aparece **Revisar datos dudosos con IA**. En el portal en línea usa Claude y pide marcar la autorización para enviar el texto del escrito y de los documentos. En CaseReady Local usa Ollama y el texto no sale de la Mac. Solo se acepta un valor si aparece literalmente en la cita de la página indicada; el resto se descarta.
 
+**Novedades: precedentes, circuitos y reglas nuevas**
+
+La pestaña **Novedades** muestra cada mañana lo nuevo de tres fuentes y a qué casos de la firma puede afectar: precedentes nuevos de la BIA y del AG (EOIR), decisiones de los tribunales federales de apelación en casos de inmigración (GovInfo) y documentos del Federal Register sobre el título 8 del C.F.R.
+
+Cada caso queda vigilado por la revisión de citas más reciente de cada escrito: los precedentes que cita, el circuito de su corte de inmigración (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º) y los temas del escrito.
+
+| Nivel | Cuándo aparece |
+| --- | --- |
+| Revisar ya | Un circuito rechaza o cuestiona un precedente que cita el caso, o la BIA o el AG lo revocan o modifican |
+| Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento) |
+| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario (por ejemplo, el asilo que se pide como alivio en una moción de cambio de sede) o una regla nueva sobre el tema |
+
+- El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación o Federal Register.
+- Pulsa el nombre de un caso para abrirlo en **Mociones y citas**; **Abrir la fuente** lleva a la decisión o al documento oficial.
+- **Casos que vigila** lista cada caso con su circuito, los precedentes citados y sus temas. Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito.
+- Las novedades no cambian ninguna revisión guardada: indican qué conviene leer antes de presentar.
+
 En el portal en línea, la pestaña la usa el administrador. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
 
 ## 6. Lecciones de la firma
@@ -297,7 +343,11 @@ Las lecciones se comparten entre el portal en línea y CaseReady Local con un ar
 2. En la otra edición, pulsa **Importar lecciones** y elige ese archivo. CaseReady indica cuántas lecciones son nuevas, cuántas se actualizaron y cuántas no cambiaron.
 3. Una lección solo se actualiza si llega una versión más nueva; una retirada en el origen también queda retirada en el destino.
 
-En el portal en línea, exportar e importar es solo para el propietario. Las señales nunca se exportan: se quedan en el servidor o en la Mac donde se generaron.
+En el portal en línea, exportar e importar es solo para el propietario. Las señales nunca se exportan en el archivo.
+
+**Sincronización automática con CaseReady Local:** en el portal, **Configuración › Lecciones › Sincronización con CaseReady Local** genera un **Código de conexión**. En la Mac, pégalo en **Configuración › Lecciones › Sincronización con el servidor**. Desde ahí, CaseReady Local envía solo, tras cada corroboración o aprobación (y cada 30 minutos), sus señales ya anonimizadas y sus lecciones aprobadas o retiradas, y recibe las del servidor. Nunca envía documentos, expedientes ni textos de clientes. Cada Mac usa su propio código (hasta 3 conectadas; la cuarta desconecta la más antigua), y **Sincronizar ahora** fuerza un envío.
+
+**Lecciones propuestas por CaseReady:** cuando el equipo corrige lo mismo varias veces, CaseReady propone la lección. También refuerza las alertas que aciertan: si un requisito de una moción resultó faltar de verdad en 2 o más escritos (40 % o más de las veces), propone «no lo descartes sin la cita literal del escrito». Las propuestas solo se aplican cuando se aprueban.
 
 **Qué no hace todavía:** el análisis general con IA (cronología y observaciones) no usa las lecciones. La pestaña está solo en la administración: clientes y revisores no la ven.
 
@@ -317,7 +367,7 @@ La pestaña **Corroborar información** registra con qué fuente confirmaste cad
 - **Observaciones del informe:** cada observación del borrador guardado.
 - **Revisión de moción y citas:** los puntos de la revisión de moción más reciente del expediente: cada requisito que **Falta** o que hay que **Verificar en fuente oficial**, y cada cita que no quedó **Verificada en eCFR**. Si todo se encontró y se verificó, lo indica y no quedan puntos.
 
-Para cada punto elige el **Estado de corroboración** (Pendiente, Corroborado contra fuente, Discrepancia encontrada o No se pudo corroborar), el **Tipo de fuente**, escribe el documento, la página, la referencia o la URL, y qué se cotejó con su resultado y limitaciones. Marca la confirmación y pulsa **Guardar corroboración**. La declaración del cliente no cuenta como corroboración independiente. Corroborar no aprueba el informe ni habilita la entrega. Si vuelves a revisar la misma moción, se muestran los puntos de la revisión nueva.
+Para cada punto elige el **Estado de corroboración** (Pendiente, Corroborado contra fuente, Discrepancia encontrada o No se pudo corroborar), el **Tipo de fuente**, escribe el documento, la página, la referencia o la URL, y qué se cotejó con su resultado y limitaciones. Marca la confirmación y pulsa **Guardar corroboración**. Cada punto se colorea según el estado guardado: verde si está corroborado, rojo si hay una discrepancia y gris si no se pudo corroborar; la caja **Corroboraciones completadas** los lista con un enlace a cada uno. La declaración del cliente no cuenta como corroboración independiente. Corroborar no aprueba el informe ni habilita la entrega. Si vuelves a revisar la misma moción, se muestran los puntos de la revisión nueva.
 
 [[IMG es-u-corro.png|Corroboración de un requisito que falta en una moción de prueba (datos ficticios).]]
 
@@ -407,7 +457,7 @@ Para activarlas en una Mac nueva se usa una sola vez **Activar actualizaciones a
 
 | Botón | Motor | Qué sale de la Mac | Cuándo usarlo |
 | --- | --- | --- | --- |
-| Analizar en este Mac | Ollama (qwen3:4b) | Nada | Expedientes pequeños o muy sensibles |
+| Analizar con Ollama | Ollama (qwen3:4b-instruct, recomendado) | Nada | Expedientes pequeños o muy sensibles |
 | Analizar con IA · proveedor | Claude, Gemini o ChatGPT, el que esté activo | El texto seleccionado, no el PDF | Expedientes grandes o cuando Ollama tarda demasiado |
 
 Antes de enviar a una IA externa aparece una confirmación con la empresa, el modelo, los documentos, las páginas y las llamadas. Puedes **Cancelar** un análisis en curso.
@@ -425,9 +475,11 @@ Las claves se guardan en un archivo que solo tu usuario de la Mac puede leer y n
 
 **Papelera del expediente:** en Local, **Eliminar documento** (o **Eliminar D3 (copia)** desde Duplicados) pide una segunda confirmación y mueve el documento a la papelera, al final de **Documentos**. **Recuperar** lo devuelve con su aprobación u observación.
 
-**Lecciones en Local:** la subpestaña **Configuración › Lecciones** funciona como en el capítulo 6; las señales y lecciones de Local se quedan en la Mac hasta que las exportes.
+**Lecciones en Local:** la subpestaña **Configuración › Lecciones** funciona como en el capítulo 6. Con el código de conexión, Local sincroniza solo sus señales anonimizadas y sus lecciones con el servidor; las lecciones que apruebas en Local se aplican a todas las firmas.
 
-**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5), con las mismas tarjetas de **Tipo de revisión** y el botón **Continuar a corroborar información**. Solo consulta ecfr.gov con el número de cada norma; el texto no sale de la Mac. El cotejo de datos usa los documentos guardados en la Mac y, si lo pides, Ollama. **Corroborar información** muestra también los puntos de la revisión de moción más reciente.
+**Interfaz en inglés:** el botón **EN** traduce toda la interfaz de Local, incluidas las alertas y las explicaciones de las citas, y se recuerda al reabrir; **ES** vuelve al español.
+
+**Mociones y citas en Local:** la pestaña **Mociones y citas** revisa los escritos guardados en la Mac (capítulo 5), con las mismas tarjetas de **Tipo de revisión** y el botón **Continuar a corroborar información**. Verifica las citas como el portal (capítulo 5): eCFR, el Título 8 oficial, el índice de EOIR y las señales de los circuitos se descargan a la Mac; los casos federales se consultan al servidor de CaseReady con el código de conexión y solo envían la cita. El texto no sale de la Mac. Las novedades se ven en el portal en línea. El cotejo de datos usa los documentos guardados en la Mac y, si lo pides, Ollama. **Corroborar información** muestra también los puntos de la revisión de moción más reciente.
 
 **Páginas en blanco en Local:** con el lector de PDF actualizado, una página sin texto queda marcada «sin texto legible» y no detiene la lectura. La lectura de manuscritos con IA es solo del portal en línea.
 
@@ -437,7 +489,7 @@ La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada ta
 
 1. **Documentos recibidos**, **Documentos aprobados** y **Análisis documental** se marcan solas con lo que ya hay en la Mac. Las demás las marcas con **Marcar**; al marcar una fase, las anteriores quedan completas.
 2. **Desmarcar** quita esa fase y las siguientes que marcaste a mano.
-3. **Avisar al cliente** abre un borrador de correo en tu app de correo, con la fase alcanzada y la lista de fases, en el idioma elegido con ES / EN. CaseReady Local no envía nada: tú revisas y envías el correo.
+3. **Avisar a la firma** abre un borrador de correo para la firma (el correo de la firma es obligatorio al crear el expediente) en tu app de correo, con la fase alcanzada y la lista de fases, en el idioma elegido con ES / EN. CaseReady Local no envía nada: tú revisas y envías el correo.
 
 [[IMG local-fases.png|Pestaña Fases en CaseReady Local (datos de prueba).]]
 
@@ -462,7 +514,7 @@ El módulo **Configuración** agrupa dos subpestañas:
 
 - **Revisores:** da o quita acceso por correo y asigna expedientes.
 - **Presupuesto de IA:** el servidor limita el gasto mensual de IA y reserva el costo máximo antes de cada llamada. Si el plan supera el presupuesto, no se envía nada.
-- **Seguridad:** solo cuentas de Google autorizadas; el cliente no ve el cotejo ni las notas internas; cada acción queda en la auditoría; la base se respalda antes de cada actualización del servidor.
+- **Seguridad:** solo cuentas de Google autorizadas; el cliente no ve el cotejo ni las notas internas; cada acción queda en la auditoría; la base se respalda antes de cada actualización del servidor, cada día (copia verificada de las bases) y con una instantánea diaria del disco.
 
 **Envío de correos (CaseReady Mailer)**
 
@@ -486,7 +538,9 @@ Los avisos salen por el Apps Script **CaseReady Mailer** de info@preparadordefor
 | El botón IA está gris | Ningún proveedor tiene clave y aceptación | Configúralo en **Configuración › Configuración IA** |
 | Un archivo .command no abre | macOS bloquea archivos descargados | **Configuración del Sistema › Privacidad y seguridad › Abrir de todos modos** |
 | No se lee el número A de un PDF | El PDF es una imagen escaneada | Revisa el texto OCR y escribe el valor a mano |
-| Una cita sale «Sin verificar» | eCFR no respondió en ese momento | Repite la revisión más tarde; las demás citas no se ven afectadas |
+| Una cita sale «Sin verificar» | La fuente no respondió en ese momento, o el tomo federal es muy reciente | Repite la revisión más tarde; las demás citas no se ven afectadas |
+| Un caso no aparece en «Casos que vigila» | No tiene revisión de citas, o se guardó antes del 24/12/2026 | Revisa el escrito en **Mociones y citas** |
+| La moción pro se pide la firma del abogado | El escrito no dice «pro se» | Marca **Pro se (sin abogado)** en **Representación** y vuelve a revisar |
 | Una lección no se aplica | Sigue Propuesta o está retirada | Apruébala; revisa la lista de Aprobadas |
 | Importar dice «no es una exportación de lecciones» | El archivo no es una exportación de lecciones o se modificó | Vuelve a exportar desde la otra edición e importa ese archivo sin cambios |
 | El plazo de la moción no aparece | Falta la fecha de la decisión | Escribe la fecha y vuelve a pulsar **Revisar** |

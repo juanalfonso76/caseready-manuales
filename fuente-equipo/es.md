@@ -157,9 +157,11 @@ Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 1. **Expedientes:** registra el expediente del cliente con **Registrar expediente**, o abre uno existente.
 2. **Revisores:** asigna el preparador y el abogado. Cada uno recibe un correo con acceso.
 3. **Documentos y Drive:** carga los documentos (también manuscritos, con autorización del cliente) y aprueba u observa cada uno.
-4. **Cotejo de formulario** y **Mociones y citas:** coteja la planilla con los documentos y revisa los escritos y sus citas.
+4. **Cotejo de formulario** y **Mociones y citas:** coteja la planilla con los documentos y revisa los escritos. Cada cita se verifica contra su fuente oficial (eCFR, Título 8, índice de EOIR, índice federal y señales de los circuitos), y en las mociones pro se el EOIR-28 queda «No aplica».
 5. **Corroborar información:** registra la fuente con la que confirmas cada punto pendiente.
 6. **Análisis**, **Revisión y entrega:** genera el borrador, registra las revisiones del preparador y del abogado y entrega el informe al cliente, que lo ve en su portal con la marca de tu firma.
+
+**Novedades:** cada mañana la pestaña **Novedades** cruza los precedentes nuevos de la BIA y del AG, las decisiones de los tribunales federales de apelación en casos de inmigración y las reglas del Federal Register con los casos de tu firma (por sus citas, el circuito de su corte y el tema), y avisa en tres niveles: Revisar ya, Revisar y Para tu información (Manual de usuario, capítulo 5). Solo se cruzan los casos de tu firma.
 
 El análisis con IA está incluido en el plan. El servidor aplica un presupuesto mensual de IA: si un análisis lo superaría, no se envía nada y CaseReady lo indica.
 
