@@ -1,0 +1,7 @@
+# Etiqueta de cada edición y su commit. Al subir este archivo a main, GitHub crea las etiquetas que falten.
+manual-v12 ad408c46398433c5290d266ef0c5a42bd1e9e2d1
+manual-v13.5 6c27ed8d0ca7c87664384dbc243ac1b2ac5b5281
+manual-v17.3 a72dc8be37af675de92862a6a16c99348a8222b4
+manual-v17.69 617a80348a36045ff0f7ed71ab279200dbf935a9
+manual-v17.70 1ecbead426b0eb01337b4b3ecc4fa06c1428aae6
+manual-v17.74 049928a26f71a9afe319bec2b2867744bbbcdf15

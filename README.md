@@ -17,7 +17,7 @@ Repositorio con todas las ediciones del manual de usuario de CaseReady by formsp
 1. Edita `fuente/es.md` y `fuente/en.md` (y la versión y fecha en `fuente/build.py`).
 2. Genera los PDF con `python3 build.py`.
 3. Copia los PDF a `versiones/<versión>-<fecha>/` y reemplaza los de `ultima-edicion/`.
-4. Añade la entrada en `CHANGELOG.md`, haz un commit y crea la etiqueta `manual-<versión>` (por ejemplo `git tag manual-v13.5`).
+4. Añade la entrada en `CHANGELOG.md` y haz un commit. Después añade al final de `etiquetas.txt` la línea `manual-<versión> <commit>` y súbela: GitHub crea la etiqueta solo (flujo `.github/workflows/etiquetas.yml`). También vale `git tag` + `git push --tags` desde un equipo que pueda subir etiquetas.
 
 Para ver una edición anterior: `git checkout manual-v12` (y `git checkout main` para volver).
 

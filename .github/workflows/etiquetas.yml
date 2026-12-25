@@ -1,0 +1,24 @@
+name: Etiquetas de las ediciones
+on:
+  push:
+    branches: [main]
+    paths: [etiquetas.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  etiquetas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Crear las etiquetas que falten
+        run: |
+          git fetch --tags --quiet
+          grep -Ev '^\s*(#|$)' etiquetas.txt | while read -r tag sha; do
+            if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then echo "Ya existe: $tag"; continue; fi
+            git cat-file -e "$sha^{commit}" || { echo "No existe el commit $sha de $tag"; exit 1; }
+            git tag "$tag" "$sha" && echo "Creada: $tag -> $sha"
+          done
+          git push origin --tags
