@@ -505,23 +505,24 @@ Besides the emails to the client and the assigned team, each firm administrator 
 | One email per update | An email as soon as a case moves to a new phase | — |
 | No email | No phase emails | No News emails (you still see them in the dashboard) |
 
+In **Email language** you choose whether they arrive in Spanish or English.
+
 [[IMG en-u-avisos-correo.png|Each administrator's email preferences.]]
 
 - The daily summary goes out only if there were updates or new alerts; an alert already sent is not repeated.
 - Emails carry no documents or filing text: only the case code, its title, the phase or the decision's name.
 - Preparers and attorneys do not get these notices: they keep receiving the phase emails for their assigned cases.
 - During daylight saving time the summary arrives one hour later (9:00 a.m. Eastern).
-- These emails are currently sent in Spanish.
 
-[[IMG es-u-correo-resumen.png|Example daily summary (fictitious firm and cases; the email is in Spanish).]]
+[[IMG en-u-correo-resumen.png|Example daily summary in English (fictitious firm and cases).]]
 
-[[IMG es-u-correo-fase.png|Example phase email (fictitious firm and case; the email is in Spanish).]]
+[[IMG en-u-correo-fase.png|Example phase email in English (fictitious firm and case).]]
 
 **Examples.**
 
 - *The owner wants to know everything without a flood of emails:* leave **Daily summary** on both options. Every morning she gets one email with the cases that moved and the new News alerts; on days with nothing, no email.
 - *The administrator who assigns work wants to know right away when a case goes to the attorney:* choose **One email per update** for phases and **No email** for News; news stays visible in the dashboard.
-- *A "Review now" alert:* it shows in orange on the badge, leads the dashboard box and the summary subject says "1 para revisar ya". Open **News**, read the decision with **Open the source** and review the case's filing before filing.
+- *A "Review now" alert:* it shows in orange on the badge, leads the dashboard box and the summary subject says "1 to review now". Open **News**, read the decision with **Open the source** and review the case's filing before filing.
 
 **Preparer and attorney portal**
 

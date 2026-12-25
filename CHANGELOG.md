@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## v17.80 · 25 de diciembre de 2026
+- Capítulo 7 y Manual de CaseReady Equipo: los avisos por correo para administradores pueden llegar en español o en inglés (**Idioma de los correos**); correos de ejemplo en inglés en la versión en inglés.
+- Corresponde al portal v17.80.
+
 ## v17.79 · 25 de diciembre de 2026
 - Capítulo 7, nueva sección **Avisos para los administradores**: insignia y aviso en el panel con los avisos nuevos de Novedades, etiqueta «Nuevo», preferencias de correo (resumen diario, un correo por cada avance o sin correo), ejemplos de uso, diagrama y correos de ejemplo (resumen diario y avance de fase) con firma y casos ficticios.
 - Capítulo 5: tipo de moción **Reabrir una orden en ausencia** (motivo, plazo y tasa según el motivo) y **texto resaltado de cada cita** (frase del escrito y pasaje oficial con coincidencias y diferencias), con captura.

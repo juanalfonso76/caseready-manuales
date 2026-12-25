@@ -503,6 +503,8 @@ Además de los correos al cliente y al equipo asignado, cada administrador de la
 | Un correo por cada avance | Un correo en el momento en que un expediente avanza de fase | — |
 | Sin correo | No recibes correos de fases | No recibes correos de Novedades (los sigues viendo en el panel) |
 
+En **Idioma de los correos** eliges si te llegan en español o en inglés.
+
 [[IMG es-u-avisos-correo.png|Preferencias de correo de cada administrador.]]
 
 - El resumen diario sale solo si hubo avances o avisos nuevos; un aviso ya enviado no se repite.

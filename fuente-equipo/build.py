@@ -9,10 +9,10 @@ LOGO_URI = 'data:image/svg+xml;base64,' + base64.b64encode((HERE / 'logo.svg').r
 
 T = {
  'es': dict(title='Manual de CaseReady Equipo', sub='Para firmas · Alta e invitaciones · Equipo y roles · Marca · Suscripción y pagos · Privacidad y soporte',
-            ver='Versión del portal v17.79 · 25 de diciembre de 2026', toc='Contenido', note='Apoyo documental, no asesoría legal. Toda conclusión requiere revisión del profesional autorizado. Las capturas usan datos ficticios.',
+            ver='Versión del portal v17.80 · 25 de diciembre de 2026', toc='Contenido', note='Apoyo documental, no asesoría legal. Toda conclusión requiere revisión del profesional autorizado. Las capturas usan datos ficticios.',
             pg='Página', file='CaseReady Equipo - Manual para firmas (ES).pdf'),
  'en': dict(title='CaseReady Team Guide', sub='For firms · Onboarding and invitations · Team and roles · Branding · Subscription and payments · Privacy and support',
-            ver='Portal version v17.79 · December 25, 2026', toc='Contents', note='Document support, not legal advice. Every conclusion requires review by an authorized professional. Screenshots use fictitious data.',
+            ver='Portal version v17.80 · December 25, 2026', toc='Contents', note='Document support, not legal advice. Every conclusion requires review by an authorized professional. Screenshots use fictitious data.',
             pg='Page', file='CaseReady Team - Firm Guide (EN).pdf'),
 }
 
