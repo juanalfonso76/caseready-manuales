@@ -161,7 +161,9 @@ Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 5. **Corroborar información:** registra la fuente con la que confirmas cada punto pendiente.
 6. **Análisis**, **Revisión y entrega:** genera el borrador, registra las revisiones del preparador y del abogado y entrega el informe al cliente, que lo ve en su portal con la marca de tu firma.
 
-**Novedades:** cada mañana la pestaña **Novedades** cruza los precedentes nuevos de la BIA y del AG, las decisiones de los tribunales federales de apelación en casos de inmigración y las reglas del Federal Register con los casos de tu firma (por sus citas, el circuito de su corte y el tema), y avisa en tres niveles: Revisar ya, Revisar y Para tu información (Manual de usuario, capítulo 5). Solo se cruzan los casos de tu firma.
+**Novedades:** cada mañana, hacia las 6:40 a. m. (hora del Este), la pestaña **Novedades** cruza los precedentes nuevos de la BIA y del AG, las decisiones de los tribunales federales de apelación en casos de inmigración y las reglas del Federal Register con los casos de tu firma (por sus citas, el circuito de su corte y el tema), y avisa en tres niveles: Revisar ya, Revisar y Para tu información. Solo se cruzan los casos de tu firma, y de cada escrito se guarda solo su perfil (citas, corte y temas), nunca el texto. Cómo leer cada aviso y qué hacer con cada nivel: Manual de usuario, capítulo 5.
+
+[[IMG es-eq-news.png|Novedades con avisos de una prueba con casos reales del 24/12/2026 (nombres sustituidos por «Caso 1…4»).]]
 
 El análisis con IA está incluido en el plan. El servidor aplica un presupuesto mensual de IA: si un análisis lo superaría, no se envía nada y CaseReady lo indica.
 

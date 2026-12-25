@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## v17.74 · 25 de diciembre de 2026
+- Capítulo 5, nueva sección **Novedades: el vigilante diario (listener)**: fuentes y horario (cada día hacia las 6:40 a. m., hora del Este), qué guarda de cada caso (perfil, nunca el texto), niveles, cómo leer un aviso, qué hacer en cada nivel y el resultado de la prueba con cuatro casos reales del 24/12/2026 (4 novedades, 5 avisos). Capturas nuevas de **Casos que vigila** y del primer aviso (nombres sustituidos por «Caso 1…4»).
+- Capítulo 5, **Anexos dentro del mismo PDF**: recibo de pago de EOIR como tasa pagada, dirección actual y anterior cotejadas con el EOIR-33 (también en español y escaneado a dos columnas), ZIP con o sin los 4 dígitos finales. Capturas con datos ficticios.
+- Manual de CaseReady Equipo v17.74: Novedades con horario, qué se guarda y captura.
+- Corresponde al portal v17.74 y a CaseReady Local 2026.12.25.1.
+
 ## v17.70 · 24 de diciembre de 2026
 - Capítulo 5, **Novedades**: captura nueva (ES y EN) con avisos reales del 24/12/2026 (precedentes de la BIA y decisiones de los circuitos); los nombres de los casos se sustituyeron por «Caso 1…4».
 - Corresponde al portal v17.70 (temas de cada aviso con su nombre, circuito traducido en inglés) y a CaseReady Local 2026.12.24.12.

@@ -285,28 +285,61 @@ Reviews saved before December 12, 2026 keep their result; run the motion review 
 
 [[IMG en-u-datos.png|Data check of a test motion: A-number and address to review (fictitious data).]]
 
+**Exhibits inside the same PDF.** If the filing includes its exhibits in the same file, CaseReady separates the filing, the proposed order and each exhibit (by its "EXHIBIT A", "Tab 3" or "Anexo B" cover) and lists them under **Documents inside the file**; each part is checked as a separate document. Scanned pages are read with OCR.
+
+- **Fee paid:** the EOIR payment receipt ("Payment Receipt", with its "Payment Tracking ID") or the EOIR-26A counts as "Fee paid or fee waiver request".
+- **EOIR-33:** the filing's current address is checked against the form's new address, and the previous address ("address of record with the Court was…") against the former one. It works with the Spanish form and with two-column scans. A cover page that only describes the EOIR-33 does not replace the form.
+- ZIP codes match with or without the last 4 digits (65536 = 65536-3720 = 655363720).
+
+[[IMG en-u-tasa.png|EOIR payment receipt in Exhibit A: the fee is "Present" (fictitious data).]]
+
+[[IMG en-u-anexos.png|Data check of a motion to reopen with its exhibits: current and previous address confirmed with the scanned EOIR-33 in Exhibit B (fictitious data).]]
+
+Reviews saved before December 25, 2026 keep their result; review the motion again to see the exhibits with these rules.
+
 **Review uncertain data with AI (optional).** When data does not match or is missing, **Review uncertain data with AI** appears. In the online portal it uses Claude and asks you to tick the authorization to send the text of the filing and the documents. In CaseReady Local it uses Ollama and the text never leaves the Mac. A value is accepted only if it appears literally in the quote from the stated page; the rest is discarded.
 
-**News: new precedents, circuit decisions and rules**
+**News: the daily watcher (listener)**
 
-The **News** tab shows every morning what is new from three sources and which of the firm's cases it may affect: new BIA and AG precedents (EOIR), federal court of appeals decisions in immigration cases (GovInfo) and Federal Register documents on Title 8 of the C.F.R.
+Every morning CaseReady checks three official sources and cross-checks what is new against the firm's cases. The result appears in the **News** tab. Nothing needs to be set up: each filing only needs a saved citation review.
 
-Each case is watched through the most recent citation review of each filing: the precedents it cites, the circuit of its immigration court (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th) and the filing's topics.
+| Source | What it brings | When |
+| --- | --- | --- |
+| BIA and AG (EOIR precedent index, justice.gov/eoir) | New precedents, with their headnote and the precedents they overrule or modify | Daily |
+| Federal courts of appeals (GovInfo) | Circuit decisions in immigration cases and the precedents they cite, follow or reject | Daily |
+| Federal Register | New rules and notices on Title 8 of the C.F.R. | Daily |
+
+The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sources were last checked and how many cases have a citation review.
+
+**What it watches in each case.** CaseReady uses the latest citation review of each filing and stores only its profile, never the text: the precedents it cites, the immigration court and its circuit (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th), the filing's topics and whether the person appears pro se. The main topic comes from the motion type (change of venue, reopen or reconsider, in absentia order, continuance); the others come from the text (for example, asylum requested as relief).
+
+[[IMG en-u-news-casos.png|Watched cases: circuit, cited precedents, topics and pro se for each test case (names replaced with "Case 1…4").]]
+
+**Alert levels.**
 
 | Level | When it appears |
 | --- | --- |
-| Review now | A circuit rejects or questions a precedent the case cites, or the BIA or AG overrule or modify it |
-| Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent covers the motion's main topic (change of venue, reopen or reconsider, in absentia order, continuance) |
-| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic (for example, asylum requested as relief in a change of venue motion) or a new rule on the topic |
+| Review now | A circuit rejects or questions a precedent the case cites, or the BIA or AG overrules or modifies it |
+| Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent deals with the motion's main topic |
+| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic, or a new rule on the topic |
 
-[[IMG en-u-news.png|News tab with real alerts from 12/24/2026; case names were replaced with "Case 1…4".]]
+**How to read an alert.** Each news item shows the source and date, the decision's name with **Open the source**, its headnote, the topics and, below, one alert per affected case: the level, the case (click it to open it in **Motions & citations**) and the reason ("Same topic as the case…", "Cites a precedent of the case…", "Case's circuit").
+
+[[IMG en-u-news-aviso.png|Summary and first alert from the 12/24/2026 test: a new BIA precedent on motions to reopen, marked "Review" for Case 1.]]
+
+**What to do at each level.**
+
+- **Review now:** read the decision before filing. If the precedent the filing cites was overruled, modified or rejected in its circuit, fix or justify the citation.
+- **Review:** read the decision and decide whether to cite or distinguish it in the filing.
+- **For your information:** no change needed; it keeps you current on the circuit and the topic.
+
+**Test with real cases (12/24/2026).** With four real test filings loaded, names replaced (a motion to reopen an in absentia order in San Antonio and three change-of-venue motions in Chicago, Miami and Dallas), the watcher found 4 news items and 5 alerts, none of them "Review now": two new BIA precedents on motions to reopen (Review, Case 1), a 5th Circuit decision on in absentia orders (For your information, Cases 1 and 4) and a 7th Circuit decision on asylum (For your information, Case 2).
 
 - The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals or Federal Register.
-- Click a case name to open it in **Motions & citations**; **Open the source** goes to the official decision or document.
-- **Cases being watched** lists each case with its circuit, cited precedents and topics. A review saved before December 24, 2026 has no court or topics: review the filing again.
-- News never changes a saved review: it points to what is worth reading before filing.
+- A review saved before December 24, 2026 has no court or topics: review the filing again so the case is watched by circuit and topic.
+- News never changes a saved review or assesses the merits: it points to what is worth reading before filing.
 
-In the online portal the administrator uses this tab. In CaseReady Local it is in the sidebar as **Mociones y citas** and works the same way with the documents stored on the Mac.
+In the online portal, the administrator uses this tab and it only covers the firm's own cases. In CaseReady Local it is in the sidebar under **Mociones y citas** and works the same way with the documents stored on the Mac.
 
 ## 6. Firm lessons
 

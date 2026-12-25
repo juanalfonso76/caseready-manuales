@@ -285,28 +285,61 @@ Las revisiones guardadas antes del 12 de diciembre de 2026 conservan su resultad
 
 [[IMG es-u-datos.png|Cotejo de datos de una moción de prueba: número A y dirección para revisar (datos ficticios).]]
 
+**Anexos dentro del mismo PDF.** Si el escrito trae sus anexos en el mismo archivo, CaseReady separa el escrito, la orden propuesta y cada anexo (por su portada «EXHIBIT A», «Tab 3» o «Anexo B») y los lista en **Documentos dentro del archivo**; cada parte se coteja como un documento distinto. Las páginas escaneadas se leen con OCR.
+
+- **Tasa pagada:** el recibo de pago de EOIR («Payment Receipt», con su «Payment Tracking ID») o el EOIR-26A cuenta como «Tasa pagada o solicitud de exención».
+- **EOIR-33:** la dirección actual del escrito se coteja con la dirección nueva del formulario y la dirección anterior («address of record with the Court was…») con la anterior. Funciona con el formulario en español y con escaneos a dos columnas. Una portada que solo describe el EOIR-33 no sustituye al formulario.
+- El ZIP se compara con o sin los 4 dígitos finales (65536 = 65536-3720 = 655363720).
+
+[[IMG es-u-tasa.png|Recibo de pago de EOIR en el Exhibit A: la tasa queda «Presente» (datos ficticios).]]
+
+[[IMG es-u-anexos.png|Cotejo de una moción para reabrir con sus anexos: dirección actual y anterior confirmadas con el EOIR-33 escaneado del Exhibit B (datos ficticios).]]
+
+Las revisiones guardadas antes del 25 de diciembre de 2026 conservan su resultado; vuelve a revisar la moción para ver los anexos con estas reglas.
+
 **Revisar datos dudosos con IA (opcional).** Si hay datos que no coinciden o faltan, aparece **Revisar datos dudosos con IA**. En el portal en línea usa Claude y pide marcar la autorización para enviar el texto del escrito y de los documentos. En CaseReady Local usa Ollama y el texto no sale de la Mac. Solo se acepta un valor si aparece literalmente en la cita de la página indicada; el resto se descarta.
 
-**Novedades: precedentes, circuitos y reglas nuevas**
+**Novedades: el vigilante diario (listener)**
 
-La pestaña **Novedades** muestra cada mañana lo nuevo de tres fuentes y a qué casos de la firma puede afectar: precedentes nuevos de la BIA y del AG (EOIR), decisiones de los tribunales federales de apelación en casos de inmigración (GovInfo) y documentos del Federal Register sobre el título 8 del C.F.R.
+CaseReady revisa cada mañana tres fuentes oficiales y cruza lo nuevo con los casos de la firma. El resultado aparece en la pestaña **Novedades**. No hace falta hacer nada para que funcione: basta con que cada escrito tenga su revisión de citas guardada.
 
-Cada caso queda vigilado por la revisión de citas más reciente de cada escrito: los precedentes que cita, el circuito de su corte de inmigración (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º) y los temas del escrito.
+| Fuente | Qué trae | Cuándo |
+| --- | --- | --- |
+| BIA y AG (índice de precedentes de EOIR, justice.gov/eoir) | Precedentes nuevos, con su encabezado (headnote) y los precedentes que revocan o modifican | Cada día |
+| Tribunales federales de apelación (GovInfo) | Decisiones de los circuitos en casos de inmigración y los precedentes que citan, siguen o rechazan | Cada día |
+| Federal Register | Reglas y avisos nuevos sobre el título 8 del C.F.R. | Cada día |
+
+La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña se ve la hora de la última revisión de las fuentes y cuántos casos tienen revisión de citas.
+
+**Qué vigila de cada caso.** CaseReady usa la revisión de citas más reciente de cada escrito y guarda solo su perfil, nunca el texto: los precedentes que cita, la corte de inmigración y su circuito (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º), los temas del escrito y si la persona comparece pro se. El tema principal sale del tipo de moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento); los demás, del texto (por ejemplo, el asilo que se pide como alivio).
+
+[[IMG es-u-news-casos.png|Casos que vigila: circuito, precedentes citados, temas y pro se de cada caso de prueba (nombres sustituidos por «Caso 1…4»).]]
+
+**Niveles de aviso.**
 
 | Nivel | Cuándo aparece |
 | --- | --- |
 | Revisar ya | Un circuito rechaza o cuestiona un precedente que cita el caso, o la BIA o el AG lo revocan o modifican |
-| Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento) |
-| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario (por ejemplo, el asilo que se pide como alivio en una moción de cambio de sede) o una regla nueva sobre el tema |
+| Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción |
+| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario o una regla nueva sobre el tema |
 
-[[IMG es-u-news.png|Pestaña Novedades con avisos reales del 24/12/2026; los nombres de los casos se sustituyeron por «Caso 1…4».]]
+**Cómo leer un aviso.** Cada novedad muestra la fuente y la fecha, el nombre de la decisión con **Abrir la fuente**, su encabezado, los temas y, debajo, un aviso por cada caso afectado: el nivel, el caso (pulsa para abrirlo en **Mociones y citas**) y el motivo («Mismo tema del caso…», «Cita un precedente del caso…», «Circuito del caso»).
+
+[[IMG es-u-news-aviso.png|Resumen y primer aviso de la prueba del 24/12/2026: un precedente nuevo de la BIA sobre mociones para reabrir, marcado «Revisar» para el Caso 1.]]
+
+**Qué hacer con cada nivel.**
+
+- **Revisar ya:** lee la decisión antes de presentar. Si el precedente que cita el escrito fue revocado, modificado o rechazado en su circuito, corrige o justifica la cita.
+- **Revisar:** lee la decisión y decide si conviene citarla o distinguirla en el escrito.
+- **Para tu información:** no exige cambios; sirve para estar al día del circuito y del tema.
+
+**Prueba con casos reales (24/12/2026).** Con cuatro escritos reales de prueba cargados, con los nombres sustituidos (una moción para reabrir una orden en ausencia en San Antonio y tres de cambio de sede en Chicago, Miami y Dallas), el vigilante encontró 4 novedades y 5 avisos, ninguno de «Revisar ya»: dos precedentes nuevos de la BIA sobre mociones para reabrir (Revisar, Caso 1), una decisión del 5.º Circuito sobre órdenes en ausencia (Para tu información, Casos 1 y 4) y una del 7.º Circuito sobre asilo (Para tu información, Caso 2).
 
 - El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación o Federal Register.
-- Pulsa el nombre de un caso para abrirlo en **Mociones y citas**; **Abrir la fuente** lleva a la decisión o al documento oficial.
-- **Casos que vigila** lista cada caso con su circuito, los precedentes citados y sus temas. Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito.
-- Las novedades no cambian ninguna revisión guardada: indican qué conviene leer antes de presentar.
+- Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito para que el caso quede vigilado por circuito y tema.
+- Las novedades no cambian ninguna revisión guardada ni valoran el fondo: indican qué conviene leer antes de presentar.
 
-En el portal en línea, la pestaña la usa el administrador. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
+En el portal en línea, la pestaña la usa el administrador y solo cruza los casos de su firma. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
 
 ## 6. Lecciones de la firma
 

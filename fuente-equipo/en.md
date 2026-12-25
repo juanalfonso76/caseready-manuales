@@ -161,7 +161,9 @@ Once the subscription is active, the work follows the User & Setup Guide:
 5. **Corroborate information:** record the source that confirms each open point.
 6. **Analysis**, **Review & delivery:** generate the draft, record the preparer's and attorney's reviews and deliver the report to the client, who sees it in their portal with your firm's branding.
 
-**News:** every morning the **News** tab cross-checks new BIA and AG precedents, federal court of appeals decisions in immigration cases and Federal Register rules against your firm's cases (by their citations, their court's circuit and their topic), with alerts at three levels: Review now, Review and For your information (User & Setup Guide, chapter 5). Only your firm's cases are cross-checked.
+**News:** every morning, around 6:40 a.m. (Eastern), the **News** tab cross-checks new BIA and AG precedents, federal court of appeals decisions in immigration cases and Federal Register rules against your firm's cases (by their citations, their court's circuit and topic), and alerts at three levels: Review now, Review and For your information. Only your firm's cases are cross-checked, and only each filing's profile is stored (citations, court and topics), never its text. How to read each alert and what to do at each level: User Guide, chapter 5.
+
+[[IMG en-eq-news.png|News with alerts from a 12/24/2026 test with real cases (names replaced with "Case 1…4").]]
 
 AI analysis is included in the plan. The server applies a monthly AI budget: if an analysis would exceed it, nothing is sent and CaseReady says so.
 
