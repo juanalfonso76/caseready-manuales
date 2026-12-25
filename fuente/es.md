@@ -7,7 +7,7 @@ Hay dos ediciones con la misma imagen (barra lateral oscura, acentos dorados y e
 | Edición | Dónde corre | Para quién | IA disponible |
 | --- | --- | --- | --- |
 | Portal en línea | formspreparer.com/caseready | Administradores, preparadores, revisores y clientes | Claude (Anthropic), solo con autorización |
-| CaseReady Local | La Mac del preparador (http://127.0.0.1:3217) | Uso personal del preparador | Ollama en la Mac, o Claude, Gemini o ChatGPT con el botón IA |
+| CaseReady Local | La Mac del preparador (http://127.0.0.1:3217) | Uso personal del preparador | Claude (recomendado) u Ollama en la Mac; también Gemini o ChatGPT con el botón IA |
 
 El portal en línea sirve a la vez para la **Revisión por caso** (el servicio de US$99 que hace el equipo de Forms Preparer) y para **CaseReady Equipo**, la suscripción por usuario para firmas. Cada firma trabaja en su propio espacio y solo ve sus datos. Lo propio de las firmas (equipo, invitaciones, marca, suscripción y acceso de soporte) está en el **Manual de CaseReady Equipo**.
 
@@ -319,7 +319,7 @@ Las revisiones guardadas antes del 12 de diciembre de 2026 conservan su resultad
 
 Las revisiones guardadas antes del 25 de diciembre de 2026 conservan su resultado; vuelve a revisar la moción para ver los anexos con estas reglas.
 
-**Revisar datos dudosos con IA (opcional).** Si hay datos que no coinciden o faltan, aparece **Revisar datos dudosos con IA**. En el portal en línea usa Claude y pide marcar la autorización para enviar el texto del escrito y de los documentos. En CaseReady Local usa Ollama y el texto no sale de la Mac. Solo se acepta un valor si aparece literalmente en la cita de la página indicada; el resto se descarta.
+**Revisar datos dudosos con IA (opcional).** Si hay datos que no coinciden o faltan, aparece **Revisar datos dudosos con IA**. En el portal en línea usa Claude y pide marcar la autorización para enviar el texto del escrito y de los documentos. En CaseReady Local hay dos botones: **con Claude (recomendado)**, que pide marcar antes **Autorizo enviar el texto de estos documentos a Anthropic Claude**, y **con Ollama**, con el que el texto no sale de la Mac. Solo se acepta un valor si aparece literalmente en la cita de la página indicada; el resto se descarta.
 
 **Novedades: el vigilante diario (listener)**
 
@@ -555,8 +555,14 @@ Para activarlas en una Mac nueva se usa una sola vez **Activar actualizaciones a
 
 | Botón | Motor | Qué sale de la Mac | Cuándo usarlo |
 | --- | --- | --- | --- |
-| Analizar con Ollama | Ollama (qwen3:4b-instruct, recomendado) | Nada | Expedientes pequeños o muy sensibles |
-| Analizar con IA · proveedor | Claude, Gemini o ChatGPT, el que esté activo | El texto seleccionado, no el PDF | Expedientes grandes o cuando Ollama tarda demasiado |
+| Analizar con IA · Claude (recomendado) | Claude Sonnet 5.6 (o Gemini o ChatGPT, el proveedor activo) | El texto seleccionado, no el PDF | Uso normal: es el motor más fiable para cotejar identidades y datos |
+| Analizar con Ollama | Ollama (qwen3:4b-instruct) | Nada | Firmas o expedientes en los que nada puede salir de la Mac |
+
+Si Claude está configurado, su botón es el principal. La **revisión de datos dudosos** de una moción y la **revisión previa con IA** ofrecen los mismos dos motores: **con Claude (recomendado)**, tras marcar la autorización de envío, o **con Ollama**. Cada revisión con Claude reserva su costo máximo dentro del límite local de US$20 al mes; si no alcanza, no se llama a Claude.
+
+[[IMG es-local-ia-botones.png|Revisión de datos dudosos en CaseReady Local: Claude (recomendado) con su casilla de autorización, u Ollama (datos ficticios).]]
+
+¿Por qué Claude? En el laboratorio de casos ficticios, los modelos pequeños confundieron a qué persona pertenecía un documento; Sonnet 5.6 no. Ollama sigue siendo útil cuando la privacidad total pesa más que la precisión, pero su revisión es orientativa: el motor de reglas y tu cotejo son los que mandan.
 
 Antes de enviar a una IA externa aparece una confirmación con la empresa, el modelo, los documentos, las páginas y las llamadas. Puedes **Cancelar** un análisis en curso.
 
@@ -603,10 +609,20 @@ La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada ta
 
 El módulo **Configuración** agrupa dos subpestañas:
 
-- **Configuración IA:** muestra, solo para consulta, si el análisis con IA está activado, el proveedor (Claude), el modelo, si se permiten documentos reales y el presupuesto mensual. La clave y el modelo se cambian en la configuración privada del servidor, nunca desde el navegador.
+- **Configuración IA:** muestra, solo para consulta, si el análisis con IA está activado, el proveedor (Claude), el modelo general y el de análisis, si se permiten documentos reales y el presupuesto mensual. La clave y el modelo se cambian en la configuración privada del servidor, nunca desde el navegador.
 - **Lecciones:** las lecciones de la firma (capítulo 6).
 
-[[IMG config-portal.png|Configuración del portal en línea: subpestaña Configuración IA, solo lectura (datos de prueba).]]
+[[IMG es-u-config-ia.png|Configuración del portal en línea: subpestaña Configuración IA, solo lectura, con el modelo general y el de análisis (datos de prueba).]]
+
+**Qué modelo usa cada tarea (portal en línea)**
+
+| Tarea | Modelo |
+| --- | --- |
+| Cotejo de formularios contra documentos de identidad, revisión previa con IA, revisión de datos dudosos de mociones y análisis del expediente | Claude Sonnet 5.6 |
+| Transcripción de documentos manuscritos (lee cada página, no compara personas) | Claude Haiku 5.5 |
+
+El cotejo de mociones, la verificación de citas y las reglas de USCIS no usan IA. Todas las llamadas a Claude necesitan la autorización correspondiente y cuentan en el presupuesto mensual de IA.
+
 
 **Administración general (portal en línea)**
 
@@ -633,6 +649,7 @@ Los avisos salen por el Apps Script **CaseReady Mailer** de info@preparadordefor
 | Una página dice «sin texto legible» | Es una página en blanco, de firmas o una imagen sin texto | Revisa esa página en el original; si es manuscrita, vuelve a cargar el documento con **Documento manuscrito** |
 | La lectura de un manuscrito tarda | Claude transcribe página por página | Espera con la página abierta; cada página cuenta en el presupuesto de IA |
 | El análisis con Ollama parece detenido | Expediente grande para la memoria de la Mac | **Cancelar** y usar **Analizar con IA** |
+| «La cuenta de Anthropic no tiene crédito» | Se acabó el saldo de la API de Anthropic | Recárgalo en platform.claude.com › **Settings › Billing** (también desde el navegador del móvil) y activa la recarga automática |
 | El botón IA está gris | Ningún proveedor tiene clave y aceptación | Configúralo en **Configuración › Configuración IA** |
 | Un archivo .command no abre | macOS bloquea archivos descargados | **Configuración del Sistema › Privacidad y seguridad › Abrir de todos modos** |
 | No se lee el número A de un PDF | El PDF es una imagen escaneada | Revisa el texto OCR y escribe el valor a mano |

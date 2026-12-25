@@ -7,7 +7,7 @@ There are two editions with the same look (dark sidebar, gold accents and the Ca
 | Edition | Where it runs | For whom | AI available |
 | --- | --- | --- | --- |
 | Online portal | formspreparer.com/caseready | Administrators, preparers, reviewers and clients | Claude (Anthropic), only with authorization |
-| CaseReady Local | The preparer's Mac (http://127.0.0.1:3217) | The preparer's personal use | Ollama on the Mac, or Claude, Gemini or ChatGPT through the AI button |
+| CaseReady Local | The preparer's Mac (http://127.0.0.1:3217) | The preparer's personal use | Claude (recommended) or Ollama on the Mac; also Gemini or ChatGPT through the AI button |
 
 The online portal serves both the **Per-case review** (the US$99 service done by the Forms Preparer team) and **CaseReady Team**, the per-user subscription for firms. Each firm works in its own space and only sees its own data. Firm-specific features (team, invitations, branding, subscription and support access) are covered in the **CaseReady Team Guide**.
 
@@ -319,7 +319,7 @@ Reviews saved before December 12, 2026 keep their result; run the motion review 
 
 Reviews saved before December 25, 2026 keep their result; review the motion again to see the exhibits with these rules.
 
-**Review uncertain data with AI (optional).** When data does not match or is missing, **Review uncertain data with AI** appears. In the online portal it uses Claude and asks you to tick the authorization to send the text of the filing and the documents. In CaseReady Local it uses Ollama and the text never leaves the Mac. A value is accepted only if it appears literally in the quote from the stated page; the rest is discarded.
+**Review uncertain data with AI (optional).** When data does not match or is missing, **Review uncertain data with AI** appears. In the online portal it uses Claude and asks you to tick the authorization to send the text of the filing and the documents. In CaseReady Local there are two buttons: **with Claude (recommended)**, which first asks you to tick **I authorize sending the text of these documents to Anthropic Claude**, and **with Ollama**, with which the text never leaves the Mac. A value is accepted only if it appears literally in the quote from the stated page; the rest is discarded.
 
 **News: the daily watcher (listener)**
 
@@ -557,8 +557,14 @@ To turn them on for a new Mac, run **Activar actualizaciones automaticas.command
 
 | Button | Engine | What leaves the Mac | When to use it |
 | --- | --- | --- | --- |
-| Analyze with Ollama | Ollama (qwen3:4b-instruct, recommended) | Nothing | Small or very sensitive cases |
-| Analyze with AI · provider | Claude, Gemini or ChatGPT, whichever is active | The selected text, not the PDF | Large cases, or when Ollama is too slow |
+| Analyze with AI · Claude (recommended) | Claude Sonnet 5.6 (or Gemini or ChatGPT, whichever provider is active) | The selected text, not the PDF | Normal use: the most reliable engine for checking identities and data |
+| Analyze with Ollama | Ollama (qwen3:4b-instruct) | Nothing | Firms or cases where nothing may leave the Mac |
+
+When Claude is set up, its button is the main one. The motion **uncertain data review** and the **AI pre-filing review** offer the same two engines: **with Claude (recommended)**, after ticking the sending authorization, or **with Ollama**. Each Claude review reserves its maximum cost within the local limit of US$20 per month; if it does not fit, Claude is not called.
+
+[[IMG en-local-ia-botones.png|Uncertain data review in CaseReady Local: Claude (recommended) with its authorization checkbox, or Ollama (fictitious data).]]
+
+Why Claude? In the fictitious-case lab, small models mixed up which person a document belonged to; Sonnet 5.6 did not. Ollama is still useful when full privacy matters more than accuracy, but its review is only a guide: the rules engine and your own check are what count.
 
 Before sending to an external AI, a confirmation shows the company, model, documents, pages and calls. You can **Cancel** an analysis in progress.
 
@@ -605,10 +611,20 @@ The **Phases** tab shows the same 7 phases as the online portal, and each card i
 
 The **Settings** module (**Configuración**) groups two sub-tabs:
 
-- **AI settings:** shows, read-only, whether AI analysis is on, the provider (Claude), the model, whether real documents are allowed and the monthly budget. The key and model are changed in the server's private settings, never from the browser.
+- **AI settings:** shows, read-only, whether AI analysis is on, the provider (Claude), the general model and the analysis model, whether real documents are allowed and the monthly budget. The key and model are changed in the server's private settings, never from the browser.
 - **Firm lessons:** the firm's lessons (chapter 6).
 
-[[IMG config-portal.png|Online portal settings: the AI settings sub-tab, read-only (test data; captured in Spanish).]]
+[[IMG en-u-config-ia.png|Online portal settings: the AI settings sub-tab, read-only, with the general model and the analysis model (test data).]]
+
+**Which model each task uses (online portal)**
+
+| Task | Model |
+| --- | --- |
+| Checking forms against identity documents, AI pre-filing review, motion uncertain data review and case analysis | Claude Sonnet 5.6 |
+| Transcribing handwritten documents (reads each page, does not compare people) | Claude Haiku 5.5 |
+
+The motion check, citation verification and USCIS rules do not use AI. Every Claude call needs the matching authorization and counts against the monthly AI budget.
+
 
 **General administration (online portal)**
 
@@ -635,6 +651,7 @@ Notifications are sent by the **CaseReady Mailer** Apps Script of info@preparado
 | A page says "no legible text" | It is a blank or signature page, or an image without text | Check that page in the original; if it is handwritten, reload the document with **Handwritten document** |
 | Reading a handwritten document is slow | Claude transcribes page by page | Wait with the page open; each page counts against the AI budget |
 | The Ollama analysis seems stuck | The case is too large for the Mac's memory | **Cancel** and use **Analyze with AI** |
+| "The Anthropic account has no credit" | The Anthropic API balance ran out | Top it up at platform.claude.com › **Settings › Billing** (also from a phone browser) and turn on auto-reload |
 | The AI button is grey | No provider has a key and acceptance | Set one up in **Settings › AI settings** |
 | A .command file won't open | macOS blocks downloaded files | **System Settings › Privacy & Security › Open Anyway** |
 | The A-Number isn't read from a PDF | The PDF is a scanned image | Check the OCR text and type the value by hand |

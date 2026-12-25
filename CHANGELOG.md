@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## v17.84 · 25 de diciembre de 2026
+- Capítulo 8, **Los dos botones de análisis**: en CaseReady Local, Claude (Sonnet 5.6) pasa a ser el motor recomendado y Ollama queda para cuando nada puede salir de la Mac. La revisión de datos dudosos de mociones y la revisión previa con IA ofrecen los dos motores, con casilla de autorización para Claude y reserva dentro del límite local de US$20/mes. Captura nueva de los botones.
+- Capítulo 5: la revisión de datos dudosos en Local ya puede usar Claude u Ollama.
+- Capítulo 9: tabla **Qué modelo usa cada tarea** (Sonnet 5.6 para cotejo, revisión previa, datos de mociones y análisis; Haiku 5.5 para transcribir manuscritos) y captura nueva de **Configuración IA** con el modelo de análisis. Solución de problemas: qué hacer si la cuenta de Anthropic se queda sin crédito.
+- Corresponde al portal v17.84 y a CaseReady Local 2026.12.25.8. El Manual de CaseReady Equipo sigue en v17.80 (sin cambios).
+
 ## v17.80 · 25 de diciembre de 2026
 - Capítulo 7 y Manual de CaseReady Equipo: los avisos por correo para administradores pueden llegar en español o en inglés (**Idioma de los correos**); correos de ejemplo en inglés en la versión en inglés.
 - Corresponde al portal v17.80.
