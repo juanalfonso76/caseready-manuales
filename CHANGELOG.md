@@ -1,5 +1,12 @@
 # Historial de ediciones del manual
 
+## v17.79 · 25 de diciembre de 2026
+- Capítulo 7, nueva sección **Avisos para los administradores**: insignia y aviso en el panel con los avisos nuevos de Novedades, etiqueta «Nuevo», preferencias de correo (resumen diario, un correo por cada avance o sin correo), ejemplos de uso, diagrama y correos de ejemplo (resumen diario y avance de fase) con firma y casos ficticios.
+- Capítulo 5: tipo de moción **Reabrir una orden en ausencia** (motivo, plazo y tasa según el motivo) y **texto resaltado de cada cita** (frase del escrito y pasaje oficial con coincidencias y diferencias), con captura.
+- Capítulo 3: OCR a 300 ppp con su confianza y cómo se marcan en el cotejo los datos leídos por OCR.
+- Manual de CaseReady Equipo v17.79: avisos para los administradores, con diagrama, capturas y correo de ejemplo.
+- Corresponde al portal v17.79 y a CaseReady Local 2026.12.25.5.
+
 ## v17.74 · 25 de diciembre de 2026
 - Capítulo 5, nueva sección **Novedades: el vigilante diario (listener)**: fuentes y horario (cada día hacia las 6:40 a. m., hora del Este), qué guarda de cada caso (perfil, nunca el texto), niveles, cómo leer un aviso, qué hacer en cada nivel y el resultado de la prueba con cuatro casos reales del 24/12/2026 (4 novedades, 5 avisos). Capturas nuevas de **Casos que vigila** y del primer aviso (nombres sustituidos por «Caso 1…4»).
 - Capítulo 5, **Anexos dentro del mismo PDF**: recibo de pago de EOIR como tasa pagada, dirección actual y anterior cotejadas con el EOIR-33 (también en español y escaneado a dos columnas), ZIP con o sin los 4 dígitos finales. Capturas con datos ficticios.

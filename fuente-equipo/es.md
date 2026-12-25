@@ -165,6 +165,16 @@ Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 
 [[IMG es-eq-news.png|Novedades con avisos de una prueba con casos reales del 24/12/2026 (nombres sustituidos por «Caso 1…4»).]]
 
+**Avisos para los administradores:** cada dueño o administrador ve en el panel cuántos avisos nuevos de Novedades tiene (insignia en la pestaña y recuadro con los más importantes) y elige en **Novedades › Avisos por correo para ti** cómo recibir por correo el avance de las fases (resumen diario, un correo por cada avance o sin correo) y las novedades (resumen diario o sin correo). El resumen diario sale hacia las 8:00 a. m. (hora del Este) solo si hay algo y no lleva documentos ni texto de los escritos. Detalle y ejemplos: Manual de usuario, capítulo 7.
+
+[[IMG es-eq-avisos-diagrama.png|Cómo llegan los avisos al administrador.]]
+
+[[IMG es-eq-aviso-panel.png|Aviso en el panel e insignia en la pestaña Novedades.]]
+
+[[IMG es-eq-avisos-correo.png|Preferencias de correo de cada administrador.]]
+
+[[IMG es-eq-correo-resumen.png|Ejemplo de resumen diario (firma y casos ficticios).]]
+
 El análisis con IA está incluido en el plan. El servidor aplica un presupuesto mensual de IA: si un análisis lo superaría, no se envía nada y CaseReady lo indica.
 
 ## 9. Para la administración de la plataforma

@@ -165,6 +165,16 @@ Once the subscription is active, the work follows the User & Setup Guide:
 
 [[IMG en-eq-news.png|News with alerts from a 12/24/2026 test with real cases (names replaced with "Case 1…4").]]
 
+**Notices for administrators:** each owner or administrator sees in the dashboard how many new News alerts they have (badge on the tab and a box with the most important) and chooses in **News › Email notices for you** how to get case phase progress by email (daily summary, one email per update or no email) and news (daily summary or no email). The daily summary goes out around 8:00 a.m. (Eastern) only if there is something, and it carries no documents or filing text. The emails are currently in Spanish. Details and examples: User Guide, chapter 7.
+
+[[IMG en-eq-avisos-diagrama.png|How notices reach the administrator.]]
+
+[[IMG en-eq-aviso-panel.png|Dashboard notice and badge on the News tab.]]
+
+[[IMG en-eq-avisos-correo.png|Each administrator's email preferences.]]
+
+[[IMG es-eq-correo-resumen.png|Example daily summary (fictitious firm and cases; the email is in Spanish).]]
+
 AI analysis is included in the plan. The server applies a monthly AI budget: if an analysis would exceed it, nothing is sent and CaseReady says so.
 
 ## 9. For platform administration

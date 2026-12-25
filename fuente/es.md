@@ -58,7 +58,7 @@ Los documentos se cargan como un **lote** del expediente. La extracción de text
 
 1. En **Documentos y Drive**, pulsa **Nuevo lote de documentos reales**.
 2. Carga PDF, PNG o JPEG con **Cargar PDF, PNG o JPEG**, o impórtalos desde la **carpeta privada del expediente** en Google Drive.
-3. Revisa el texto de cada página. Las páginas marcadas **OCR: cotejo obligatorio** vienen de una imagen: compáralas con el original.
+3. Revisa el texto de cada página. Las páginas marcadas **OCR: cotejo obligatorio** vienen de una imagen: compáralas con el original. Desde la v17.76 las páginas escaneadas se leen a 300 ppp y terminan con la marca «[Texto leído por OCR · confianza N %]», la confianza media que da el lector de texto. En el cotejo de datos, cada dato que sale de una de esas páginas lleva la etiqueta **OCR**, y si solo difiere en una página escaneada queda **Revisar** (puede ser un error de lectura), no **No coincide**. La confianza es de toda la página: un número suelto (un importe, un dígito del número A) puede estar mal aunque la confianza sea alta, así que confirma los datos importantes en el original.
 4. Para cada documento elige **Aprobar**, **Marcar con observación** (con nota) o déjalo pendiente. El cliente ve este estado en su portal.
 
 | Límite por lote | Valor |
@@ -225,9 +225,31 @@ Las señales de los circuitos son avisos para revisar, no un citador completo: C
 
 [[IMG mociones-citas.png|Citas de una moción de prueba: dos verificadas, una con párrafo inexistente y tres para verificación manual.]]
 
+**Texto resaltado de cada cita.** Debajo de la explicación de cada cita, **Ver el texto resaltado** muestra:
+
+- **En el escrito:** la frase donde va la cita, con la cita en amarillo y el texto entre comillas subrayado.
+- **Texto citado:** lo que no aparece en el texto oficial va en rojo. Si todo aparece, lo indica.
+- **Texto oficial vigente:** el pasaje de eCFR o del Título 8 del U.S. Code, con las palabras que coinciden en verde. Si el escrito no cita texto entre comillas, se muestra el párrafo citado.
+
+[[IMG es-u-citas-resaltado.png|Texto resaltado en una moción ficticia (texto oficial real de 8 C.F.R. § 1003.23(b)(4)(ii)): en la segunda cita, «Board» va en rojo porque el reglamento dice «immigration judge».]]
+
+Por ahora el texto resaltado cubre eCFR y el Título 8; los precedentes de la BIA y los casos federales muestran solo su verificación. Las revisiones guardadas antes del 25 de diciembre de 2026 no lo tienen: vuelve a revisar el escrito.
+
 **Revisión de mociones**
 
-Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, reabrir y reconsiderar ante la BIA, aplazamiento (continuance), cambio de sede (venue) y otra moción.
+Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, **reabrir una orden en ausencia**, reabrir y reconsiderar ante la BIA, aplazamiento (continuance), cambio de sede (venue) y otra moción.
+
+**Moción para reabrir una orden en ausencia.** CaseReady detecta el motivo que alega el escrito y aplica sus reglas (INA § 240(b)(5)(C); 8 C.F.R. § 1003.23(b)(4)(ii)). Un motivo cuenta si el escrito lo alega, no si solo lo menciona al explicar la norma.
+
+| Motivo | Plazo | Tasa |
+| --- | --- | --- |
+| Falta de notificación o custodia | Sin plazo: en cualquier momento | No lleva (8 C.F.R. § 1003.24(b)(2)(v); EOIR PM 25-36). Si el escrito incluye un pago, queda **Revisar** para confirmar si era necesario |
+| Circunstancias excepcionales | 180 días desde la orden | Sí lleva: $1,095 desde el 1 de octubre de 2026 (Federal Register) |
+
+- No pide «hechos nuevos» ni «por qué la prueba no pudo presentarse antes». Revisa la dirección a la que se envió la notificación, la mención de la suspensión automática de la deportación y la portada con el título «MOTION TO REOPEN AN IN ABSENTIA ORDER» (Manual de la Corte de Inmigración, cap. 4.9).
+- Solo se permite una moción de este tipo.
+- Si eliges **Reabrir** para un escrito que pide reabrir una orden en ausencia, CaseReady aplica este tipo y lo avisa en la fila **Tipo de moción**.
+- **Solicitud de alivio:** solo cuentan los formularios de alivio (I-589, I-485, EOIR-42A/B…), no el EOIR-33 ni el recibo de pago. Si no hay ninguna, queda para confirmar.
 
 - **Plazo:** CaseReady calcula el vencimiento con la regla de cada tipo (por ejemplo, 90 días para reabrir y 30 para reconsiderar ante la corte, según 8 C.F.R. § 1003.23(b)(1)) y lo marca **A tiempo**, **Urgente** (7 días o menos) o **Vencido**. Son días naturales desde la fecha indicada: puede haber excepciones o reglas especiales, que confirma el abogado.
 - **Contenido mínimo:** por ejemplo, hechos nuevos y pruebas en una moción para reabrir, o errores de hecho o de derecho con autoridad pertinente en una moción para reconsiderar.
@@ -339,6 +361,8 @@ La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña s
 - Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito para que el caso quede vigilado por circuito y tema.
 - Las novedades no cambian ninguna revisión guardada ni valoran el fondo: indican qué conviene leer antes de presentar.
 
+Cada administrador ve en el panel cuántos avisos nuevos tiene y puede recibirlos por correo en un resumen diario: ver **Avisos para los administradores** en el capítulo 7.
+
 En el portal en línea, la pestaña la usa el administrador y solo cruza los casos de su firma. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
 
 ## 6. Lecciones de la firma
@@ -437,7 +461,7 @@ El portal cuenta solo los documentos que ya aprobaste o marcaste con observació
 
 **Fases del expediente y avisos por correo**
 
-Cada expediente avanza por 7 fases. El cliente, el preparador y el abogado asignados reciben un correo cada vez que el expediente avanza. Los correos salen desde info@preparadordeformularios.com, solo enlazan al portal y nunca llevan documentos ni el informe.
+Cada expediente avanza por 7 fases. El cliente, el preparador y el abogado asignados reciben un correo cada vez que el expediente avanza. Los administradores de la firma reciben los avances en un resumen diario o en el momento, según elijan (ver **Avisos para los administradores**, más abajo). Los correos salen desde info@preparadordeformularios.com, solo enlazan al portal y nunca llevan documentos ni el informe.
 
 | Fase | Cómo se completa | Quién recibe el correo |
 | --- | --- | --- |
@@ -458,6 +482,43 @@ Las fases automáticas no se pueden marcar a mano: así nadie se salta la revisi
 [[IMG fases-admin.png|Panel de fases del administrador (datos de prueba).]]
 
 [[IMG correo-cliente.png|Correo al cliente cuando se entrega el informe final.]]
+
+**Avisos para los administradores**
+
+Además de los correos al cliente y al equipo asignado, cada administrador de la firma (dueño o administrador) recibe avisos de lo que pasa en sus expedientes y de lo que encuentra el vigilante de Novedades. La plataforma funciona igual: es una firma más.
+
+[[IMG es-u-avisos-diagrama.png|Cómo llegan los avisos al administrador.]]
+
+**En el panel.** Cuando el vigilante encuentra algo para los casos de la firma, la pestaña **Novedades** muestra cuántos avisos nuevos hay (en naranja si alguno es «Revisar ya») y arriba aparece un recuadro con los tres más importantes y **Ver novedades**. Al abrir la pestaña, los avisos nuevos llevan la etiqueta **Nuevo** y quedan vistos solo para ti: los demás administradores siguen viéndolos como nuevos hasta que entren.
+
+[[IMG es-u-aviso-panel.png|Aviso en el panel con 5 avisos nuevos e insignia en la pestaña Novedades (nombres de casos sustituidos).]]
+
+[[IMG es-u-news-nuevo.png|Avisos nuevos marcados «Nuevo» en la pestaña Novedades.]]
+
+**Por correo.** Cada administrador elige en **Novedades › Avisos por correo para ti**:
+
+| Opción | Avance de las fases | Novedades para tus casos |
+| --- | --- | --- |
+| Resumen diario (valor inicial) | Las fases que avanzaron en las últimas 24 horas, en un solo correo hacia las 8:00 a. m. (hora del Este) | Los avisos nuevos que no recibiste antes, en el mismo correo |
+| Un correo por cada avance | Un correo en el momento en que un expediente avanza de fase | — |
+| Sin correo | No recibes correos de fases | No recibes correos de Novedades (los sigues viendo en el panel) |
+
+[[IMG es-u-avisos-correo.png|Preferencias de correo de cada administrador.]]
+
+- El resumen diario sale solo si hubo avances o avisos nuevos; un aviso ya enviado no se repite.
+- Los correos no llevan documentos ni texto de los escritos: solo el código del expediente, su título, la fase o el nombre de la decisión.
+- Los preparadores y abogados no reciben estos avisos: siguen recibiendo los correos de fase de los expedientes que tienen asignados.
+- En el horario de verano el resumen llega una hora más tarde (9:00 a. m., hora del Este).
+
+[[IMG es-u-correo-resumen.png|Ejemplo de resumen diario (firma y casos ficticios).]]
+
+[[IMG es-u-correo-fase.png|Ejemplo de correo por avance de fase (firma y caso ficticios).]]
+
+**Ejemplos.**
+
+- *La dueña quiere enterarse de todo sin llenarse de correos:* deja **Resumen diario** en las dos opciones. Cada mañana recibe un correo con los expedientes que avanzaron y los avisos nuevos de Novedades; los días sin nada no recibe correo.
+- *El administrador que reparte el trabajo quiere saber al momento cuándo un caso pasa al abogado:* elige **Un correo por cada avance** en fases y **Sin correo** en Novedades; las novedades las ve en el panel.
+- *Un aviso «Revisar ya»:* aparece en naranja en la insignia, encabeza el recuadro del panel y el asunto del resumen dice «1 para revisar ya». Abre **Novedades**, lee la decisión con **Abrir la fuente** y revisa el escrito del caso antes de presentar.
 
 **Portal del preparador y del abogado**
 

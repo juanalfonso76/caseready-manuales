@@ -58,7 +58,7 @@ Documents are loaded as a **batch** for the case. Text extraction and OCR run on
 
 1. In **Documents & Drive**, click **New batch of real documents**.
 2. Load PDF, PNG or JPEG files, or import them from the case's **private Google Drive folder**.
-3. Review each page's text. Pages marked **OCR: check required** come from an image: compare them with the original.
+3. Review each page's text. Pages marked **OCR: check required** come from an image: compare them with the original. Since v17.76 scanned pages are read at 300 dpi and end with the mark "[Texto leído por OCR · confianza N %]" (text read by OCR, average confidence). In the data check, each value that comes from one of those pages carries the **OCR** tag, and a value that only differs on a scanned page shows **Review** (it may be a reading error), not **Don't match**. Confidence is for the whole page: a single number (an amount, a digit of the A-number) can be wrong even when confidence is high, so confirm key data in the original.
 4. For each document choose **Approve**, **Mark with observation** (with a note) or leave it pending. The client sees this status in their portal.
 
 | Limit per batch | Value |
@@ -225,9 +225,31 @@ Circuit signals are alerts to review, not a full citator: CaseReady does not rep
 
 [[IMG mociones-citas.png|Citations in a test motion: two verified, one with a nonexistent paragraph and three for manual checking (the screen is in Spanish).]]
 
+**Highlighted text for each citation.** Below each citation's explanation, **Show highlighted text** shows:
+
+- **In the filing:** the sentence with the citation, the citation in yellow and the quoted text underlined.
+- **Quoted text:** whatever does not appear in the official text is in red. If all of it appears, it says so.
+- **Current official text:** the passage from eCFR or Title 8 of the U.S. Code, with the matching words in green. If the filing quotes no text, the cited paragraph is shown.
+
+[[IMG en-u-citas-resaltado.png|Highlighted text in a fictitious motion (real official text of 8 C.F.R. § 1003.23(b)(4)(ii)): in the second citation, "Board" is in red because the regulation says "immigration judge".]]
+
+For now highlighted text covers eCFR and Title 8; BIA precedents and federal cases show only their verification. Reviews saved before December 25, 2026 do not have it: review the filing again.
+
 **Motion review**
 
-Available types: reopen and reconsider before the immigration court, reopen and reconsider before the BIA, continuance, change of venue and other motion.
+Available types: reopen and reconsider before the immigration court, **reopen an in absentia order**, reopen and reconsider before the BIA, continuance, change of venue and other motion.
+
+**Motion to reopen an in absentia order.** CaseReady detects the ground the filing alleges and applies its rules (INA § 240(b)(5)(C); 8 C.F.R. § 1003.23(b)(4)(ii)). A ground counts if the filing alleges it, not if it only mentions it while explaining the rule.
+
+| Ground | Deadline | Fee |
+| --- | --- | --- |
+| Lack of notice or custody | None: any time | None (8 C.F.R. § 1003.24(b)(2)(v); EOIR PM 25-36). If the filing includes a payment, it shows **Review** to confirm whether it was needed |
+| Exceptional circumstances | 180 days from the order | Required: $1,095 since October 1, 2026 (Federal Register) |
+
+- It does not ask for "new facts" or "why the evidence could not be presented earlier". It checks the address the notice was sent to, the mention of the automatic stay of removal and the cover page titled "MOTION TO REOPEN AN IN ABSENTIA ORDER" (Immigration Court Practice Manual, ch. 4.9).
+- Only one motion of this type is allowed.
+- If you choose **Reopen** for a filing that asks to reopen an in absentia order, CaseReady applies this type and says so in the **Motion type** row.
+- **Application for relief:** only relief forms count (I-589, I-485, EOIR-42A/B…), not the EOIR-33 or the payment receipt. If there is none, it is left to confirm.
 
 - **Deadline:** CaseReady computes the due date with each type's rule (for example, 90 days to reopen and 30 to reconsider before the court, under 8 C.F.R. § 1003.23(b)(1)) and marks it **On time**, **Urgent** (7 days or fewer) or **Expired**. These are calendar days from the date entered: exceptions or special rules may apply, and the attorney confirms them.
 - **Minimum content:** for example, new facts and evidence in a motion to reopen, or errors of fact or law with pertinent authority in a motion to reconsider.
@@ -339,6 +361,8 @@ The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sou
 - A review saved before December 24, 2026 has no court or topics: review the filing again so the case is watched by circuit and topic.
 - News never changes a saved review or assesses the merits: it points to what is worth reading before filing.
 
+Each administrator sees in the dashboard how many new alerts they have and can get them by email in a daily summary: see **Notices for administrators** in chapter 7.
+
 In the online portal, the administrator uses this tab and it only covers the firm's own cases. In CaseReady Local it is in the sidebar under **Mociones y citas** and works the same way with the documents stored on the Mac.
 
 ## 6. Firm lessons
@@ -439,7 +463,7 @@ The portal counts only the documents you have already approved or marked with an
 
 **Case phases and email notifications**
 
-Every case moves through 7 phases. The client and the assigned preparer and attorney get an email each time the case moves forward. Emails are sent from info@preparadordeformularios.com, only link to the portal and never carry documents or the report.
+Every case moves through 7 phases. The client and the assigned preparer and attorney get an email each time the case moves forward. Emails are sent from info@preparadordeformularios.com, only link to the portal and never carry documents or the report. Firm administrators get the updates in a daily summary or right away, as they choose (see **Notices for administrators**, below).
 
 | Phase | How it completes | Who gets the email |
 | --- | --- | --- |
@@ -460,6 +484,44 @@ Automatic phases cannot be marked by hand, so no one skips the preparer or attor
 [[IMG fases-admin.png|Administrator phases panel (test data, shown in Spanish).]]
 
 [[IMG correo-cliente.png|Email to the client when the final report is delivered (sent in the client's language).]]
+
+**Notices for administrators**
+
+Besides the emails to the client and the assigned team, each firm administrator (owner or administrator) gets notices about their cases and about what the News watcher finds. The platform works the same way: it is one more firm.
+
+[[IMG en-u-avisos-diagrama.png|How notices reach the administrator.]]
+
+**In the dashboard.** When the watcher finds something for the firm's cases, the **News** tab shows how many new alerts there are (orange if any is "Review now") and a box at the top shows the three most important with **See news**. When you open the tab, new alerts carry the **New** label and are marked as seen only for you: other administrators keep seeing them as new until they open it.
+
+[[IMG en-u-aviso-panel.png|Dashboard notice with 5 new alerts and the badge on the News tab (case names replaced).]]
+
+[[IMG en-u-news-nuevo.png|New alerts labeled "New" in the News tab.]]
+
+**By email.** Each administrator chooses in **News › Email notices for you**:
+
+| Option | Case phase progress | News for your cases |
+| --- | --- | --- |
+| Daily summary (default) | Phases that moved in the last 24 hours, in a single email around 8:00 a.m. (Eastern) | New alerts you have not received before, in the same email |
+| One email per update | An email as soon as a case moves to a new phase | — |
+| No email | No phase emails | No News emails (you still see them in the dashboard) |
+
+[[IMG en-u-avisos-correo.png|Each administrator's email preferences.]]
+
+- The daily summary goes out only if there were updates or new alerts; an alert already sent is not repeated.
+- Emails carry no documents or filing text: only the case code, its title, the phase or the decision's name.
+- Preparers and attorneys do not get these notices: they keep receiving the phase emails for their assigned cases.
+- During daylight saving time the summary arrives one hour later (9:00 a.m. Eastern).
+- These emails are currently sent in Spanish.
+
+[[IMG es-u-correo-resumen.png|Example daily summary (fictitious firm and cases; the email is in Spanish).]]
+
+[[IMG es-u-correo-fase.png|Example phase email (fictitious firm and case; the email is in Spanish).]]
+
+**Examples.**
+
+- *The owner wants to know everything without a flood of emails:* leave **Daily summary** on both options. Every morning she gets one email with the cases that moved and the new News alerts; on days with nothing, no email.
+- *The administrator who assigns work wants to know right away when a case goes to the attorney:* choose **One email per update** for phases and **No email** for News; news stays visible in the dashboard.
+- *A "Review now" alert:* it shows in orange on the badge, leads the dashboard box and the summary subject says "1 para revisar ya". Open **News**, read the decision with **Open the source** and review the case's filing before filing.
 
 **Preparer and attorney portal**
 
