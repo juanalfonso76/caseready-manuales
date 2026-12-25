@@ -611,7 +611,7 @@ The **Phases** tab shows the same 7 phases as the online portal, and each card i
 
 The **Settings** module (**Configuración**) groups two sub-tabs:
 
-- **AI settings:** shows, read-only, whether AI analysis is on, the provider (Claude), the general model and the analysis model, whether real documents are allowed and the monthly budget. The key and model are changed in the server's private settings, never from the browser.
+- **AI settings:** shows, read-only, whether AI analysis is on, the provider (Claude), the general model and the analysis model and whether real documents are allowed. The key and model are changed in the server's private settings, never from the browser.
 - **Firm lessons:** the firm's lessons (chapter 6).
 
 [[IMG en-u-config-ia.png|Online portal settings: the AI settings sub-tab, read-only, with the general model and the analysis model (test data).]]

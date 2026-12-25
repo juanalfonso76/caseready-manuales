@@ -609,7 +609,7 @@ La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada ta
 
 El módulo **Configuración** agrupa dos subpestañas:
 
-- **Configuración IA:** muestra, solo para consulta, si el análisis con IA está activado, el proveedor (Claude), el modelo general y el de análisis, si se permiten documentos reales y el presupuesto mensual. La clave y el modelo se cambian en la configuración privada del servidor, nunca desde el navegador.
+- **Configuración IA:** muestra, solo para consulta, si el análisis con IA está activado, el proveedor (Claude), el modelo general y el de análisis y si se permiten documentos reales. La clave y el modelo se cambian en la configuración privada del servidor, nunca desde el navegador.
 - **Lecciones:** las lecciones de la firma (capítulo 6).
 
 [[IMG es-u-config-ia.png|Configuración del portal en línea: subpestaña Configuración IA, solo lectura, con el modelo general y el de análisis (datos de prueba).]]

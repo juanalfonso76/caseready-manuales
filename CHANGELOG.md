@@ -1,5 +1,8 @@
 # Historial de ediciones del manual
 
+## v17.86 · 25 de diciembre de 2026
+- Capítulo 9: **Configuración IA** ya no muestra el tope de gasto de IA (captura nueva). Corresponde al portal v17.86.
+
 ## v17.84 · 25 de diciembre de 2026
 - Capítulo 8, **Los dos botones de análisis**: en CaseReady Local, Claude (Sonnet 5.6) pasa a ser el motor recomendado y Ollama queda para cuando nada puede salir de la Mac. La revisión de datos dudosos de mociones y la revisión previa con IA ofrecen los dos motores, con casilla de autorización para Claude y reserva dentro del límite local de US$20/mes. Captura nueva de los botones.
 - Capítulo 5: la revisión de datos dudosos en Local ya puede usar Claude u Ollama.
