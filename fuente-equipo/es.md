@@ -154,18 +154,22 @@ El **Registro de accesos** muestra los últimos 60 movimientos: invitaciones env
 
 Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 
-1. **Expedientes:** registra el expediente del cliente con **Registrar expediente**, o abre uno existente.
+1. **Expedientes:** registra el expediente del cliente con **Registrar expediente**, o abre uno existente. **Cambiar expediente** baja hasta la lista y deja el cursor en el buscador. Cada tarjeta muestra las 7 fases numeradas (las completadas con ✓) y «Fase X de 7».
 2. **Revisores:** asigna el preparador y el abogado. Cada uno recibe un correo con acceso.
 3. **Documentos y Drive:** carga los documentos (también manuscritos, con autorización del cliente) y aprueba u observa cada uno.
 4. **Cotejo de formulario** y **Mociones y citas:** coteja la planilla con los documentos y revisa los escritos. Cada cita se verifica contra su fuente oficial (eCFR, Título 8, índice de EOIR, índice federal y señales de los circuitos), y en las mociones pro se el EOIR-28 queda «No aplica».
 5. **Corroborar información:** registra la fuente con la que confirmas cada punto pendiente.
 6. **Análisis**, **Revisión y entrega:** genera el borrador, registra las revisiones del preparador y del abogado y entrega el informe al cliente, que lo ve en su portal con la marca de tu firma.
 
-**Novedades:** cada mañana, hacia las 6:40 a. m. (hora del Este), la pestaña **Novedades** cruza los precedentes nuevos de la BIA y del AG, las decisiones de los tribunales federales de apelación en casos de inmigración y las reglas del Federal Register con los casos de tu firma (por sus citas, el circuito de su corte y el tema), y avisa en tres niveles: Revisar ya, Revisar y Para tu información. Solo se cruzan los casos de tu firma, y de cada escrito se guarda solo su perfil (citas, corte y temas), nunca el texto. Cómo leer cada aviso y qué hacer con cada nivel: Manual de usuario, capítulo 5.
+**Novedades:** cada mañana, hacia las 6:40 a. m. (hora del Este), la pestaña **Novedades** cruza cinco fuentes oficiales con los casos de tu firma: precedentes nuevos de la BIA y del AG, decisiones de los tribunales federales de apelación en casos de inmigración, reglas del Federal Register (con su fecha de entrada en vigor y el plazo de comentarios), alertas y cambios de formularios de USCIS y memorandos de política de EOIR. Los escritos se vigilan por sus citas, el circuito de su corte y el tema; los casos con cotejos de formularios, por sus formularios (por ejemplo, una edición nueva del I-589). Los avisos llegan en tres niveles (Revisar ya, Revisar y Para tu información), con una línea **Qué hacer** y los botones **Útil / No aplica / Ya lo sabía**. Una regla avisa cuando faltan 60 días o menos y de nuevo la semana en que entra en vigor. Solo se cruzan los casos de tu firma, y de cada escrito se guarda solo su perfil (citas, corte y temas), nunca el texto. Cómo leer cada aviso y qué hacer con cada nivel: Manual de usuario, capítulo 5.
 
-[[IMG es-eq-news.png|Novedades con avisos de una prueba con casos reales del 24/12/2026 (nombres sustituidos por «Caso 1…4»).]]
+[[IMG es-eq-news-v2.png|Novedades con avisos de ejemplo: una regla que entra en vigor y un precedente de la BIA, con «Qué hacer» y los botones de utilidad (casos ficticios).]]
 
-**Avisos para los administradores:** cada dueño o administrador ve en el panel cuántos avisos nuevos de Novedades tiene (insignia en la pestaña y recuadro con los más importantes) y elige en **Novedades › Avisos por correo para ti** cómo recibir por correo el avance de las fases (resumen diario, un correo por cada avance o sin correo) y las novedades (resumen diario o sin correo), en español o en inglés. El resumen diario sale hacia las 8:00 a. m. (hora del Este) solo si hay algo y no lleva documentos ni texto de los escritos. Detalle y ejemplos: Manual de usuario, capítulo 7.
+**Casos que vigila:** si el escrito no identifica la corte, elige el estado en **Estado de la corte**. Con **Dejar de vigilar** quitas los avisos de un caso de prueba o ya presentado; queda en **Casos sin vigilar**, con **Volver a vigilar**.
+
+[[IMG es-eq-news-casos.png|Casos que vigila: mociones, un caso con cotejos de formularios y un caso de prueba sin vigilar (casos ficticios).]]
+
+**Avisos para los administradores:** cada dueño o administrador ve en el panel cuántos avisos nuevos de Novedades tiene (insignia en la pestaña y recuadro con los más importantes) y elige en **Novedades › Avisos por correo para ti** cómo recibir por correo el avance de las fases (resumen diario, un correo por cada avance o sin correo) y las novedades (resumen diario, resumen diario y aviso inmediato de «Revisar ya», o sin correo), en español o en inglés. El resumen diario sale hacia las 8:00 a. m. (hora del Este) solo si hay algo y no lleva documentos ni texto de los escritos. Detalle y ejemplos: Manual de usuario, capítulo 7.
 
 [[IMG es-eq-avisos-diagrama.png|Cómo llegan los avisos al administrador.]]
 
@@ -173,9 +177,11 @@ Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 
 [[IMG es-eq-avisos-correo.png|Preferencias de correo de cada administrador.]]
 
-[[IMG es-eq-correo-resumen.png|Ejemplo de resumen diario (firma y casos ficticios).]]
+[[IMG es-eq-correo-novedades.png|Ejemplo de resumen diario con avances de fase y avisos de Novedades (firma, casos y novedades ficticios).]]
 
-El análisis con IA está incluido en el plan. El servidor aplica un presupuesto mensual de IA: si un análisis lo superaría, no se envía nada y CaseReady lo indica.
+[[IMG es-eq-fases-lista.png|Fases numeradas en la lista de expedientes (casos ficticios).]]
+
+El uso de IA está incluido en el plan, con un límite mensual de uso por firma. Si la firma lo alcanza, CaseReady muestra «La revisión con IA no está disponible por ahora. Avisa a Forms Preparer.», no envía nada y todas las funciones sin IA (control de citas, revisión de mociones, cotejo con reglas, Novedades) siguen funcionando. El límite se renueva cada mes.
 
 ## 9. Para la administración de la plataforma
 
@@ -216,4 +222,6 @@ Las solicitudes del sitio equipo.formspreparer.com llegan a **Firmas › Solicit
 | La suscripción no aparece tras pagar | Stripe todavía no confirmó | Espera unos segundos y actualiza la página |
 | Un preparador no ve un expediente | No está asignado | Asígnalo en **Revisores** |
 | El cliente no ve el logo | No se guardó la marca o el logo pasa de 150 KB | Vuelve a guardarla en **Equipo › Marca de la firma** |
-| «Tu sesión expiró» | Venció el inicio de sesión de Google | Recarga la página y vuelve a entrar; no se perdió ningún dato |
+| Franja amarilla «Tu sesión expiró…» | Venció el inicio de sesión de Google | Pulsa **Recargar** y vuelve a entrar; no se perdió ningún dato |
+| «La revisión con IA no está disponible por ahora…» | La firma alcanzó su uso de IA del mes | Las funciones sin IA siguen funcionando; avisa a Forms Preparer |
+| Un caso de prueba sigue dando avisos en Novedades | Se sigue vigilando | Pulsa **Dejar de vigilar** en **Novedades › Casos que vigila** |

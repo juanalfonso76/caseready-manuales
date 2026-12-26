@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## Manual de CaseReady Equipo v18.00 · 26 de diciembre de 2026
+- Capítulo 8: **Cambiar expediente** con buscador y fases numeradas en la lista; **Novedades** con cinco fuentes (USCIS y memorandos de EOIR incluidos), casos de formularios vigilados por su formulario, **Qué hacer**, botones **Útil / No aplica / Ya lo sabía**, recordatorio de entrada en vigor, **Estado de la corte** y **Dejar de vigilar**; aviso inmediato de «Revisar ya» por correo; capturas nuevas con casos ficticios (Novedades, Casos que vigila, resumen diario y fases).
+- El uso de IA tiene un límite mensual por firma, sin cifras visibles: al alcanzarlo, las funciones sin IA siguen funcionando.
+- Capítulo 10: filas nuevas (sesión caducada con **Recargar**, IA no disponible por ahora, caso de prueba con avisos).
+- Corresponde al portal v18.00.
+
 ## v17.99 · 26 de diciembre de 2026
 - Capítulo 4, **Cotejo de formulario**: la IA del cotejo usa Claude Sonnet con autorización y, si la firma llegó al uso de IA del mes, el cotejo con reglas sigue funcionando; sección nueva **El cotejo también vigila el formulario** (cada caso con cotejo recibe en Novedades las alertas y cambios de USCIS de su formulario), con captura.
 - Capítulo 5, **Novedades**: casos vigilados por formulario («Formularios USCIS»), niveles **Revisar (formulario)** y recordatorio la semana de entrada en vigor de una regla, botón **Dejar de vigilar** y lista **Casos sin vigilar** con **Volver a vigilar**. Capturas nuevas con casos ficticios.

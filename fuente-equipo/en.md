@@ -154,18 +154,22 @@ The **Access log** shows the last 60 events: invitations sent, accepted and revo
 
 Once the subscription is active, the work follows the User & Setup Guide:
 
-1. **Cases:** register the client's case with **Register case**, or open an existing one.
+1. **Cases:** register the client's case with **Register case**, or open an existing one. **Change case** scrolls down to the list and puts the cursor in the search box. Each card shows the 7 numbered phases (completed ones with ✓) and "Phase X of 7".
 2. **Reviewers:** assign the preparer and the attorney. Each gets an email with access.
 3. **Documents & Drive:** load the documents (handwritten ones too, with the client's authorization) and approve or annotate each one.
 4. **Form check** and **Motions & citations:** check the form against the documents and review filings. Each citation is verified against its official source (eCFR, Title 8, the EOIR index, the federal index and circuit signals), and for pro se motions the EOIR-28 shows "N/A".
 5. **Corroborate information:** record the source that confirms each open point.
 6. **Analysis**, **Review & delivery:** generate the draft, record the preparer's and attorney's reviews and deliver the report to the client, who sees it in their portal with your firm's branding.
 
-**News:** every morning, around 6:40 a.m. (Eastern), the **News** tab cross-checks new BIA and AG precedents, federal court of appeals decisions in immigration cases and Federal Register rules against your firm's cases (by their citations, their court's circuit and topic), and alerts at three levels: Review now, Review and For your information. Only your firm's cases are cross-checked, and only each filing's profile is stored (citations, court and topics), never its text. How to read each alert and what to do at each level: User Guide, chapter 5.
+**News:** every morning, around 6:40 a.m. (Eastern), the **News** tab cross-checks five official sources against your firm's cases: new BIA and AG precedents, federal court of appeals decisions in immigration cases, Federal Register rules (with their effective date and comment deadline), USCIS alerts and form changes, and EOIR policy memos. Filings are watched by their citations, the circuit of their court and their topic; cases with form checks, by their forms (for example, a new edition of Form I-589). Alerts come in three levels (Review now, Review and For your information), with a **What to do** line and the **Useful / N/A / Already knew** buttons. A rule alerts when it is 60 days or less away and again in the week it takes effect. Only your firm's cases are cross-checked, and only each filing's profile (citations, court and topics) is kept, never the text. How to read each alert and what to do at each level: User Guide, chapter 5.
 
-[[IMG en-eq-news.png|News with alerts from a 12/24/2026 test with real cases (names replaced with "Case 1…4").]]
+[[IMG en-eq-news-v2.png|News with sample alerts: a rule about to take effect and a BIA precedent, with "What to do" and the usefulness buttons (fictitious cases).]]
 
-**Notices for administrators:** each owner or administrator sees in the dashboard how many new News alerts they have (badge on the tab and a box with the most important) and chooses in **News › Email notices for you** how to get case phase progress by email (daily summary, one email per update or no email) and news (daily summary or no email), in Spanish or English. The daily summary goes out around 8:00 a.m. (Eastern) only if there is something, and it carries no documents or filing text. Details and examples: User Guide, chapter 7.
+**Cases being watched:** if the filing does not identify the court, choose the state in **Court state**. **Stop watching** removes the alerts of a test case or one already filed; it moves to **Cases not watched**, with **Watch again**.
+
+[[IMG en-eq-news-casos.png|Cases being watched: motions, a case with form checks and a test case not watched (fictitious cases).]]
+
+**Notices for administrators:** each owner or administrator sees in the dashboard how many new News alerts they have (badge on the tab and a box with the most important) and chooses in **News › Email notices for you** how to get case phase progress by email (daily summary, one email per update or no email) and news (daily summary, daily summary and instant "Review now" alert, or no email), in Spanish or English. The daily summary goes out around 8:00 a.m. (Eastern) only if there is something, and it carries no documents or filing text. Details and examples: User Guide, chapter 7.
 
 [[IMG en-eq-avisos-diagrama.png|How notices reach the administrator.]]
 
@@ -173,9 +177,11 @@ Once the subscription is active, the work follows the User & Setup Guide:
 
 [[IMG en-eq-avisos-correo.png|Each administrator's email preferences.]]
 
-[[IMG en-eq-correo-resumen.png|Example daily summary in English (fictitious firm and cases).]]
+[[IMG en-eq-correo-novedades.png|Example daily summary with phase updates and News alerts (fictitious firm, cases and news).]]
 
-AI analysis is included in the plan. The server applies a monthly AI budget: if an analysis would exceed it, nothing is sent and CaseReady says so.
+[[IMG en-eq-fases-lista.png|Numbered phases in the case list (fictitious cases).]]
+
+AI use is included in the plan, with a monthly usage limit per firm. If the firm reaches it, CaseReady shows "AI review is not available right now. Let Forms Preparer know.", sends nothing, and every feature without AI (citation check, motion review, rule-based form check, News) keeps working. The limit renews every month.
 
 ## 9. For platform administration
 
@@ -216,4 +222,6 @@ Requests from equipo.formspreparer.com arrive under **Firms › Access requests*
 | The subscription doesn't appear after paying | Stripe has not confirmed yet | Wait a few seconds and refresh the page |
 | A preparer can't see a case | They are not assigned | Assign them in **Reviewers** |
 | The client doesn't see the logo | Branding was not saved or the logo is over 150 KB | Save it again in **Team › Firm branding** |
-| "Your session expired" | The Google sign-in expired | Reload the page and sign in again; no data was lost |
+| Yellow bar "Your session expired…" | The Google sign-in expired | Click **Reload** and sign in again; no data was lost |
+| "AI review is not available right now…" | The firm reached its AI use for the month | Features without AI keep working; let Forms Preparer know |
+| A test case keeps giving News alerts | It is still being watched | Click **Stop watching** in **News › Cases being watched** |
