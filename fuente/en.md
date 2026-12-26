@@ -144,6 +144,12 @@ The form check places the **form** (the filled-in form, for example the I-589) s
 - **Add discrepancies to the draft:** moves the red rows into the review report.
 - **Export CSV** (Local edition) to open in Excel.
 
+The form check's AI (fill gaps and review data) uses Claude Sonnet and asks for authorization each time. If you see "AI review is not available right now. Let Forms Preparer know.", the firm reached its AI use for the month: the rule-based check keeps working and nothing was sent.
+
+**The form check also watches the form.** Each case with a saved form check is watched in **News** by its form (I-589, I-485, I-130, I-131, N-400…). When USCIS publishes an alert or a change to that form (a new edition, a fee, a filing address), the case gets a "Review" alert with the line **What to do: Check that the case uses the form's current edition, fee and instructions before filing.** There is nothing to do: saving the form check is enough. If the case was already filed, click **Stop watching** in **News › Cases being watched**.
+
+[[IMG en-u-news-formulario.png|News alert for a case with an I-589 form check: USCIS published a new edition of the form (fictitious data).]]
+
 **Pre-filing review**
 
 Below the check is a checklist: empty required fields, expired or expiring passport, form edition and fee according to saved rules, missing evidence, signatures and manual confirmations. Resolve the high alerts and tick the confirmations before filing.
@@ -345,7 +351,9 @@ The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sou
 
 The court is read from the filing (the city, "X IMMIGRATION COURT", "AT X", or the address with its ZIP code). If a case shows **circuit not identified**, choose its court's state in **Court state**: from then on it receives its court of appeals' decisions.
 
-[[IMG en-u-news-casos-v2.png|Watched cases: one case with its circuit and another with the circuit not identified and the "Court state" selector (fictitious cases).]]
+Cases with form checks appear as "USCIS forms: I-589, I-765" and are watched by those forms, with no circuit. Each case has a **Stop watching** button: use it for test cases or cases already filed, which then stop generating alerts. They appear below under **Cases not watched**, with **Watch again**.
+
+[[IMG en-u-news-casos-v2.png|Cases being watched: two motions, a case with I-589 and I-765 form checks, the "Stop watching" button and a test case under "Cases not watched" (fictitious cases).]]
 
 **Alert levels.**
 
@@ -353,7 +361,8 @@ The court is read from the filing (the city, "X IMMIGRATION COURT", "AT X", or t
 | --- | --- |
 | Review now | A circuit rejects or questions a precedent the case cites, or the BIA or AG overrules or modifies it |
 | Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent deals with the motion's main topic |
-| Review (rule) | A Federal Register rule on one of the case's topics takes effect within the next 60 days |
+| Review (rule) | A Federal Register rule on one of the case's topics takes effect within the next 60 days; in the final week a **reminder** arrives as a new alert ("Reminder: takes effect on…") |
+| Review (form) | USCIS publishes an alert or a change to a form the case has in its form check |
 | For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic, a new rule on the topic, or a USCIS alert or EOIR memo on one of the case's topics |
 
 To keep the tab from filling up, CaseReady shows at most 5 "For your information" alerts per case, counts only a decision's main topic as a circuit topic, and drops decisions from another circuit when they only share a secondary topic.
@@ -672,6 +681,8 @@ Notifications are sent by the **CaseReady Mailer** Apps Script of info@preparado
 | Yellow bar "Your session expired. Reload the page…" | The Google sign-in expired | Click **Reload** and sign in again; no data was lost |
 | Bar "No internet connection…" | The computer lost its connection | Check the connection; the bar goes away on its own when it returns |
 | **Change case** seems to do nothing | A version older than v17.95 cached in the browser | Reload with Cmd+Shift+R (Ctrl+Shift+R on Windows) |
+| A test case or one already filed keeps giving alerts | It is still being watched | Click **Stop watching** in **News › Cases being watched** |
+| "AI review is not available right now…" | The firm reached its AI use for the month | Features without AI keep working; let Forms Preparer know |
 | A News case says "circuit not identified" | The filing does not state the court's city | Choose the state in **Court state**, under **Watched cases** |
 | "The server is updating or didn't respond…" | A new portal version was being installed | Wait a few seconds and repeat the action; no data was lost |
 | A page says "no legible text" | It is a blank or signature page, or an image without text | Check that page in the original; if it is handwritten, reload the document with **Handwritten document** |

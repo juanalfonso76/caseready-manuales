@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## v17.99 · 26 de diciembre de 2026
+- Capítulo 4, **Cotejo de formulario**: la IA del cotejo usa Claude Sonnet con autorización y, si la firma llegó al uso de IA del mes, el cotejo con reglas sigue funcionando; sección nueva **El cotejo también vigila el formulario** (cada caso con cotejo recibe en Novedades las alertas y cambios de USCIS de su formulario), con captura.
+- Capítulo 5, **Novedades**: casos vigilados por formulario («Formularios USCIS»), niveles **Revisar (formulario)** y recordatorio la semana de entrada en vigor de una regla, botón **Dejar de vigilar** y lista **Casos sin vigilar** con **Volver a vigilar**. Capturas nuevas con casos ficticios.
+- Capítulo 9: filas nuevas en **Solución de problemas** (caso de prueba que sigue dando avisos; IA no disponible por ahora).
+- Corresponde al portal v17.99 y a CaseReady Local 2026.12.26.2.
+
 ## v17.95 · 26 de diciembre de 2026
 - Capítulo 2, **Abrir un expediente**: **Cambiar expediente** baja hasta la lista y deja el cursor en el buscador; cada tarjeta muestra las 7 fases numeradas y «Fase X de 7»; «Chequeo de citas» se muestra como «Citation check» en inglés; franja de **sesión caducada** con **Recargar** y aviso sin conexión. Captura nueva de las fases en la lista.
 - Capítulo 5, **Novedades**: fuentes nuevas (alertas y formularios de USCIS, memorandos de política de EOIR), fecha de entrada en vigor y plazo de comentarios de las reglas, nivel «Revisar» para reglas que entran en vigor en 60 días, línea **Qué hacer**, botones **Útil / No aplica / Ya lo sabía**, menos ruido (máximo 5 avisos informativos por caso) y **Estado de la corte** para casos sin circuito. Capturas nuevas con casos ficticios.

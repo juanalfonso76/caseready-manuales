@@ -144,6 +144,12 @@ El cotejo pone lado a lado los datos de la **planilla** (el formulario llenado, 
 - **Añadir discrepancias al borrador:** pasa las filas en rojo al informe de revisión.
 - **Exportar CSV** (edición local) para abrirlo en Excel.
 
+La IA del cotejo (completar vacíos y revisar datos) usa Claude Sonnet y pide autorización cada vez. Si aparece «La revisión con IA no está disponible por ahora. Avisa a Forms Preparer.», la firma llegó al uso de IA del mes: el cotejo con reglas sigue funcionando y no se envió nada.
+
+**El cotejo también vigila el formulario.** Cada caso con un cotejo guardado queda vigilado en **Novedades** por su formulario (I-589, I-485, I-130, I-131, N-400…). Cuando USCIS publica una alerta o un cambio de ese formulario (una edición nueva, una tasa, una dirección de envío), el caso recibe un aviso «Revisar» con la línea **Qué hacer: Comprueba que el caso use la edición, la tasa y las instrucciones vigentes del formulario antes de presentar.** No hace falta hacer nada: basta con guardar el cotejo. Si el caso ya se presentó, pulsa **Dejar de vigilar** en **Novedades › Casos que vigila**.
+
+[[IMG es-u-news-formulario.png|Aviso de Novedades para un caso con cotejo de I-589: USCIS publicó una edición nueva del formulario (datos ficticios).]]
+
 **Revisión previa a la presentación**
 
 Bajo el cotejo aparece una lista de control: campos obligatorios vacíos, pasaporte vencido o por vencer, edición del formulario y tasa según las reglas guardadas, pruebas que faltan, firmas y confirmaciones manuales. Resuelve las alertas altas y marca las confirmaciones antes de presentar.
@@ -345,7 +351,9 @@ La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña s
 
 La corte se lee del escrito (la ciudad, «X IMMIGRATION COURT», «AT X» o la dirección con su código postal). Si un caso aparece con **circuito sin identificar**, elige el estado de su corte en **Estado de la corte**: desde ese momento recibe las decisiones de su tribunal de apelación.
 
-[[IMG es-u-news-casos-v2.png|Casos que vigila: un caso con su circuito y otro con el circuito sin identificar y el selector «Estado de la corte» (casos ficticios).]]
+Los casos con cotejos de formularios aparecen como «Formularios USCIS: I-589, I-765» y se vigilan por esos formularios, sin circuito. Cada caso tiene el botón **Dejar de vigilar**: úsalo con los casos de prueba o ya presentados, que dejan de generar avisos. Aparecen abajo en **Casos sin vigilar**, con **Volver a vigilar**.
+
+[[IMG es-u-news-casos-v2.png|Casos que vigila: dos mociones, un caso con cotejos de I-589 e I-765, el botón «Dejar de vigilar» y un caso de prueba en «Casos sin vigilar» (casos ficticios).]]
 
 **Niveles de aviso.**
 
@@ -353,7 +361,8 @@ La corte se lee del escrito (la ciudad, «X IMMIGRATION COURT», «AT X» o la d
 | --- | --- |
 | Revisar ya | Un circuito rechaza o cuestiona un precedente que cita el caso, o la BIA o el AG lo revocan o modifican |
 | Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción |
-| Revisar (regla) | Una regla del Federal Register sobre un tema del caso entra en vigor en los próximos 60 días |
+| Revisar (regla) | Una regla del Federal Register sobre un tema del caso entra en vigor en los próximos 60 días; la última semana llega un **recordatorio** como aviso nuevo («Recordatorio: entra en vigor el…») |
+| Revisar (formulario) | USCIS publica una alerta o un cambio de un formulario que el caso tiene en el cotejo |
 | Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario, una regla nueva sobre el tema o una alerta de USCIS o memorando de EOIR sobre un tema del caso |
 
 Para no llenar la pestaña de avisos, CaseReady muestra como máximo 5 avisos «Para tu información» por caso, solo cuenta como tema de un circuito el tema principal de la decisión y descarta las decisiones de un circuito que no es el del caso cuando solo coinciden en un tema secundario.
@@ -670,6 +679,8 @@ Los avisos salen por el Apps Script **CaseReady Mailer** de info@preparadordefor
 | Franja amarilla «Tu sesión expiró. Recarga la página…» | Venció el inicio de sesión de Google | Pulsa **Recargar** y vuelve a entrar; no se perdió ningún dato |
 | Franja «Sin conexión a internet…» | La computadora perdió la conexión | Revisa la conexión; la franja se quita sola al volver |
 | **Cambiar expediente** no parece hacer nada | Versión anterior a la v17.95 guardada en el navegador | Recarga con Cmd+Shift+R (Ctrl+Shift+R en Windows) |
+| Un caso de prueba o ya presentado sigue dando avisos | Se sigue vigilando | Pulsa **Dejar de vigilar** en **Novedades › Casos que vigila** |
+| «La revisión con IA no está disponible por ahora…» | La firma llegó al uso de IA del mes | Las funciones sin IA siguen funcionando; avisa a Forms Preparer |
 | Un caso de Novedades dice «circuito sin identificar» | El escrito no dice la ciudad de la corte | Elige el estado en **Estado de la corte**, en **Casos que vigila** |
 | «El servidor se está actualizando o no respondió…» | Se instalaba una versión nueva del portal | Espera unos segundos y repite la acción; no se perdió ningún dato |
 | Una página dice «sin texto legible» | Es una página en blanco, de firmas o una imagen sin texto | Revisa esa página en el original; si es manuscrita, vuelve a cargar el documento con **Documento manuscrito** |
