@@ -10,7 +10,7 @@ Repositorio con todas las ediciones del manual de usuario de CaseReady by formsp
 | `equipo/` | Manual de CaseReady Equipo para firmas: `ultima-edicion/` y `versiones/`. Fuente en `fuente-equipo/`. |
 | `CHANGELOG.md` | Qué cambió en cada edición. |
 
-**Edición vigente:** Manual de usuario v17.86 · 25 de diciembre de 2026; Manual de CaseReady Equipo v17.80 · 25 de diciembre de 2026
+**Edición vigente:** Manual de usuario v17.95 · 26 de diciembre de 2026; Manual de CaseReady Equipo v17.80 · 25 de diciembre de 2026
 
 ## Cómo publicar una edición nueva
 
@@ -21,7 +21,7 @@ Repositorio con todas las ediciones del manual de usuario de CaseReady by formsp
 
 Para ver una edición anterior: `git checkout manual-v12` (y `git checkout main` para volver).
 
-Todas las capturas usan datos ficticios, salvo las de Novedades, que muestran avisos reales con los nombres de los casos sustituidos por «Caso 1…4».
+Todas las capturas usan datos ficticios. Algunas capturas antiguas de Novedades muestran avisos reales con los nombres de los casos sustituidos por «Caso 1…4».
 
 ## Historial de git
 

@@ -48,9 +48,15 @@ While the system works on something that takes time (reading documents or Drive 
 
 **Opening a case**
 
-1. Go to **Cases**. Each paid engagement appears with its code (for example, CR-E3FE1BF9) and the client's email.
-2. Click **Open documents and analysis**.
+1. Go to **Cases**, or click **Change case** in the **Active case** box: the page scrolls down to the list and puts the cursor in **Search cases**. Each engagement appears with its code (for example, CR-E3FE1BF9), the client's email and its 7 numbered phases.
+2. Type part of the name, email or reference to filter, and click **Open documents & analysis**.
 3. Check at the top that the selected engagement is the right one.
+
+**Phases in the list.** Each card shows the 7 phases with their numbers: completed ones in green with a ✓ mark, the current phase in yellow and, below, "Phase 4 of 7 · Document analysis" (or "All phases completed"). With the page in English, titles that start with «Chequeo de citas» are shown as "Citation check"; the client's name is not translated.
+
+[[IMG en-u-fases-lista.png|Numbered phases on the cards in the case list (fictitious cases).]]
+
+**If your session expires.** When the Google sign-in expires, a yellow bar appears at the top: "Your session expired. Reload the page to sign in again.", with a **Reload** button. With no internet connection, the bar says "No internet connection…" and goes away on its own when the connection returns. No saved data is lost.
 
 ## 3. Documents & Drive
 
@@ -323,19 +329,23 @@ Reviews saved before December 25, 2026 keep their result; review the motion agai
 
 **News: the daily watcher (listener)**
 
-Every morning CaseReady checks three official sources and cross-checks what is new against the firm's cases. The result appears in the **News** tab. Nothing needs to be set up: each filing only needs a saved citation review.
+Every morning CaseReady checks five official sources and cross-checks what is new against the firm's cases. The result appears in the **News** tab. Nothing needs to be set up: each filing only needs a saved citation review.
 
 | Source | What it brings | When |
 | --- | --- | --- |
 | BIA and AG (EOIR precedent index, justice.gov/eoir) | New precedents, with their headnote and the precedents they overrule or modify | Daily |
 | Federal courts of appeals (GovInfo) | Circuit decisions in immigration cases and the precedents they cite, follow or reject | Daily |
-| Federal Register | New rules and notices on Title 8 of the C.F.R. | Daily |
+| Federal Register | New rules and notices on Title 8 of the C.F.R., with their effective date and comment deadline | Daily |
+| USCIS (uscis.gov) | Alerts and form changes (for example, a new edition of Form I-589), with the forms affected | Daily |
+| EOIR (policy memos) | New policy memoranda (PM) from the EOIR Policy Manual | Daily |
 
 The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sources were last checked and how many cases have a citation review.
 
 **What it watches in each case.** CaseReady uses the latest citation review of each filing and stores only its profile, never the text: the precedents it cites, the immigration court and its circuit (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th), the filing's topics and whether the person appears pro se. The main topic comes from the motion type (change of venue, reopen or reconsider, in absentia order, continuance); the others come from the text (for example, asylum requested as relief).
 
-[[IMG en-u-news-casos.png|Watched cases: circuit, cited precedents, topics and pro se for each test case (names replaced with "Case 1…4").]]
+The court is read from the filing (the city, "X IMMIGRATION COURT", "AT X", or the address with its ZIP code). If a case shows **circuit not identified**, choose its court's state in **Court state**: from then on it receives its court of appeals' decisions.
+
+[[IMG en-u-news-casos-v2.png|Watched cases: one case with its circuit and another with the circuit not identified and the "Court state" selector (fictitious cases).]]
 
 **Alert levels.**
 
@@ -343,9 +353,17 @@ The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sou
 | --- | --- |
 | Review now | A circuit rejects or questions a precedent the case cites, or the BIA or AG overrules or modifies it |
 | Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent deals with the motion's main topic |
-| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic, or a new rule on the topic |
+| Review (rule) | A Federal Register rule on one of the case's topics takes effect within the next 60 days |
+| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic, a new rule on the topic, or a USCIS alert or EOIR memo on one of the case's topics |
 
-**How to read an alert.** Each news item shows the source and date, the decision's name with **Open the source**, its headnote, the topics and, below, one alert per affected case: the level, the case (click it to open it in **Motions & citations**) and the reason ("Same topic as the case…", "Cites a precedent of the case…", "Case's circuit").
+To keep the tab from filling up, CaseReady shows at most 5 "For your information" alerts per case, counts only a decision's main topic as a circuit topic, and drops decisions from another circuit when they only share a secondary topic.
+
+**How to read an alert.** Each news item shows the source and date (for rules, also **Effective** and **Comments until**), the decision's name with **Open the source**, its headnote, the topics (and the forms, for USCIS items) and, below, one alert per affected case: the level, the case (click it to open it in **Motions & citations**) and the reason ("Same topic as the case…", "Cites a precedent of the case…", "Takes effect on…").
+
+- **What to do:** "Review now" and "Review" alerts carry a one-sentence line saying what to do (for example, "Check whether the rule affects the filing before you file it").
+- **Useful / N/A / Already knew:** mark each alert with one click. The answer is saved for the firm and helps tune which alerts are shown; it does not change the case.
+
+[[IMG en-u-news-v2.png|News tab with a Federal Register rule about to take effect, a BIA precedent, a USCIS alert and an EOIR memo, with "What to do" and the Useful / N/A / Already knew buttons (fictitious cases).]]
 
 [[IMG en-u-news-aviso.png|Summary and first alert from the 12/24/2026 test: a new BIA precedent on motions to reopen, marked "Review" for Case 1.]]
 
@@ -357,7 +375,7 @@ The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sou
 
 **Test with real cases (12/24/2026).** With four real test filings loaded, names replaced (a motion to reopen an in absentia order in San Antonio and three change-of-venue motions in Chicago, Miami and Dallas), the watcher found 4 news items and 5 alerts, none of them "Review now": two new BIA precedents on motions to reopen (Review, Case 1), a 5th Circuit decision on in absentia orders (For your information, Cases 1 and 4) and a 7th Circuit decision on asylum (For your information, Case 2).
 
-- The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals or Federal Register.
+- The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals, Federal Register, USCIS or EOIR · memos.
 - A review saved before December 24, 2026 has no court or topics: review the filing again so the case is watched by circuit and topic.
 - News never changes a saved review or assesses the merits: it points to what is worth reading before filing.
 
@@ -463,7 +481,7 @@ The portal counts only the documents you have already approved or marked with an
 
 **Case phases and email notifications**
 
-Every case moves through 7 phases. The client and the assigned preparer and attorney get an email each time the case moves forward. Emails are sent from info@preparadordeformularios.com, only link to the portal and never carry documents or the report. Firm administrators get the updates in a daily summary or right away, as they choose (see **Notices for administrators**, below).
+Every case moves through 7 phases, numbered 1 to 7 on every screen; a completed phase keeps its number with a ✓ mark. The client and the assigned preparer and attorney get an email each time the case moves forward. Emails are sent from info@preparadordeformularios.com, only link to the portal and never carry documents or the report. Firm administrators get the updates in a daily summary or right away, as they choose (see **Notices for administrators**, below).
 
 | Phase | How it completes | Who gets the email |
 | --- | --- | --- |
@@ -480,6 +498,8 @@ Every case moves through 7 phases. The client and the assigned preparer and atto
 3. **Resend access to the team** sends the preparer and attorney their access again; **Retry pending emails** resends failed ones.
 
 Automatic phases cannot be marked by hand, so no one skips the preparer or attorney review. Cases that existed before v8 do not receive emails for past phases.
+
+[[IMG en-u-fases-numeros.png|Numbered phases: three completed (with ✓), the fourth in progress and the rest pending (test data).]]
 
 [[IMG fases-admin.png|Administrator phases panel (test data, shown in Spanish).]]
 
@@ -503,18 +523,21 @@ Besides the emails to the client and the assigned team, each firm administrator 
 | --- | --- | --- |
 | Daily summary (default) | Phases that moved in the last 24 hours, in a single email around 8:00 a.m. (Eastern) | New alerts you have not received before, in the same email |
 | One email per update | An email as soon as a case moves to a new phase | — |
+| Daily summary and instant "Review now" alert (News only) | — | The daily summary plus an email as soon as a "Review now" alert appears, with its "What to do" line |
 | No email | No phase emails | No News emails (you still see them in the dashboard) |
 
 In **Email language** you choose whether they arrive in Spanish or English.
 
-[[IMG en-u-avisos-correo.png|Each administrator's email preferences.]]
+[[IMG en-u-avisos-correo-v2.png|Each administrator's email preferences, with the instant "Review now" alert.]]
 
 - The daily summary goes out only if there were updates or new alerts; an alert already sent is not repeated.
 - Emails carry no documents or filing text: only the case code, its title, the phase or the decision's name.
 - Preparers and attorneys do not get these notices: they keep receiving the phase emails for their assigned cases.
 - During daylight saving time the summary arrives one hour later (9:00 a.m. Eastern).
 
-[[IMG en-u-correo-resumen.png|Example daily summary in English (fictitious firm and cases).]]
+**The News email.** The daily summary arrives with the subject "CaseReady · Daily summary · Firm name" (when there are urgent alerts it adds "1 to review now"). It has two blocks: **Phase updates** (case code, title and phase reached) and **News for your cases**, sorted from most to least urgent (level, case and name of the decision or rule), plus an **Open CaseReady** button. It includes no documents or filing text.
+
+[[IMG en-correo-novedades.png|Example daily summary with phase updates and News alerts (fictitious firm, cases and news).]]
 
 [[IMG en-u-correo-fase.png|Example phase email in English (fictitious firm and case).]]
 
@@ -591,7 +614,7 @@ Keys are stored in a file only your Mac user can read and are never sent to the 
 
 **Case phases in Local**
 
-The **Phases** tab shows the same 7 phases as the online portal, and each card in **Cases** summarizes them.
+The **Phases** tab shows the same 7 phases as the online portal, and each card in **Cases** summarizes them with their numbers and "Phase X of 7". Since version 2026.12.26.1, completed phases keep their number with a ✓ mark (before, only the mark was shown).
 
 1. **Documents received**, **Documents approved** and **Document analysis** are marked automatically from what is on the Mac. You mark the others with **Mark**; marking a phase also completes the earlier ones.
 2. **Unmark** removes that phase and the later ones you marked by hand.
@@ -646,7 +669,10 @@ Notifications are sent by the **CaseReady Mailer** Apps Script of info@preparado
 | --- | --- | --- |
 | The Form column is almost empty | A document that is not the filled-in form was chosen as the form | Create a new check with the form as the form document; delete the old one with **Delete this check** |
 | "Text exceeds the limit" | The batch is over 300 KB or 100 pages, or a PDF over 50 pages | Remove documents or split the analysis |
-| "Your session expired. Reload the page…" | The Google sign-in expired | Reload the page and sign in again; no data was lost |
+| Yellow bar "Your session expired. Reload the page…" | The Google sign-in expired | Click **Reload** and sign in again; no data was lost |
+| Bar "No internet connection…" | The computer lost its connection | Check the connection; the bar goes away on its own when it returns |
+| **Change case** seems to do nothing | A version older than v17.95 cached in the browser | Reload with Cmd+Shift+R (Ctrl+Shift+R on Windows) |
+| A News case says "circuit not identified" | The filing does not state the court's city | Choose the state in **Court state**, under **Watched cases** |
 | "The server is updating or didn't respond…" | A new portal version was being installed | Wait a few seconds and repeat the action; no data was lost |
 | A page says "no legible text" | It is a blank or signature page, or an image without text | Check that page in the original; if it is handwritten, reload the document with **Handwritten document** |
 | Reading a handwritten document is slow | Claude transcribes page by page | Wait with the page open; each page counts against the AI budget |

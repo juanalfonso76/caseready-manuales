@@ -48,9 +48,15 @@ Mientras el sistema procesa algo que tarda (leer documentos o archivos de Drive,
 
 **Abrir un expediente**
 
-1. Ve a **Expedientes**. Cada contratación pagada aparece con su código (por ejemplo, CR-E3FE1BF9) y el correo del cliente.
-2. Pulsa **Abrir documentos y análisis**.
+1. Ve a **Expedientes**, o pulsa **Cambiar expediente** en el recuadro **Expediente activo**: la página baja hasta la lista y deja el cursor en **Buscar expediente**. Cada contratación aparece con su código (por ejemplo, CR-E3FE1BF9), el correo del cliente y sus 7 fases numeradas.
+2. Escribe parte del nombre, del correo o de la referencia para filtrar, y pulsa **Abrir documentos y análisis**.
 3. Comprueba en la parte superior que la contratación seleccionada es la correcta.
+
+**Fases en la lista.** Cada tarjeta muestra las 7 fases con su número: las completadas en verde con una marca ✓, la fase en curso en amarillo y, debajo, «Fase 4 de 7 · Análisis documental» (o «Todas las fases completadas»). Con la página en inglés, los títulos que empiezan por «Chequeo de citas» se muestran como «Citation check»; el nombre del cliente no se traduce.
+
+[[IMG es-u-fases-lista.png|Fases numeradas en las tarjetas de la lista de expedientes (casos ficticios).]]
+
+**Si la sesión caduca.** Cuando vence el inicio de sesión de Google, aparece arriba una franja amarilla: «Tu sesión expiró. Recarga la página para volver a entrar.», con el botón **Recargar**. Sin conexión a internet, la franja dice «Sin conexión a internet…» y se quita sola cuando vuelve la conexión. No se pierde ningún dato guardado.
 
 ## 3. Documentos y Drive
 
@@ -323,19 +329,23 @@ Las revisiones guardadas antes del 25 de diciembre de 2026 conservan su resultad
 
 **Novedades: el vigilante diario (listener)**
 
-CaseReady revisa cada mañana tres fuentes oficiales y cruza lo nuevo con los casos de la firma. El resultado aparece en la pestaña **Novedades**. No hace falta hacer nada para que funcione: basta con que cada escrito tenga su revisión de citas guardada.
+CaseReady revisa cada mañana cinco fuentes oficiales y cruza lo nuevo con los casos de la firma. El resultado aparece en la pestaña **Novedades**. No hace falta hacer nada para que funcione: basta con que cada escrito tenga su revisión de citas guardada.
 
 | Fuente | Qué trae | Cuándo |
 | --- | --- | --- |
 | BIA y AG (índice de precedentes de EOIR, justice.gov/eoir) | Precedentes nuevos, con su encabezado (headnote) y los precedentes que revocan o modifican | Cada día |
 | Tribunales federales de apelación (GovInfo) | Decisiones de los circuitos en casos de inmigración y los precedentes que citan, siguen o rechazan | Cada día |
-| Federal Register | Reglas y avisos nuevos sobre el título 8 del C.F.R. | Cada día |
+| Federal Register | Reglas y avisos nuevos sobre el título 8 del C.F.R., con su fecha de entrada en vigor y el plazo de comentarios | Cada día |
+| USCIS (uscis.gov) | Alertas y cambios de formularios (por ejemplo, una edición nueva del I-589), con los formularios afectados | Cada día |
+| EOIR (memorandos de política) | Memorandos de política nuevos (PM) del Policy Manual de EOIR | Cada día |
 
 La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña se ve la hora de la última revisión de las fuentes y cuántos casos tienen revisión de citas.
 
 **Qué vigila de cada caso.** CaseReady usa la revisión de citas más reciente de cada escrito y guarda solo su perfil, nunca el texto: los precedentes que cita, la corte de inmigración y su circuito (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º), los temas del escrito y si la persona comparece pro se. El tema principal sale del tipo de moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento); los demás, del texto (por ejemplo, el asilo que se pide como alivio).
 
-[[IMG es-u-news-casos.png|Casos que vigila: circuito, precedentes citados, temas y pro se de cada caso de prueba (nombres sustituidos por «Caso 1…4»).]]
+La corte se lee del escrito (la ciudad, «X IMMIGRATION COURT», «AT X» o la dirección con su código postal). Si un caso aparece con **circuito sin identificar**, elige el estado de su corte en **Estado de la corte**: desde ese momento recibe las decisiones de su tribunal de apelación.
+
+[[IMG es-u-news-casos-v2.png|Casos que vigila: un caso con su circuito y otro con el circuito sin identificar y el selector «Estado de la corte» (casos ficticios).]]
 
 **Niveles de aviso.**
 
@@ -343,9 +353,17 @@ La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña s
 | --- | --- |
 | Revisar ya | Un circuito rechaza o cuestiona un precedente que cita el caso, o la BIA o el AG lo revocan o modifican |
 | Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción |
-| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario o una regla nueva sobre el tema |
+| Revisar (regla) | Una regla del Federal Register sobre un tema del caso entra en vigor en los próximos 60 días |
+| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario, una regla nueva sobre el tema o una alerta de USCIS o memorando de EOIR sobre un tema del caso |
 
-**Cómo leer un aviso.** Cada novedad muestra la fuente y la fecha, el nombre de la decisión con **Abrir la fuente**, su encabezado, los temas y, debajo, un aviso por cada caso afectado: el nivel, el caso (pulsa para abrirlo en **Mociones y citas**) y el motivo («Mismo tema del caso…», «Cita un precedente del caso…», «Circuito del caso»).
+Para no llenar la pestaña de avisos, CaseReady muestra como máximo 5 avisos «Para tu información» por caso, solo cuenta como tema de un circuito el tema principal de la decisión y descarta las decisiones de un circuito que no es el del caso cuando solo coinciden en un tema secundario.
+
+**Cómo leer un aviso.** Cada novedad muestra la fuente y la fecha (en las reglas, también **En vigor** y **Comentarios hasta**), el nombre de la decisión con **Abrir la fuente**, su encabezado, los temas (y los formularios, en las de USCIS) y, debajo, un aviso por cada caso afectado: el nivel, el caso (pulsa para abrirlo en **Mociones y citas**) y el motivo («Mismo tema del caso…», «Cita un precedente del caso…», «Entra en vigor el…»).
+
+- **Qué hacer:** en los avisos «Revisar ya» y «Revisar», una línea dice en una frase qué conviene hacer (por ejemplo, «Comprueba si la regla afecta al escrito antes de presentarlo»).
+- **Útil / No aplica / Ya lo sabía:** marca cada aviso con un toque. La respuesta queda guardada para la firma y sirve para afinar qué avisos se muestran; no cambia el caso.
+
+[[IMG es-u-news-v2.png|Pestaña Novedades con una regla del Federal Register que entra en vigor, un precedente de la BIA, una alerta de USCIS y un memorando de EOIR, con «Qué hacer» y los botones Útil / No aplica / Ya lo sabía (casos ficticios).]]
 
 [[IMG es-u-news-aviso.png|Resumen y primer aviso de la prueba del 24/12/2026: un precedente nuevo de la BIA sobre mociones para reabrir, marcado «Revisar» para el Caso 1.]]
 
@@ -357,7 +375,7 @@ La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña s
 
 **Prueba con casos reales (24/12/2026).** Con cuatro escritos reales de prueba cargados, con los nombres sustituidos (una moción para reabrir una orden en ausencia en San Antonio y tres de cambio de sede en Chicago, Miami y Dallas), el vigilante encontró 4 novedades y 5 avisos, ninguno de «Revisar ya»: dos precedentes nuevos de la BIA sobre mociones para reabrir (Revisar, Caso 1), una decisión del 5.º Circuito sobre órdenes en ausencia (Para tu información, Casos 1 y 4) y una del 7.º Circuito sobre asilo (Para tu información, Caso 2).
 
-- El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación o Federal Register.
+- El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación, Federal Register, USCIS o EOIR · memorandos.
 - Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito para que el caso quede vigilado por circuito y tema.
 - Las novedades no cambian ninguna revisión guardada ni valoran el fondo: indican qué conviene leer antes de presentar.
 
@@ -461,7 +479,7 @@ El portal cuenta solo los documentos que ya aprobaste o marcaste con observació
 
 **Fases del expediente y avisos por correo**
 
-Cada expediente avanza por 7 fases. El cliente, el preparador y el abogado asignados reciben un correo cada vez que el expediente avanza. Los administradores de la firma reciben los avances en un resumen diario o en el momento, según elijan (ver **Avisos para los administradores**, más abajo). Los correos salen desde info@preparadordeformularios.com, solo enlazan al portal y nunca llevan documentos ni el informe.
+Cada expediente avanza por 7 fases, numeradas del 1 al 7 en todas las pantallas; una fase completada conserva su número con una marca ✓. El cliente, el preparador y el abogado asignados reciben un correo cada vez que el expediente avanza. Los administradores de la firma reciben los avances en un resumen diario o en el momento, según elijan (ver **Avisos para los administradores**, más abajo). Los correos salen desde info@preparadordeformularios.com, solo enlazan al portal y nunca llevan documentos ni el informe.
 
 | Fase | Cómo se completa | Quién recibe el correo |
 | --- | --- | --- |
@@ -478,6 +496,8 @@ Cada expediente avanza por 7 fases. El cliente, el preparador y el abogado asign
 3. **Reenviar acceso al equipo** vuelve a enviar el acceso al preparador y al abogado; **Reintentar correos pendientes** reenvía los que fallaron.
 
 Las fases automáticas no se pueden marcar a mano: así nadie se salta la revisión del preparador o del abogado. Los expedientes que ya existían antes de la v8 no reciben correos de fases pasadas.
+
+[[IMG es-u-fases-numeros.png|Fases numeradas: tres completadas (con ✓), la cuarta en curso y las demás pendientes (datos de prueba).]]
 
 [[IMG fases-admin.png|Panel de fases del administrador (datos de prueba).]]
 
@@ -501,18 +521,21 @@ Además de los correos al cliente y al equipo asignado, cada administrador de la
 | --- | --- | --- |
 | Resumen diario (valor inicial) | Las fases que avanzaron en las últimas 24 horas, en un solo correo hacia las 8:00 a. m. (hora del Este) | Los avisos nuevos que no recibiste antes, en el mismo correo |
 | Un correo por cada avance | Un correo en el momento en que un expediente avanza de fase | — |
+| Resumen diario y aviso inmediato de «Revisar ya» (solo Novedades) | — | El resumen diario y, además, un correo en el momento en que aparece un aviso «Revisar ya», con su línea «Qué hacer» |
 | Sin correo | No recibes correos de fases | No recibes correos de Novedades (los sigues viendo en el panel) |
 
 En **Idioma de los correos** eliges si te llegan en español o en inglés.
 
-[[IMG es-u-avisos-correo.png|Preferencias de correo de cada administrador.]]
+[[IMG es-u-avisos-correo-v2.png|Preferencias de correo de cada administrador, con el aviso inmediato de «Revisar ya».]]
 
 - El resumen diario sale solo si hubo avances o avisos nuevos; un aviso ya enviado no se repite.
 - Los correos no llevan documentos ni texto de los escritos: solo el código del expediente, su título, la fase o el nombre de la decisión.
 - Los preparadores y abogados no reciben estos avisos: siguen recibiendo los correos de fase de los expedientes que tienen asignados.
 - En el horario de verano el resumen llega una hora más tarde (9:00 a. m., hora del Este).
 
-[[IMG es-u-correo-resumen.png|Ejemplo de resumen diario (firma y casos ficticios).]]
+**El correo de Novedades.** El resumen diario llega con el asunto «CaseReady · Resumen diario · Nombre de la firma» (si hay avisos urgentes, añade «1 para revisar ya»). Trae dos bloques: **Avances de fase** (código del expediente, título y fase alcanzada) y **Novedades para tus casos**, ordenadas de más a menos urgente (nivel, caso y nombre de la decisión o regla), y el botón **Abrir CaseReady**. No incluye documentos ni texto de los escritos.
+
+[[IMG es-correo-novedades.png|Ejemplo del resumen diario con avances de fase y avisos de Novedades (firma, casos y novedades ficticios).]]
 
 [[IMG es-u-correo-fase.png|Ejemplo de correo por avance de fase (firma y caso ficticios).]]
 
@@ -589,7 +612,7 @@ Las claves se guardan en un archivo que solo tu usuario de la Mac puede leer y n
 
 **Fases del expediente en Local**
 
-La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada tarjeta de **Expedientes** las resume.
+La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada tarjeta de **Expedientes** las resume con su número y «Fase X de 7». Desde la versión 2026.12.26.1, las fases completadas conservan su número con una marca ✓ (antes solo se veía la marca).
 
 1. **Documentos recibidos**, **Documentos aprobados** y **Análisis documental** se marcan solas con lo que ya hay en la Mac. Las demás las marcas con **Marcar**; al marcar una fase, las anteriores quedan completas.
 2. **Desmarcar** quita esa fase y las siguientes que marcaste a mano.
@@ -644,7 +667,10 @@ Los avisos salen por el Apps Script **CaseReady Mailer** de info@preparadordefor
 | --- | --- | --- |
 | La columna Planilla sale casi vacía | Se eligió como planilla un documento que no es el formulario llenado | Crea un cotejo nuevo con el formulario como planilla; borra el anterior con **Eliminar este cotejo** |
 | «El texto supera el límite» | El lote pasa de 300 KB o 100 páginas, o un PDF de 50 páginas | Quita documentos o divide el análisis |
-| «Tu sesión expiró. Recarga la página…» | Venció el inicio de sesión de Google | Recarga la página y vuelve a entrar; no se perdió ningún dato |
+| Franja amarilla «Tu sesión expiró. Recarga la página…» | Venció el inicio de sesión de Google | Pulsa **Recargar** y vuelve a entrar; no se perdió ningún dato |
+| Franja «Sin conexión a internet…» | La computadora perdió la conexión | Revisa la conexión; la franja se quita sola al volver |
+| **Cambiar expediente** no parece hacer nada | Versión anterior a la v17.95 guardada en el navegador | Recarga con Cmd+Shift+R (Ctrl+Shift+R en Windows) |
+| Un caso de Novedades dice «circuito sin identificar» | El escrito no dice la ciudad de la corte | Elige el estado en **Estado de la corte**, en **Casos que vigila** |
 | «El servidor se está actualizando o no respondió…» | Se instalaba una versión nueva del portal | Espera unos segundos y repite la acción; no se perdió ningún dato |
 | Una página dice «sin texto legible» | Es una página en blanco, de firmas o una imagen sin texto | Revisa esa página en el original; si es manuscrita, vuelve a cargar el documento con **Documento manuscrito** |
 | La lectura de un manuscrito tarda | Claude transcribe página por página | Espera con la página abierta; cada página cuenta en el presupuesto de IA |

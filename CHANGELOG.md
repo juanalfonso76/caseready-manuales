@@ -1,5 +1,12 @@
 # Historial de ediciones del manual
 
+## v17.95 · 26 de diciembre de 2026
+- Capítulo 2, **Abrir un expediente**: **Cambiar expediente** baja hasta la lista y deja el cursor en el buscador; cada tarjeta muestra las 7 fases numeradas y «Fase X de 7»; «Chequeo de citas» se muestra como «Citation check» en inglés; franja de **sesión caducada** con **Recargar** y aviso sin conexión. Captura nueva de las fases en la lista.
+- Capítulo 5, **Novedades**: fuentes nuevas (alertas y formularios de USCIS, memorandos de política de EOIR), fecha de entrada en vigor y plazo de comentarios de las reglas, nivel «Revisar» para reglas que entran en vigor en 60 días, línea **Qué hacer**, botones **Útil / No aplica / Ya lo sabía**, menos ruido (máximo 5 avisos informativos por caso) y **Estado de la corte** para casos sin circuito. Capturas nuevas con casos ficticios.
+- Capítulo 7: fases numeradas con ✓ (captura nueva), opción de correo **Resumen diario y aviso inmediato de «Revisar ya»** y sección **El correo de Novedades** con captura del resumen diario (firma, casos y novedades ficticios).
+- Capítulo 8: las fases completadas conservan su número en CaseReady Local. Capítulo 9: filas nuevas en **Solución de problemas**.
+- Corresponde al portal v17.95 y a CaseReady Local 2026.12.26.2. El Manual de CaseReady Equipo sigue en v17.80.
+
 ## v17.86 · 25 de diciembre de 2026
 - Capítulo 9: **Configuración IA** ya no muestra el tope de gasto de IA (captura nueva). Corresponde al portal v17.86.
 
