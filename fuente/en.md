@@ -335,7 +335,7 @@ Reviews saved before December 25, 2026 keep their result; review the motion agai
 
 **News: the daily watcher (listener)**
 
-Every morning CaseReady checks five official sources and cross-checks what is new against the firm's cases. The result appears in the **News** tab. Nothing needs to be set up: each filing only needs a saved citation review.
+Every morning CaseReady checks eight official sources and cross-checks what is new against the firm's cases. The result appears in the **News** tab. Nothing needs to be set up: each filing only needs a saved citation review.
 
 | Source | What it brings | When |
 | --- | --- | --- |
@@ -344,8 +344,13 @@ Every morning CaseReady checks five official sources and cross-checks what is ne
 | Federal Register | New rules and notices on Title 8 of the C.F.R., with their effective date and comment deadline | Daily |
 | USCIS (uscis.gov) | Alerts and form changes (for example, a new edition of Form I-589), with the forms affected | Daily |
 | EOIR (policy memos) | New policy memoranda (PM) from the EOIR Policy Manual | Daily |
+| Supreme Court (supremecourt.gov) | Immigration opinions from the current and previous terms, with the precedents they cite | Daily |
+| EOIR · Policy Manual (table of changes, appendix O) | Changes to the immigration court practice manual; changes to Part II (or to the whole manual) reach motion cases as an alert | Daily |
+| Federal Register · TPS | TPS designation, extension or termination notices (from USCIS), matched against cases that have Form I-821 | Daily |
 
-The check runs around 6:40 a.m. (Eastern). The top of the tab shows when the sources were last checked and how many cases have a citation review.
+The State Department Visa Bulletin is not included: its site does not allow automated checks from the server. Check it at travel.state.gov.
+
+The check runs every day at 11:40 UTC (6:40 a.m. Eastern in winter; 7:40 a.m. during daylight saving time). The top of the tab shows when the sources were last checked and how many cases have a citation review.
 
 **What it watches in each case.** CaseReady uses the latest citation review of each filing and stores only its profile, never the text: the precedents it cites, the immigration court and its circuit (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th), the filing's topics and whether the person appears pro se. The main topic comes from the motion type (change of venue, reopen or reconsider, in absentia order, continuance); the others come from the text (for example, asylum requested as relief).
 
@@ -362,8 +367,8 @@ Cases with form checks appear as "USCIS forms: I-589, I-765" and are watched by 
 | Review now | A circuit rejects or questions a precedent the case cites, or the BIA or AG overrules or modifies it |
 | Review | A decision from the case's circuit cites one of its precedents, or a new BIA precedent deals with the motion's main topic |
 | Review (rule) | A Federal Register rule on one of the case's topics takes effect within the next 60 days; in the final week a **reminder** arrives as a new alert ("Reminder: takes effect on…") |
-| Review (form) | USCIS publishes an alert or a change to a form the case has in its form check |
-| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic, a new rule on the topic, or a USCIS alert or EOIR memo on one of the case's topics |
+| Review (form) | USCIS publishes an alert or a change to a form the case has in its form check, or the Federal Register publishes a TPS notice and the case has Form I-821 |
+| For your information | A decision from the same circuit on one of the case's topics, a precedent on a secondary topic, a new rule on the topic, a USCIS alert or EOIR memo on one of the case's topics, or a change to Part II of the EOIR Policy Manual (motion cases) |
 
 To keep the tab from filling up, CaseReady shows at most 5 "For your information" alerts per case, counts only a decision's main topic as a circuit topic, and drops decisions from another circuit when they only share a secondary topic.
 
@@ -384,13 +389,13 @@ To keep the tab from filling up, CaseReady shows at most 5 "For your information
 
 **Test with real cases (12/24/2026).** With four real test filings loaded, names replaced (a motion to reopen an in absentia order in San Antonio and three change-of-venue motions in Chicago, Miami and Dallas), the watcher found 4 news items and 5 alerts, none of them "Review now": two new BIA precedents on motions to reopen (Review, Case 1), a 5th Circuit decision on in absentia orders (For your information, Cases 1 and 4) and a 7th Circuit decision on asylum (For your information, Case 2).
 
-- The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals, Federal Register, USCIS or EOIR · memos.
+- The **Show** filter chooses between the news that affects your cases, all news, or only BIA / AG, courts of appeals, Supreme Court, Federal Register, USCIS, EOIR · memos or EOIR · Policy Manual. A Supreme Court opinion that cites one of the case's precedents is marked **Review**.
 - A review saved before December 24, 2026 has no court or topics: review the filing again so the case is watched by circuit and topic.
 - News never changes a saved review or assesses the merits: it points to what is worth reading before filing.
 
 Each administrator sees in the dashboard how many new alerts they have and can get them by email in a daily summary: see **Notices for administrators** in chapter 7.
 
-In the online portal, the administrator uses this tab and it only covers the firm's own cases. In CaseReady Local it is in the sidebar under **Mociones y citas** and works the same way with the documents stored on the Mac.
+In the online portal, the administrator uses this tab and it only covers the firm's own cases. CaseReady Local has its own **News** tab in the sidebar (chapter 8): it matches the same sources against the reviews and form checks stored on the Mac, without sending the cases to the server.
 
 ## 6. Firm lessons
 
@@ -630,6 +635,19 @@ The **Phases** tab shows the same 7 phases as the online portal, and each card i
 3. **Notify the firm** opens an email draft for the firm (the firm's email is required when creating a case) in your mail app with the phase reached and the phase list, in the language chosen with ES / EN. CaseReady Local sends nothing: you review and send the email.
 
 [[IMG local-fases.png|Phases tab in CaseReady Local (test data, shown in Spanish).]]
+
+**News in Local**
+
+Since version 2026.12.26.4, CaseReady Local has a **News** tab in the sidebar, with the same eight sources and the same levels as chapter 5.
+
+1. Local downloads the public news list from the CaseReady server (official sources only, no data from any firm) when you open the tab and at most every 6 hours. **Update now** downloads it again.
+2. Matching against cases happens on the Mac, using the **Motions & citations** reviews and the form checks stored there. **No case data leaves the Mac.**
+3. Each alert shows the level, the case, the reason, **What to do** and the **Useful / Not relevant / Already knew** buttons. **Cases being watched** (blue box) has **Court state** and **Stop watching**; cases you stop watching appear under **Unwatched cases** with **Watch again**.
+4. Offline, the tab shows the last saved list and says so ("Offline: showing the last saved copy").
+
+Local does not send news emails: check the tab at the start of the day.
+
+[[IMG en-local-news.png|News tab in CaseReady Local: a TPS alert for a case with an I-821 form check, the Cases being watched box and the list of recent news (fictitious data).]]
 
 ## 9. Settings, administration and troubleshooting
 

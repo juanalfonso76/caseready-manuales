@@ -335,7 +335,7 @@ Las revisiones guardadas antes del 25 de diciembre de 2026 conservan su resultad
 
 **Novedades: el vigilante diario (listener)**
 
-CaseReady revisa cada mañana cinco fuentes oficiales y cruza lo nuevo con los casos de la firma. El resultado aparece en la pestaña **Novedades**. No hace falta hacer nada para que funcione: basta con que cada escrito tenga su revisión de citas guardada.
+CaseReady revisa cada mañana ocho fuentes oficiales y cruza lo nuevo con los casos de la firma. El resultado aparece en la pestaña **Novedades**. No hace falta hacer nada para que funcione: basta con que cada escrito tenga su revisión de citas guardada.
 
 | Fuente | Qué trae | Cuándo |
 | --- | --- | --- |
@@ -344,8 +344,13 @@ CaseReady revisa cada mañana cinco fuentes oficiales y cruza lo nuevo con los c
 | Federal Register | Reglas y avisos nuevos sobre el título 8 del C.F.R., con su fecha de entrada en vigor y el plazo de comentarios | Cada día |
 | USCIS (uscis.gov) | Alertas y cambios de formularios (por ejemplo, una edición nueva del I-589), con los formularios afectados | Cada día |
 | EOIR (memorandos de política) | Memorandos de política nuevos (PM) del Policy Manual de EOIR | Cada día |
+| Corte Suprema (supremecourt.gov) | Opiniones del término actual y del anterior sobre inmigración, con los precedentes que citan | Cada día |
+| EOIR · Policy Manual (tabla de cambios, apéndice O) | Cambios del manual de práctica de las cortes; los de la Parte II (o de todo el manual) llegan como aviso a los casos de mociones | Cada día |
+| Federal Register · TPS | Avisos de designación, extensión o terminación de TPS (de USCIS), que se cruzan con los casos que tienen el formulario I-821 | Cada día |
 
-La revisión corre hacia las 6:40 a. m. (hora del Este). Arriba de la pestaña se ve la hora de la última revisión de las fuentes y cuántos casos tienen revisión de citas.
+El boletín de visas del Departamento de Estado no está incluido: su sitio no permite la consulta automática desde el servidor. Revísalo en travel.state.gov.
+
+La revisión corre cada día a las 11:40 UTC (6:40 a. m. hora del Este en invierno; 7:40 a. m. con el horario de verano). Arriba de la pestaña se ve la hora de la última revisión de las fuentes y cuántos casos tienen revisión de citas.
 
 **Qué vigila de cada caso.** CaseReady usa la revisión de citas más reciente de cada escrito y guarda solo su perfil, nunca el texto: los precedentes que cita, la corte de inmigración y su circuito (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º), los temas del escrito y si la persona comparece pro se. El tema principal sale del tipo de moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento); los demás, del texto (por ejemplo, el asilo que se pide como alivio).
 
@@ -362,8 +367,8 @@ Los casos con cotejos de formularios aparecen como «Formularios USCIS: I-589, I
 | Revisar ya | Un circuito rechaza o cuestiona un precedente que cita el caso, o la BIA o el AG lo revocan o modifican |
 | Revisar | Una decisión del circuito del caso cita uno de sus precedentes, o un precedente nuevo de la BIA trata el tema principal de la moción |
 | Revisar (regla) | Una regla del Federal Register sobre un tema del caso entra en vigor en los próximos 60 días; la última semana llega un **recordatorio** como aviso nuevo («Recordatorio: entra en vigor el…») |
-| Revisar (formulario) | USCIS publica una alerta o un cambio de un formulario que el caso tiene en el cotejo |
-| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario, una regla nueva sobre el tema o una alerta de USCIS o memorando de EOIR sobre un tema del caso |
+| Revisar (formulario) | USCIS publica una alerta o un cambio de un formulario que el caso tiene en el cotejo, o el Federal Register publica un aviso de TPS y el caso tiene el I-821 |
+| Para tu información | Una decisión del mismo circuito sobre un tema del caso, un precedente sobre un tema secundario, una regla nueva sobre el tema, una alerta de USCIS o memorando de EOIR sobre un tema del caso, o un cambio de la Parte II del Policy Manual de EOIR (casos de mociones) |
 
 Para no llenar la pestaña de avisos, CaseReady muestra como máximo 5 avisos «Para tu información» por caso, solo cuenta como tema de un circuito el tema principal de la decisión y descarta las decisiones de un circuito que no es el del caso cuando solo coinciden en un tema secundario.
 
@@ -384,13 +389,13 @@ Para no llenar la pestaña de avisos, CaseReady muestra como máximo 5 avisos «
 
 **Prueba con casos reales (24/12/2026).** Con cuatro escritos reales de prueba cargados, con los nombres sustituidos (una moción para reabrir una orden en ausencia en San Antonio y tres de cambio de sede en Chicago, Miami y Dallas), el vigilante encontró 4 novedades y 5 avisos, ninguno de «Revisar ya»: dos precedentes nuevos de la BIA sobre mociones para reabrir (Revisar, Caso 1), una decisión del 5.º Circuito sobre órdenes en ausencia (Para tu información, Casos 1 y 4) y una del 7.º Circuito sobre asilo (Para tu información, Caso 2).
 
-- El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación, Federal Register, USCIS o EOIR · memorandos.
+- El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación, Corte Suprema, Federal Register, USCIS, EOIR · memorandos o EOIR · Policy Manual. Una opinión de la Corte Suprema que cita un precedente del caso se marca **Revisar**.
 - Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito para que el caso quede vigilado por circuito y tema.
 - Las novedades no cambian ninguna revisión guardada ni valoran el fondo: indican qué conviene leer antes de presentar.
 
 Cada administrador ve en el panel cuántos avisos nuevos tiene y puede recibirlos por correo en un resumen diario: ver **Avisos para los administradores** en el capítulo 7.
 
-En el portal en línea, la pestaña la usa el administrador y solo cruza los casos de su firma. En CaseReady Local está en la barra lateral como **Mociones y citas** y funciona igual con los documentos guardados en la Mac.
+En el portal en línea, la pestaña la usa el administrador y solo cruza los casos de su firma. CaseReady Local tiene su propia pestaña **Novedades** en la barra lateral (capítulo 8): cruza las mismas fuentes con las revisiones y cotejos guardados en la Mac, sin enviar los casos al servidor.
 
 ## 6. Lecciones de la firma
 
@@ -628,6 +633,19 @@ La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada ta
 3. **Avisar a la firma** abre un borrador de correo para la firma (el correo de la firma es obligatorio al crear el expediente) en tu app de correo, con la fase alcanzada y la lista de fases, en el idioma elegido con ES / EN. CaseReady Local no envía nada: tú revisas y envías el correo.
 
 [[IMG local-fases.png|Pestaña Fases en CaseReady Local (datos de prueba).]]
+
+**Novedades en Local**
+
+Desde la versión 2026.12.26.4, CaseReady Local tiene la pestaña **Novedades** en la barra lateral, con las mismas ocho fuentes y los mismos niveles del capítulo 5.
+
+1. Local descarga del servidor de CaseReady la lista pública de novedades (solo fuentes oficiales, sin datos de ninguna firma) al abrir la pestaña y, como máximo, cada 6 horas. **Actualizar ahora** la descarga de nuevo.
+2. El cruce con los casos se hace en la Mac, con las revisiones de **Mociones y citas** y los cotejos de formulario guardados allí. **Ningún dato de los casos sale de la Mac.**
+3. Cada aviso muestra el nivel, el caso, el motivo, **Qué hacer** y los botones **Útil / No aplica / Ya lo sabía**. En **Casos que vigila** (caja azul) están **Estado de la corte** y **Dejar de vigilar**; los casos dejados de vigilar aparecen en **Casos sin vigilar** con **Volver a vigilar**.
+4. Sin conexión, la pestaña muestra la última lista guardada y lo indica («Sin conexión: se muestra la última copia guardada»).
+
+Local no envía correos de novedades: revisa la pestaña al empezar el día.
+
+[[IMG es-local-news.png|Pestaña Novedades en CaseReady Local: un aviso de TPS para un caso con cotejo del I-821, la caja Casos que vigila y la lista de novedades recientes (datos ficticios).]]
 
 ## 9. Configuración, administración y solución de problemas
 

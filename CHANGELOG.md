@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## v18.02 · 26 de diciembre de 2026
+- Capítulo 5, **Novedades**: ocho fuentes oficiales (se añaden la **Corte Suprema**, la tabla de cambios del **Policy Manual de EOIR** y los avisos de **TPS** del Federal Register, cruzados con el I-821); nota de que el boletín de visas no está incluido; hora de la revisión en UTC (vale también con horario de verano); niveles y filtro **Mostrar** actualizados.
+- Capítulo 8, **Novedades en Local**: pestaña nueva de CaseReady Local (lista pública descargada cada 6 horas, cruce en la Mac, sin correos, funciona sin conexión), con captura de datos ficticios. Se corrige la frase que decía que en Local las novedades estaban en Mociones y citas.
+- Corresponde al portal v18.02 y a CaseReady Local 2026.12.26.5.
+
 ## Manual de CaseReady Equipo v18.00 · 26 de diciembre de 2026
 - Capítulo 8: **Cambiar expediente** con buscador y fases numeradas en la lista; **Novedades** con cinco fuentes (USCIS y memorandos de EOIR incluidos), casos de formularios vigilados por su formulario, **Qué hacer**, botones **Útil / No aplica / Ya lo sabía**, recordatorio de entrada en vigor, **Estado de la corte** y **Dejar de vigilar**; aviso inmediato de «Revisar ya» por correo; capturas nuevas con casos ficticios (Novedades, Casos que vigila, resumen diario y fases).
 - El uso de IA tiene un límite mensual por firma, sin cifras visibles: al alcanzarlo, las funciones sin IA siguen funcionando.
