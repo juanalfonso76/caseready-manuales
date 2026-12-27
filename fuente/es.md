@@ -375,7 +375,10 @@ Para no llenar la pestaña de avisos, CaseReady muestra como máximo 5 avisos «
 **Cómo leer un aviso.** Cada novedad muestra la fuente y la fecha (en las reglas, también **En vigor** y **Comentarios hasta**), el nombre de la decisión con **Abrir la fuente**, su encabezado, los temas (y los formularios, en las de USCIS) y, debajo, un aviso por cada caso afectado: el nivel, el caso (pulsa para abrirlo en **Mociones y citas**) y el motivo («Mismo tema del caso…», «Cita un precedente del caso…», «Entra en vigor el…»).
 
 - **Qué hacer:** en los avisos «Revisar ya» y «Revisar», una línea dice en una frase qué conviene hacer (por ejemplo, «Comprueba si la regla afecta al escrito antes de presentarlo»).
-- **Útil / No aplica / Ya lo sabía:** marca cada aviso con un toque. La respuesta queda guardada para la firma y sirve para afinar qué avisos se muestran; no cambia el caso.
+- **Útil / No aplica / Ya lo sabía:** marca cada aviso con un toque. La respuesta queda guardada para la firma y no cambia el caso.
+- **Ajuste automático:** cuando la firma marca **No aplica** en 3 avisos del mismo tipo de fuente y el mismo motivo (por ejemplo, tres precedentes de la BIA que solo coinciden por el tema), los avisos de ese grupo bajan a **Para tu información**, llevan la marca «Bajado por sus respuestas» y dejan de ir en el resumen por correo. No desaparecen de la pestaña. Los avisos **Revisar ya** nunca bajan, y **Útil** y **Ya lo sabía** no cuentan. El recuadro **Avisos bajados por sus respuestas** muestra cada grupo; **Restablecer** devuelve sus avisos al nivel normal y la cuenta empieza de nuevo. El ajuste es de cada firma.
+
+[[IMG es-u-news-ajuste.png|Recuadro «Avisos bajados por sus respuestas» con un grupo y el botón Restablecer (datos ficticios).]]
 
 [[IMG es-u-news-v2.png|Pestaña Novedades con una regla del Federal Register que entra en vigor, un precedente de la BIA, una alerta de USCIS y un memorando de EOIR, con «Qué hacer» y los botones Útil / No aplica / Ya lo sabía (casos ficticios).]]
 
@@ -640,7 +643,7 @@ Desde la versión 2026.12.26.4, CaseReady Local tiene la pestaña **Novedades** 
 
 1. Local descarga del servidor de CaseReady la lista pública de novedades (solo fuentes oficiales, sin datos de ninguna firma) al abrir la pestaña y, como máximo, cada 6 horas. **Actualizar ahora** la descarga de nuevo.
 2. El cruce con los casos se hace en la Mac, con las revisiones de **Mociones y citas** y los cotejos de formulario guardados allí. **Ningún dato de los casos sale de la Mac.**
-3. Cada aviso muestra el nivel, el caso, el motivo, **Qué hacer** y los botones **Útil / No aplica / Ya lo sabía**. En **Casos que vigila** (caja azul) están **Estado de la corte** y **Dejar de vigilar**; los casos dejados de vigilar aparecen en **Casos sin vigilar** con **Volver a vigilar**.
+3. Cada aviso muestra el nivel, el caso, el motivo, **Qué hacer** y los botones **Útil / No aplica / Ya lo sabía**. En **Casos que vigila** (caja azul) están **Estado de la corte** y **Dejar de vigilar**; los casos dejados de vigilar aparecen en **Casos sin vigilar** con **Volver a vigilar**. El ajuste automático por las respuestas **No aplica** funciona igual que en el portal (desde la versión 2026.12.27.1).
 4. Sin conexión, la pestaña muestra la última lista guardada y lo indica («Sin conexión: se muestra la última copia guardada»).
 
 Local no envía correos de novedades: revisa la pestaña al empezar el día.

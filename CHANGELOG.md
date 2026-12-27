@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.04 · 27 de diciembre de 2026
+- Novedades: **ajuste automático** por las respuestas de la firma. Tres «No aplica» del mismo tipo de fuente y motivo bajan ese grupo a «Para tu información» y lo sacan del resumen por correo; «Revisar ya» nunca baja; **Restablecer** devuelve el grupo. Con captura del recuadro «Avisos bajados por sus respuestas».
+- Se corrige la frase que decía que las respuestas «sirven para afinar qué avisos se muestran».
+- CaseReady Local: el mismo ajuste desde la versión 2026.12.27.1.
+- Corresponde al portal v18.04 y a CaseReady Local 2026.12.27.1.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.03 · 27 de diciembre de 2026
 - Novedades: en inglés, el botón «No aplica» se llama ahora **Not relevant** en el portal (antes «N/A»), igual que en CaseReady Local.
 - Capturas de Novedades actualizadas en los dos manuales y los dos idiomas (ocho fuentes en el texto de la pestaña).

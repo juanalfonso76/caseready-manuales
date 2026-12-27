@@ -165,6 +165,10 @@ Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 
 [[IMG es-eq-news-v2.png|Novedades con avisos de ejemplo: una regla que entra en vigor y un precedente de la BIA, con «Qué hacer» y los botones de utilidad (casos ficticios).]]
 
+**Ajuste automático por las respuestas:** cuando tu firma marca **No aplica** en 3 avisos del mismo tipo de fuente y el mismo motivo, los avisos de ese grupo bajan a **Para tu información** y dejan de ir en el resumen por correo; siguen visibles en la pestaña con la marca «Bajado por sus respuestas». Los avisos **Revisar ya** nunca bajan. En el recuadro **Avisos bajados por sus respuestas**, **Restablecer** devuelve un grupo a su nivel normal. Cada firma tiene su propio ajuste.
+
+[[IMG es-eq-news-ajuste.png|Recuadro «Avisos bajados por sus respuestas» con el botón Restablecer (datos ficticios).]]
+
 **Casos que vigila:** si el escrito no identifica la corte, elige el estado en **Estado de la corte**. Con **Dejar de vigilar** quitas los avisos de un caso de prueba o ya presentado; queda en **Casos sin vigilar**, con **Volver a vigilar**.
 
 [[IMG es-eq-news-casos.png|Casos que vigila: mociones, un caso con cotejos de formularios y un caso de prueba sin vigilar (casos ficticios).]]

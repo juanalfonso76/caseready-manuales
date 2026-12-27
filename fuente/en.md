@@ -375,7 +375,10 @@ To keep the tab from filling up, CaseReady shows at most 5 "For your information
 **How to read an alert.** Each news item shows the source and date (for rules, also **Effective** and **Comments until**), the decision's name with **Open the source**, its headnote, the topics (and the forms, for USCIS items) and, below, one alert per affected case: the level, the case (click it to open it in **Motions & citations**) and the reason ("Same topic as the case…", "Cites a precedent of the case…", "Takes effect on…").
 
 - **What to do:** "Review now" and "Review" alerts carry a one-sentence line saying what to do (for example, "Check whether the rule affects the filing before you file it").
-- **Useful / Not relevant / Already knew:** mark each alert with one click. The answer is saved for the firm and helps tune which alerts are shown; it does not change the case.
+- **Useful / Not relevant / Already knew:** mark each alert with one click. The answer is saved for the firm and does not change the case.
+- **Automatic adjustment:** when the firm marks **Not relevant** on 3 alerts with the same type of source and the same reason (for example, three BIA precedents that only match by topic), alerts in that group drop to **For your information**, carry the label "Lowered by your answers" and are left out of the email summary. They stay in the tab. **Review now** alerts never drop, and **Useful** and **Already knew** do not count. The **Alerts lowered by your answers** box lists each group; **Reset** returns its alerts to their normal level and starts the count again. The adjustment is per firm.
+
+[[IMG en-u-news-ajuste.png|The «Alerts lowered by your answers» box with one group and the Reset button (fictitious data).]]
 
 [[IMG en-u-news-v2.png|News tab with a Federal Register rule about to take effect, a BIA precedent, a USCIS alert and an EOIR memo, with "What to do" and the Useful / Not relevant / Already knew buttons (fictitious cases).]]
 
@@ -642,7 +645,7 @@ Since version 2026.12.26.4, CaseReady Local has a **News** tab in the sidebar, w
 
 1. Local downloads the public news list from the CaseReady server (official sources only, no data from any firm) when you open the tab and at most every 6 hours. **Update now** downloads it again.
 2. Matching against cases happens on the Mac, using the **Motions & citations** reviews and the form checks stored there. **No case data leaves the Mac.**
-3. Each alert shows the level, the case, the reason, **What to do** and the **Useful / Not relevant / Already knew** buttons. **Cases being watched** (blue box) has **Court state** and **Stop watching**; cases you stop watching appear under **Unwatched cases** with **Watch again**.
+3. Each alert shows the level, the case, the reason, **What to do** and the **Useful / Not relevant / Already knew** buttons. **Cases being watched** (blue box) has **Court state** and **Stop watching**; cases you stop watching appear under **Unwatched cases** with **Watch again**. The automatic adjustment from **Not relevant** answers works as in the portal (since version 2026.12.27.1).
 4. Offline, the tab shows the last saved list and says so ("Offline: showing the last saved copy").
 
 Local does not send news emails: check the tab at the start of the day.

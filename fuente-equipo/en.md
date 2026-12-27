@@ -165,6 +165,10 @@ Once the subscription is active, the work follows the User & Setup Guide:
 
 [[IMG en-eq-news-v2.png|News with sample alerts: a rule about to take effect and a BIA precedent, with "What to do" and the usefulness buttons (fictitious cases).]]
 
+**Automatic adjustment from answers:** when your firm marks **Not relevant** on 3 alerts with the same type of source and the same reason, alerts in that group drop to **For your information** and are left out of the email summary; they stay visible in the tab with the label "Lowered by your answers". **Review now** alerts never drop. In the **Alerts lowered by your answers** box, **Reset** returns a group to its normal level. Each firm has its own adjustment.
+
+[[IMG en-eq-news-ajuste.png|The «Alerts lowered by your answers» box with the Reset button (fictitious data).]]
+
 **Cases being watched:** if the filing does not identify the court, choose the state in **Court state**. **Stop watching** removes the alerts of a test case or one already filed; it moves to **Cases not watched**, with **Watch again**.
 
 [[IMG en-eq-news-casos.png|Cases being watched: motions, a case with form checks and a test case not watched (fictitious cases).]]
