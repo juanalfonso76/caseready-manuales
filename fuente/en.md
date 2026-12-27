@@ -375,9 +375,9 @@ To keep the tab from filling up, CaseReady shows at most 5 "For your information
 **How to read an alert.** Each news item shows the source and date (for rules, also **Effective** and **Comments until**), the decision's name with **Open the source**, its headnote, the topics (and the forms, for USCIS items) and, below, one alert per affected case: the level, the case (click it to open it in **Motions & citations**) and the reason ("Same topic as the case…", "Cites a precedent of the case…", "Takes effect on…").
 
 - **What to do:** "Review now" and "Review" alerts carry a one-sentence line saying what to do (for example, "Check whether the rule affects the filing before you file it").
-- **Useful / N/A / Already knew:** mark each alert with one click. The answer is saved for the firm and helps tune which alerts are shown; it does not change the case.
+- **Useful / Not relevant / Already knew:** mark each alert with one click. The answer is saved for the firm and helps tune which alerts are shown; it does not change the case.
 
-[[IMG en-u-news-v2.png|News tab with a Federal Register rule about to take effect, a BIA precedent, a USCIS alert and an EOIR memo, with "What to do" and the Useful / N/A / Already knew buttons (fictitious cases).]]
+[[IMG en-u-news-v2.png|News tab with a Federal Register rule about to take effect, a BIA precedent, a USCIS alert and an EOIR memo, with "What to do" and the Useful / Not relevant / Already knew buttons (fictitious cases).]]
 
 [[IMG en-u-news-aviso.png|Summary and first alert from the 12/24/2026 test: a new BIA precedent on motions to reopen, marked "Review" for Case 1.]]
 

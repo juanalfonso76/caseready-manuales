@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.03 · 27 de diciembre de 2026
+- Novedades: en inglés, el botón «No aplica» se llama ahora **Not relevant** en el portal (antes «N/A»), igual que en CaseReady Local.
+- Capturas de Novedades actualizadas en los dos manuales y los dos idiomas (ocho fuentes en el texto de la pestaña).
+- Corresponde al portal v18.03 y a CaseReady Local 2026.12.26.5.
+
 ## Manual de usuario v18.02 · revisión del 27 de diciembre de 2026
 - Capítulo 6, **Avisos por correo**: el resumen diario sale a las 13:00 UTC (8:00 a. m. hora del Este en invierno; 9:00 a. m. en verano).
 - Capítulo 5: «novedades que afectan a tus casos» en lugar de «que tocan».
