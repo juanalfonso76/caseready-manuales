@@ -389,7 +389,7 @@ Para no llenar la pestaña de avisos, CaseReady muestra como máximo 5 avisos «
 
 **Prueba con casos reales (24/12/2026).** Con cuatro escritos reales de prueba cargados, con los nombres sustituidos (una moción para reabrir una orden en ausencia en San Antonio y tres de cambio de sede en Chicago, Miami y Dallas), el vigilante encontró 4 novedades y 5 avisos, ninguno de «Revisar ya»: dos precedentes nuevos de la BIA sobre mociones para reabrir (Revisar, Caso 1), una decisión del 5.º Circuito sobre órdenes en ausencia (Para tu información, Casos 1 y 4) y una del 7.º Circuito sobre asilo (Para tu información, Caso 2).
 
-- El filtro **Mostrar** elige entre las novedades que tocan a tus casos, todas, o solo BIA / AG, tribunales de apelación, Corte Suprema, Federal Register, USCIS, EOIR · memorandos o EOIR · Policy Manual. Una opinión de la Corte Suprema que cita un precedente del caso se marca **Revisar**.
+- El filtro **Mostrar** elige entre las novedades que afectan a tus casos, todas, o solo BIA / AG, tribunales de apelación, Corte Suprema, Federal Register, USCIS, EOIR · memorandos o EOIR · Policy Manual. Una opinión de la Corte Suprema que cita un precedente del caso se marca **Revisar**.
 - Una revisión guardada antes del 24 de diciembre de 2026 no tiene la corte ni los temas: vuelve a revisar el escrito para que el caso quede vigilado por circuito y tema.
 - Las novedades no cambian ninguna revisión guardada ni valoran el fondo: indican qué conviene leer antes de presentar.
 
@@ -533,7 +533,7 @@ Además de los correos al cliente y al equipo asignado, cada administrador de la
 
 | Opción | Avance de las fases | Novedades para tus casos |
 | --- | --- | --- |
-| Resumen diario (valor inicial) | Las fases que avanzaron en las últimas 24 horas, en un solo correo hacia las 8:00 a. m. (hora del Este) | Los avisos nuevos que no recibiste antes, en el mismo correo |
+| Resumen diario (valor inicial) | Las fases que avanzaron en las últimas 24 horas, en un solo correo a las 13:00 UTC (8:00 a. m. hora del Este en invierno; 9:00 a. m. en verano) | Los avisos nuevos que no recibiste antes, en el mismo correo |
 | Un correo por cada avance | Un correo en el momento en que un expediente avanza de fase | — |
 | Resumen diario y aviso inmediato de «Revisar ya» (solo Novedades) | — | El resumen diario y, además, un correo en el momento en que aparece un aviso «Revisar ya», con su línea «Qué hacer» |
 | Sin correo | No recibes correos de fases | No recibes correos de Novedades (los sigues viendo en el panel) |

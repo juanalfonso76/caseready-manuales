@@ -535,7 +535,7 @@ Besides the emails to the client and the assigned team, each firm administrator 
 
 | Option | Case phase progress | News for your cases |
 | --- | --- | --- |
-| Daily summary (default) | Phases that moved in the last 24 hours, in a single email around 8:00 a.m. (Eastern) | New alerts you have not received before, in the same email |
+| Daily summary (default) | Phases that moved in the last 24 hours, in a single email at 13:00 UTC (8:00 a.m. Eastern in winter; 9:00 a.m. during daylight saving time) | New alerts you have not received before, in the same email |
 | One email per update | An email as soon as a case moves to a new phase | — |
 | Daily summary and instant "Review now" alert (News only) | — | The daily summary plus an email as soon as a "Review now" alert appears, with its "What to do" line |
 | No email | No phase emails | No News emails (you still see them in the dashboard) |

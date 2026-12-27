@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.02 · revisión del 27 de diciembre de 2026
+- Capítulo 6, **Avisos por correo**: el resumen diario sale a las 13:00 UTC (8:00 a. m. hora del Este en invierno; 9:00 a. m. en verano).
+- Capítulo 5: «novedades que afectan a tus casos» en lugar de «que tocan».
+
 ## Manual de CaseReady Equipo v18.02 · 26 de diciembre de 2026
 - Capítulo 8, **Novedades**: ocho fuentes oficiales (se añaden la Corte Suprema, el Policy Manual de EOIR y los avisos de TPS del Federal Register, cruzados con el I-821); nota sobre el boletín de visas; hora de la revisión en UTC.
 - Corresponde al portal v18.02.
