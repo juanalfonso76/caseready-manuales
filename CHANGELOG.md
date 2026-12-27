@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.05 · 27 de diciembre de 2026
+- Cotejo de datos de mociones: si el escrito escribe la dirección en una frase libre, CaseReady la busca en su texto a partir de la de los anexos y dice de qué anexo salió.
+- Corresponde al portal v18.05 y a CaseReady Local 2026.12.27.2. El manual de CaseReady Equipo sigue en la v18.04 (sin cambios para firmas).
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.04 · 27 de diciembre de 2026
 - Novedades: **ajuste automático** por las respuestas de la firma. Tres «No aplica» del mismo tipo de fuente y motivo bajan ese grupo a «Para tu información» y lo sacan del resumen por correo; «Revisar ya» nunca baja; **Restablecer** devuelve el grupo. Con captura del recuadro «Avisos bajados por sus respuestas».
 - Se corrige la frase que decía que las respuestas «sirven para afinar qué avisos se muestran».

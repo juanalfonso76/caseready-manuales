@@ -323,6 +323,7 @@ Reviews saved before December 12, 2026 keep their result; run the motion review 
 
 - **Fee paid:** the EOIR payment receipt ("Payment Receipt", with its "Payment Tracking ID") or the EOIR-26A counts as "Fee paid or fee waiver request".
 - **EOIR-33:** the filing's current address is checked against the form's new address, and the previous address ("address of record with the Court was…") against the former one. It works with the Spanish form and with two-column scans. A cover page that only describes the EOIR-33 does not replace the form.
+- **Address written in free text:** if the filing does not give the address with a label ("Address:", "resides at", "Ahora vivo en"…), CaseReady looks in its text for the address from each exhibit: the same house number, the street name nearby and the same ZIP code if the exhibit has one. If it finds it, it compares it and says which exhibit it came from ("Address found in the text of the filing using the one in…"). The same number on another street or with another ZIP code does not count.
 - ZIP codes match with or without the last 4 digits (65536 = 65536-3720 = 655363720).
 
 [[IMG en-u-tasa.png|EOIR payment receipt in Exhibit A: the fee is "Present" (fictitious data).]]

@@ -323,6 +323,7 @@ Las revisiones guardadas antes del 12 de diciembre de 2026 conservan su resultad
 
 - **Tasa pagada:** el recibo de pago de EOIR («Payment Receipt», con su «Payment Tracking ID») o el EOIR-26A cuenta como «Tasa pagada o solicitud de exención».
 - **EOIR-33:** la dirección actual del escrito se coteja con la dirección nueva del formulario y la dirección anterior («address of record with the Court was…») con la anterior. Funciona con el formulario en español y con escaneos a dos columnas. Una portada que solo describe el EOIR-33 no sustituye al formulario.
+- **Dirección escrita en una frase libre:** si el escrito no presenta la dirección con un rótulo («Address:», «resides at», «Ahora vivo en»…), CaseReady busca en su texto la dirección de cada anexo: el mismo número de casa, el nombre de la calle cerca y el mismo código postal si el anexo lo trae. Si la encuentra, la coteja y dice de qué anexo salió («Dirección encontrada en el texto del escrito a partir de la de…»). El mismo número con otra calle u otro código postal no cuenta.
 - El ZIP se compara con o sin los 4 dígitos finales (65536 = 65536-3720 = 655363720).
 
 [[IMG es-u-tasa.png|Recibo de pago de EOIR en el Exhibit A: la tasa queda «Presente» (datos ficticios).]]
