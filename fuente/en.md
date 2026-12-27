@@ -192,7 +192,11 @@ Besides the filing rules, the pre-filing review applies each form's official ins
 
 Confirm the edition, pages and section cited on uscis.gov before filing; when USCIS changes an instruction, the rule is updated on the day of the change.
 
-**Fillable I-589:** when the PDF's fields have generic names, CaseReady reads the current address, last entry date, I-94 and passport number by their position. Check these values against their quotation.
+**Fillable I-589:** when the PDF's fields have generic names, CaseReady reads the current address, last entry date, I-94 and passport number by their position. Check these values against their quotation. It is read the same way if you also mark that I-589 as a comparison document.
+
+**Address from a lease:** the address of the leased property ("Premises", "Property address", "Dirección del inmueble") counts as the current address. Example: the form says "4521 Palm Grove Ln, Tampa, FL 33610" and the lease says "Premises: 4521 Palm Grove Ln, Tampa, FL 33610": the row shows **Matches**. Comparing the I-589 with itself always matches; to corroborate the address use another document (lease, bill, EOIR-33).
+
+[[IMG en-u-cotejo-i589-doc.png|Check of an I-589 against the same I-589 and a lease: the current address matches in all three columns (fictitious data).]]
 
 ## 5. Motions and citation check
 

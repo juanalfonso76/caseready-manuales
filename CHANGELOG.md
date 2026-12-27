@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.09 · 27 de diciembre de 2026
+- Cotejo de formularios: el I-589 rellenable también se lee cuando se usa como documento de comparación.
+- La dirección del inmueble de un contrato de alquiler («Premises», «Property address») cuenta como dirección actual. Con ejemplo y captura (datos ficticios).
+- Corresponde al portal v18.09 y a CaseReady Local 2026.12.27.6. El manual de CaseReady Equipo sigue en la v18.07.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.07 · 27 de diciembre de 2026
 - Correos de Novedades: cada aviso llega como tarjeta (fuente, nivel, caso afectado, temas, resumen y qué hacer), en el resumen diario y en el aviso inmediato. Captura nueva del resumen diario.
 - CaseReady Local: «Todas las novedades recientes» en tarjetas, con temas, resumen y el caso afectado.

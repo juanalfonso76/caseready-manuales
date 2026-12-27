@@ -192,7 +192,11 @@ Además de las reglas de presentación, la revisión previa aplica las instrucci
 
 La edición, las páginas y la sección citadas se confirman en uscis.gov antes de presentar; si USCIS cambia una instrucción, la regla se actualiza el día del cambio.
 
-**I-589 rellenable:** cuando el PDF tiene campos con nombres genéricos, CaseReady lee por su posición la dirección actual, la fecha de la última entrada, el I-94 y el número de pasaporte. Revisa estos valores con su cita.
+**I-589 rellenable:** cuando el PDF tiene campos con nombres genéricos, CaseReady lee por su posición la dirección actual, la fecha de la última entrada, el I-94 y el número de pasaporte. Revisa estos valores con su cita. Se lee igual si marcas el mismo I-589 como documento de comparación.
+
+**Dirección con un contrato de alquiler:** la dirección del inmueble («Premises», «Property address», «Dirección del inmueble») cuenta como dirección actual. Ejemplo: la planilla dice «4521 Palm Grove Ln, Tampa, FL 33610» y el contrato, «Premises: 4521 Palm Grove Ln, Tampa, FL 33610»: la fila queda **Coincide**. Comparar el I-589 consigo mismo siempre coincide; para corroborar la dirección usa otro documento (contrato, factura, EOIR-33).
+
+[[IMG es-u-cotejo-i589-doc.png|Cotejo del I-589 con el mismo I-589 y un contrato de alquiler: la dirección actual coincide en las tres columnas (datos ficticios).]]
 
 ## 5. Mociones y control de citas
 
