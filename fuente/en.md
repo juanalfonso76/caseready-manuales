@@ -555,7 +555,9 @@ In **Email language** you choose whether they arrive in Spanish or English.
 
 **The News email.** The daily summary arrives with the subject "CaseReady · Daily summary · Firm name" (when there are urgent alerts it adds "1 to review now"). It has two blocks: **Phase updates** (case code, title and phase reached) and **News for your cases**, sorted from most to least urgent (level, case and name of the decision or rule), plus an **Open CaseReady** button. It includes no documents or filing text.
 
-[[IMG en-correo-novedades.png|Example daily summary with phase updates and News alerts (fictitious firm, cases and news).]]
+Each News alert arrives as a card in the same format as the tab: the source with its color, the level, the date, the title with a link, **Affects:** with the case name, the topics, a short summary and **What to do**. The instant "Review now" alert uses the same cards.
+
+[[IMG en-correo-novedades.png|Example daily summary: phase updates and News alerts as cards (fictitious firm, cases and news).]]
 
 [[IMG en-u-correo-fase.png|Example phase email in English (fictitious firm and case).]]
 
@@ -647,7 +649,8 @@ Since version 2026.12.26.4, CaseReady Local has a **News** tab in the sidebar, w
 1. Local downloads the public news list from the CaseReady server (official sources only, no data from any firm) when you open the tab and at most every 6 hours. **Update now** downloads it again.
 2. Matching against cases happens on the Mac, using the **Motions & citations** reviews and the form checks stored there. **No case data leaves the Mac.**
 3. Each alert shows the level, the case, the reason, **What to do** and the **Useful / Not relevant / Already knew** buttons. **Cases being watched** (blue box) has **Court state** and **Stop watching**; cases you stop watching appear under **Unwatched cases** with **Watch again**. The automatic adjustment from **Not relevant** answers works as in the portal (since version 2026.12.27.1).
-4. Offline, the tab shows the last saved list and says so ("Offline: showing the last saved copy").
+4. **All recent news** lists the 40 most recent items as cards: the source with its color, the date, the title with a link, topics and a short summary; those that affect a case say which one ("Affects: …").
+5. Offline, the tab shows the last saved list and says so ("Offline: showing the last saved copy").
 
 Local does not send news emails: check the tab at the start of the day.
 

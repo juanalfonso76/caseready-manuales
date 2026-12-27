@@ -181,7 +181,9 @@ Una vez activa la suscripción, el trabajo es el del Manual de usuario:
 
 [[IMG es-eq-avisos-correo.png|Preferencias de correo de cada administrador.]]
 
-[[IMG es-eq-correo-novedades.png|Ejemplo de resumen diario con avances de fase y avisos de Novedades (firma, casos y novedades ficticios).]]
+Cada aviso llega como una tarjeta con la fuente, el nivel, el caso afectado, los temas, un resumen breve y **Qué hacer**.
+
+[[IMG es-eq-correo-novedades.png|Ejemplo de resumen diario con avisos de Novedades en tarjetas (firma, casos y novedades ficticios).]]
 
 [[IMG es-eq-fases-lista.png|Fases numeradas en la lista de expedientes (casos ficticios).]]
 

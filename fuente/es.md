@@ -553,7 +553,9 @@ En **Idioma de los correos** eliges si te llegan en español o en inglés.
 
 **El correo de Novedades.** El resumen diario llega con el asunto «CaseReady · Resumen diario · Nombre de la firma» (si hay avisos urgentes, añade «1 para revisar ya»). Trae dos bloques: **Avances de fase** (código del expediente, título y fase alcanzada) y **Novedades para tus casos**, ordenadas de más a menos urgente (nivel, caso y nombre de la decisión o regla), y el botón **Abrir CaseReady**. No incluye documentos ni texto de los escritos.
 
-[[IMG es-correo-novedades.png|Ejemplo del resumen diario con avances de fase y avisos de Novedades (firma, casos y novedades ficticios).]]
+Cada aviso de Novedades llega como una tarjeta, con el mismo formato de la pestaña: la fuente con su color, el nivel, la fecha, el título con enlace, **Afecta a:** con el nombre del caso, los temas, un resumen breve y **Qué hacer**. El aviso inmediato «Revisar ya» usa las mismas tarjetas.
+
+[[IMG es-correo-novedades.png|Ejemplo del resumen diario: avances de fase y avisos de Novedades en tarjetas (firma, casos y novedades ficticios).]]
 
 [[IMG es-u-correo-fase.png|Ejemplo de correo por avance de fase (firma y caso ficticios).]]
 
@@ -645,7 +647,8 @@ Desde la versión 2026.12.26.4, CaseReady Local tiene la pestaña **Novedades** 
 1. Local descarga del servidor de CaseReady la lista pública de novedades (solo fuentes oficiales, sin datos de ninguna firma) al abrir la pestaña y, como máximo, cada 6 horas. **Actualizar ahora** la descarga de nuevo.
 2. El cruce con los casos se hace en la Mac, con las revisiones de **Mociones y citas** y los cotejos de formulario guardados allí. **Ningún dato de los casos sale de la Mac.**
 3. Cada aviso muestra el nivel, el caso, el motivo, **Qué hacer** y los botones **Útil / No aplica / Ya lo sabía**. En **Casos que vigila** (caja azul) están **Estado de la corte** y **Dejar de vigilar**; los casos dejados de vigilar aparecen en **Casos sin vigilar** con **Volver a vigilar**. El ajuste automático por las respuestas **No aplica** funciona igual que en el portal (desde la versión 2026.12.27.1).
-4. Sin conexión, la pestaña muestra la última lista guardada y lo indica («Sin conexión: se muestra la última copia guardada»).
+4. **Todas las novedades recientes** lista las 40 más recientes en tarjetas: fuente con su color, fecha, título con enlace, temas y un resumen breve; las que afectan a un caso dicen a cuál («Afecta a: …»).
+5. Sin conexión, la pestaña muestra la última lista guardada y lo indica («Sin conexión: se muestra la última copia guardada»).
 
 Local no envía correos de novedades: revisa la pestaña al empezar el día.
 

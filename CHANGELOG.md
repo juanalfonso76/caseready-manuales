@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.07 · 27 de diciembre de 2026
+- Correos de Novedades: cada aviso llega como tarjeta (fuente, nivel, caso afectado, temas, resumen y qué hacer), en el resumen diario y en el aviso inmediato. Captura nueva del resumen diario.
+- CaseReady Local: «Todas las novedades recientes» en tarjetas, con temas, resumen y el caso afectado.
+- Corresponde al portal v18.07 y a CaseReady Local 2026.12.27.4.
+
 ## Manual de usuario v18.05 · 27 de diciembre de 2026
 - Cotejo de datos de mociones: si el escrito escribe la dirección en una frase libre, CaseReady la busca en su texto a partir de la de los anexos y dice de qué anexo salió.
 - Corresponde al portal v18.05 y a CaseReady Local 2026.12.27.2. El manual de CaseReady Equipo sigue en la v18.04 (sin cambios para firmas).

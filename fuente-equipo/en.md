@@ -181,7 +181,9 @@ Once the subscription is active, the work follows the User & Setup Guide:
 
 [[IMG en-eq-avisos-correo.png|Each administrator's email preferences.]]
 
-[[IMG en-eq-correo-novedades.png|Example daily summary with phase updates and News alerts (fictitious firm, cases and news).]]
+Each alert arrives as a card with the source, the level, the affected case, the topics, a short summary and **What to do**.
+
+[[IMG en-eq-correo-novedades.png|Example daily summary with News alerts as cards (fictitious firm, cases and news).]]
 
 [[IMG en-eq-fases-lista.png|Numbered phases in the case list (fictitious cases).]]
 
