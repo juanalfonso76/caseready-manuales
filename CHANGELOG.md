@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.12 · 28 de diciembre de 2026
+- Consignar el pago de la tarifa de asilo: la fila de la tasa queda **Presente** cuando hay recibo del pago (antes «No aplica»); la fecha del pago se reconoce también antes del verbo; sin orden del juez, la fila de la orden queda **No aplica: presentación voluntaria**. Detectado con un caso real del piloto.
+- Corresponde al portal v18.12 y a CaseReady Local 2026.12.28.3. El manual de CaseReady Equipo sigue en la v18.07.
+
 ## Manual de usuario v18.11 · 28 de diciembre de 2026
 - Mociones: dos tipos nuevos. **Consignar el pago de la tarifa de asilo** (recibo del portal de EOIR, tipo de tarifa, monto vigente, fecha, número A y orden del juez; avisos por pago a USCIS, pago tardío con *Matter of L-F-R-*, exención y asilo ya pretermitido) y **Consignar pruebas y documentos** (audiencia, índice, tabs, numeración, traducción certificada y plazo de 30/15 días antes de la audiencia, con el pedido de aceptar la presentación tardía). Con ejemplo y captura de cada uno (datos ficticios).
 - Novedades: los tipos nuevos aportan su tema al caso (asilo; credibilidad y prueba).

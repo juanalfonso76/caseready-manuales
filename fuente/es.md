@@ -283,7 +283,7 @@ Además avisa con **Revisar** o **Falta** si el escrito:
 - incluye una **solicitud de exención** (la tarifa de asilo no la admite, 8 U.S.C. § 1808(d));
 - dice que el juez **ya pretermitió o dio por abandonado el asilo**: esta moción no basta y lo debe evaluar el abogado de inmediato (reconsiderar, reabrir o apelar en 30 días). Mencionarlo como riesgo («if the fee is not paid…») no cuenta.
 
-La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica**.
+La moción en sí no lleva tasa de presentación. Por eso la fila de la tasa queda **Presente** cuando encuentra el recibo del pago de la tarifa de asilo («Pago de la tarifa de asilo acreditado en el escrito»), y **Falta** si no lo encuentra (desde la v18.12). La fecha del pago se reconoce también antes del verbo («On December 10, 2026, Respondent paid…»), y si el escrito dice que no hay orden del juez, esa fila queda **No aplica: presentación voluntaria**.
 
 *Ejemplo (datos ficticios).* Ana Ejemplo Prueba, pro se, debía pagar y presentar la prueba antes del 2 de diciembre de 2026; pagó $105 el 10 de diciembre porque estuvo hospitalizada. CaseReady encuentra el recibo, el tipo de tarifa, el monto, la fecha, el número A y la orden; marca **Falta** la causa justificada con declaración y **Revisar** la mención de *Matter of L-F-R-*.
 

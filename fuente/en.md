@@ -283,7 +283,7 @@ It also flags **Review** or **Missing** if the filing:
 - includes a **fee waiver request** (the asylum fee cannot be waived, 8 U.S.C. § 1808(d));
 - says the judge **already pretermitted or deemed the asylum application abandoned**: this motion is not enough and the attorney must review it right away (reconsider, reopen or appeal within 30 days). Mentioning it as a risk ("if the fee is not paid…") does not count.
 
-The motion has no filing fee: the fee row shows **Not applicable**.
+The motion itself has no filing fee. So the fee row shows **Present** when the asylum fee payment receipt is found ("Asylum fee payment shown in the filing"), and **Missing** when it is not (since v18.12). The payment date is also recognized before the verb ("On December 10, 2026, Respondent paid…"), and if the filing says there is no judge's order, that row shows **Not applicable: voluntary filing**.
 
 *Example (fictitious data).* Ana Ejemplo Prueba, pro se, had to pay and file the proof by December 2, 2026; she paid $105 on December 10 because she was hospitalized. CaseReady finds the receipt, the type of fee, the amount, the date, the A-number and the order; it marks good cause with a declaration as **Missing** and the mention of *Matter of L-F-R-* as **Review**.
 
