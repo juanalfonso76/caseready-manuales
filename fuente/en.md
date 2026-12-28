@@ -322,6 +322,12 @@ The motion has no filing fee: the fee row shows **Not applicable**.
 
 [[IMG en-u-texto-sugerido.png|Row "Explains good cause for the delay" with its suggested text and the "Copy text" button (fictitious data).]]
 
+**Show only what is pending and export to PDF** (since v18.18). Above the result, **Show only what is pending** hides what is fine (present, not applicable, matching or verified) in the format review, the data check and the citations; the form check has the same box. **Export to PDF** opens the print dialog with only the result (no buttons or menus, with the suggested texts open and a "Draft not approved" header with the filing and date): choose **Save as PDF**. If **Show only what is pending** is checked, the PDF only has what is pending.
+
+*Example (fictitious data).* In Ana Ejemplo Prueba's payment motion, the format review goes from 24 rows to 5 with the box checked.
+
+[[IMG en-u-pendientes.png|Review of a fictitious motion with "Show only what is pending" checked and the "Export to PDF" button.]]
+
 **Word with tracked changes** (since v18.17). Below the review, the **Word with tracked changes** section returns the filing's Word file with the suggested texts already inserted as **tracked changes** (author "CaseReady"):
 
 1. Check the texts you want to insert (all by default).
@@ -742,6 +748,23 @@ Local does not send news emails: check the tab at the start of the day.
 [[IMG en-local-news.png|News tab in CaseReady Local: a TPS alert for a case with an I-821 form check, the Cases being watched box and the list of recent news (fictitious data).]]
 
 ## 9. Settings, administration and troubleshooting
+
+**Pilot metrics** (since v18.18). The **Pilot metrics** tab summarizes, for the period you choose (7, 30, 90 or 365 days):
+
+| Metric | What it counts |
+| --- | --- |
+| Filings and reviews | Filings reviewed, motion reviews and the share of verified citations |
+| Rules that flag most | Each requirement flagged "Missing" or "Review", in how many filings, and how often a later review of the same filing finds it ("corrected later") |
+| Texts inserted in Word | The suggested texts inserted with **Word with tracked changes** (since v18.18) |
+| News | Useful / Not relevant / Already knew answers |
+| Corroborate alerts | Confirmed versus false alarms |
+
+Each firm sees only its own data; the platform sees all firms or picks one. It only counts rules and statuses: never filing text or client data. A requirement that is flagged often and rarely corrected may be too strict a rule.
+
+In CaseReady Local, **Reports** has **Metrics on this Mac** with the same figures from the reviews saved on the Mac.
+
+[[IMG en-u-metricas.png|Metrics on this Mac in CaseReady Local with test data: rules that flag most and later corrections.]]
+
 
 **Form filing rules**
 

@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.18 · 28 de diciembre de 2026
+- **Ver solo lo pendiente** y **Exportar a PDF** en las revisiones (y la casilla en el cotejo de formularios). Con ejemplo y captura.
+- **Métricas del piloto** (pestaña en línea por firma; la plataforma ve todas) y **Métricas de este Mac** en Local. Con captura.
+- Manual de CaseReady Equipo: resumen de las herramientas nuevas (v18.14–v18.18) y las métricas de la firma.
+- Corresponde al portal v18.18 y a CaseReady Local 2026.12.28.9.
+
 ## Manual de usuario v18.17 · 28 de diciembre de 2026
 - Mociones: **Word con cambios controlados**. Carga el Word del escrito y descarga una copia con los textos sugeridos insertados como cambios controlados (autor «CaseReady»). Con ejemplo y captura (datos ficticios).
 - Corresponde al portal v18.17 y a CaseReady Local 2026.12.28.8. El manual de CaseReady Equipo sigue en la v18.07.

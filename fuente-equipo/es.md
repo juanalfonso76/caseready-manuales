@@ -189,6 +189,12 @@ Cada aviso llega como una tarjeta con la fuente, el nivel, el caso afectado, los
 
 El uso de IA está incluido en el plan, con un límite mensual de uso por firma. Si la firma lo alcanza, CaseReady muestra «La revisión con IA no está disponible por ahora. Avisa a Forms Preparer.», no envía nada y todas las funciones sin IA (control de citas, revisión de mociones, cotejo con reglas, Novedades) siguen funcionando. El límite se renueva cada mes.
 
+**Herramientas para el día a día** (desde la v18.14 a la v18.18; detalle en el Manual de usuario): aviso **Reglas nuevas desde esta revisión** con **Revisar otra vez**; **Plazos del expediente** con calendario .ics y los plazos de 7 días en el resumen diario de los administradores; **Texto sugerido para corregirlo** en cada fila pendiente de una moción y **Word con cambios controlados**; **Ver solo lo pendiente** y **Exportar a PDF**.
+
+**Métricas del piloto:** la pestaña **Métricas del piloto** muestra, para el periodo que elijas, cuántos escritos revisó tu firma, el porcentaje de citas verificadas, las reglas que más marcan «Falta» o «Revisar» y cuántas se corrigen en una revisión posterior, los textos insertados en Word, las respuestas a Novedades y los avisos de Corroborar confirmados o descartados. Tu firma ve solo sus datos y nunca se cuenta texto de los escritos ni datos de clientes.
+
+[[IMG es-eq-metricas.png|Métricas con datos de prueba: reglas que más marcan y corrección posterior (la versión en línea añade Novedades y Corroborar).]]
+
 ## 9. Para la administración de la plataforma
 
 Esta parte es solo para el responsable de CaseReady (la firma Forms Preparer). Las firmas suscritas no ven estas pantallas.

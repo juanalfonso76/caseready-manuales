@@ -322,6 +322,12 @@ La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica*
 
 [[IMG es-u-texto-sugerido.png|Fila «Explica la causa justificada del atraso» con su texto sugerido y el botón «Copiar texto» (datos ficticios).]]
 
+**Ver solo lo pendiente y exportar a PDF** (desde la v18.18). Encima del resultado, **Ver solo lo pendiente** oculta lo que está bien (presente, no aplica, coincide o verificada) en la revisión de forma, el cotejo de datos y las citas; el cotejo de formularios tiene la misma casilla. **Exportar a PDF** abre el diálogo de impresión con solo el resultado (sin botones ni menús, con los textos sugeridos abiertos y un encabezado «Borrador no aprobado» con el escrito y la fecha): elige **Guardar como PDF**. Si está marcada **Ver solo lo pendiente**, el PDF lleva solo lo pendiente.
+
+*Ejemplo (datos ficticios).* En la moción de pago de Ana Ejemplo Prueba, la revisión de forma pasa de 24 filas a 5 con la casilla marcada.
+
+[[IMG es-u-pendientes.png|Revisión de una moción ficticia con «Ver solo lo pendiente» marcado y el botón «Exportar a PDF».]]
+
 **Word con cambios controlados** (desde la v18.17). Debajo de la revisión, la sección **Word con cambios controlados** devuelve el Word del escrito con los textos sugeridos ya insertados como **cambios controlados** (autor «CaseReady»):
 
 1. Marca los textos que quieres insertar (por defecto, todos).
@@ -740,6 +746,23 @@ Local no envía correos de novedades: revisa la pestaña al empezar el día.
 [[IMG es-local-news.png|Pestaña Novedades en CaseReady Local: un aviso de TPS para un caso con cotejo del I-821, la caja Casos que vigila y la lista de novedades recientes (datos ficticios).]]
 
 ## 9. Configuración, administración y solución de problemas
+
+**Métricas del piloto** (desde la v18.18). La pestaña **Métricas del piloto** resume, para el periodo que elijas (7, 30, 90 o 365 días):
+
+| Métrica | Qué cuenta |
+| --- | --- |
+| Escritos y revisiones | Escritos revisados, revisiones de mociones y porcentaje de citas verificadas |
+| Reglas que más marcan | Cada requisito marcado «Falta» o «Revisar», en cuántos escritos, y cuántas veces una revisión posterior del mismo escrito ya lo encuentra («corregido después») |
+| Textos insertados en Word | Los textos sugeridos que se insertaron con **Word con cambios controlados** (desde la v18.18) |
+| Novedades | Respuestas Útil / No aplica / Ya lo sabía |
+| Avisos de Corroborar | Confirmados frente a falsas alarmas |
+
+Cada firma ve solo sus datos; la plataforma ve todas o elige una. Solo cuenta reglas y estados: nunca texto de los escritos ni datos de clientes. Un requisito que se marca mucho y casi nunca se corrige puede ser una regla demasiado estricta.
+
+En CaseReady Local, **Informes** tiene **Métricas de este Mac** con las mismas cifras de las revisiones guardadas en la Mac.
+
+[[IMG es-u-metricas.png|Métricas de este Mac en CaseReady Local con datos de prueba: reglas que más marcan y corrección posterior.]]
+
 
 **Reglas de presentación de formularios**
 

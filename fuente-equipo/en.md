@@ -189,6 +189,12 @@ Each alert arrives as a card with the source, the level, the affected case, the 
 
 AI use is included in the plan, with a monthly usage limit per firm. If the firm reaches it, CaseReady shows "AI review is not available right now. Let Forms Preparer know.", sends nothing, and every feature without AI (citation check, motion review, rule-based form check, News) keeps working. The limit renews every month.
 
+**Day-to-day tools** (v18.14 to v18.18; details in the User Guide): the **New rules since this review** notice with **Review again**; **Case deadlines** with an .ics calendar and the 7-day deadlines in the administrators' daily summary; **Suggested text to fix it** on every pending row of a motion and **Word with tracked changes**; **Show only what is pending** and **Export to PDF**.
+
+**Pilot metrics:** the **Pilot metrics** tab shows, for the period you choose, how many filings your firm reviewed, the share of verified citations, the rules that most often flag "Missing" or "Review" and how many are corrected in a later review, the texts inserted in Word, the News answers and the Corroborate alerts confirmed or dismissed. Your firm sees only its own data, and filing text or client data is never counted.
+
+[[IMG en-eq-metricas.png|Metrics with test data: rules that flag most and later corrections (the online version adds News and Corroborate).]]
+
 ## 9. For platform administration
 
 This part is only for the CaseReady operator (the Forms Preparer firm). Subscribed firms do not see these screens.
