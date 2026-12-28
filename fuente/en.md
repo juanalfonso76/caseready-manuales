@@ -253,7 +253,7 @@ For now highlighted text covers eCFR and Title 8; BIA precedents and federal cas
 
 **Motion review**
 
-Available types: reopen and reconsider before the immigration court, **reopen an in absentia order**, reopen and reconsider before the BIA, continuance, change of venue and other motion.
+Available types: reopen and reconsider before the immigration court, **reopen an in absentia order**, reopen and reconsider before the BIA, continuance, change of venue, **submit proof of payment of the asylum fee**, **submit evidence and documents** and other motion.
 
 **Motion to reopen an in absentia order.** CaseReady detects the ground the filing alleges and applies its rules (INA § 240(b)(5)(C); 8 C.F.R. § 1003.23(b)(4)(ii)). A ground counts if the filing alleges it, not if it only mentions it while explaining the rule.
 
@@ -266,6 +266,45 @@ Available types: reopen and reconsider before the immigration court, **reopen an
 - Only one motion of this type is allowed.
 - If you choose **Reopen** for a filing that asks to reopen an in absentia order, CaseReady applies this type and says so in the **Motion type** row.
 - **Application for relief:** only relief forms count (I-589, I-485, EOIR-42A/B…), not the EOIR-33 or the payment receipt. If there is none, it is left to confirm.
+
+**Motion to submit proof of payment of the asylum fee** (since v18.10). Paying on the EOIR portal does not file anything in the record: this motion brings the proof of payment to the judge. CaseReady checks:
+
+| Requirement | What it looks for | Source |
+| --- | --- | --- |
+| Proof of payment | The EOIR Payment Portal receipt ("Transaction Notification") with the Payment Tracking ID | 8 C.F.R. § 1103.7(a)(1); § 1003.31(g) |
+| Type of fee | Annual (AAF) or initial I-589 fee | 8 U.S.C. §§ 1802 and 1808 |
+| Amount paid | $100 (initial); $102 (annual, fiscal year 2026) or $105 (annual, since October 1, 2026). Any other amount shows **Review**; if the order sets an amount, the order controls | 91 Fed. Reg. 61447 |
+| Payment date and A-number | The payment date and a single A-number in the filing and the receipt. With several A-numbers, **Review**: separate I-589s each need their own payment | EOIR Payment Portal FAQ |
+| Judge's order | The order with its date and the deadlines to pay and to file the proof (they may differ). If there is no order, it is a voluntary filing | 8 C.F.R. § 1003.31(h) |
+
+It also flags **Review** or **Missing** if the filing:
+- mentions a **payment to USCIS** (in a court case the fee is paid through EOIR: ask the court to credit it or for time to pay through EOIR);
+- refers to a **late payment or filing**: it asks for good cause with a declaration and for an acknowledgment of *Matter of L-F-R-*, 29 I&N Dec. 787 (BIA 2026);
+- includes a **fee waiver request** (the asylum fee cannot be waived, 8 U.S.C. § 1808(d));
+- says the judge **already pretermitted or deemed the asylum application abandoned**: this motion is not enough and the attorney must review it right away (reconsider, reopen or appeal within 30 days). Mentioning it as a risk ("if the fee is not paid…") does not count.
+
+The motion has no filing fee: the fee row shows **Not applicable**.
+
+*Example (fictitious data).* Ana Ejemplo Prueba, pro se, had to pay and file the proof by December 2, 2026; she paid $105 on December 10 because she was hospitalized. CaseReady finds the receipt, the type of fee, the amount, the date, the A-number and the order; it marks good cause with a declaration as **Missing** and the mention of *Matter of L-F-R-* as **Review**.
+
+[[IMG en-u-consignar-pago.png|Fictitious motion to submit proof of a late annual asylum fee payment: requirements present, good cause missing and Matter of L-F-R- to review.]]
+
+**Motion to submit evidence and documents** (since v18.10). For an evidence package or additional evidence before the hearing. CaseReady checks:
+
+| Requirement | What it looks for | Source |
+| --- | --- | --- |
+| Hearing | Type, date and time of the hearing on the cover page | EOIR Policy Manual, Part II, ch. 2.3 |
+| Index and tabs | Index of exhibits with the page number of each document, and exhibits separated with tabs (A, B, C…) | Ch. 2.3 |
+| Numbered pages | A page number at the bottom of most pages (otherwise **Review**) | Ch. 2.3 |
+| Purpose and admission | What each document proves and the request to admit them into the record (otherwise **Review**) | Ch. 2.1 and 2.3 |
+| Certified translation | If there are pages in Spanish, the translator's certificate; if it is not found, **Missing**. With no foreign-language pages, **Not applicable** | 8 C.F.R. § 1003.33 |
+| Deadline before the hearing | The court must **receive** the evidence at least 30 days before the individual hearing (15 before the master calendar hearing), unless the judge sets another deadline. If there is no longer time, the filing must ask to accept the late filing for good cause; if it does not, **Missing**. With no hearing date, or a detained person (the court sets the deadline), it is left to confirm | Ch. 2.1(b); 8 C.F.R. § 1003.31(h) |
+
+The motion has no filing fee: the fee row shows **Not applicable**.
+
+*Example (fictitious data).* On December 28, 2026 a motion with a Spanish declaration (Tab A) is reviewed for an individual hearing on January 15, 2027. CaseReady finds the hearing, the index, the tabs and the page numbers, and marks two rows **Missing**: the certified translation of the Spanish page and the request to accept the late filing (18 days left and the general deadline is 30).
+
+[[IMG en-u-consignar-pruebas.png|Fictitious motion to submit evidence 18 days before the individual hearing: certified translation and the request to accept the late filing are missing.]]
 
 - **Deadline:** CaseReady computes the due date with each type's rule (for example, 90 days to reopen and 30 to reconsider before the court, under 8 C.F.R. § 1003.23(b)(1)) and marks it **On time**, **Urgent** (7 days or fewer) or **Expired**. These are calendar days from the date entered: exceptions or special rules may apply, and the attorney confirms them.
 - **Minimum content:** for example, new facts and evidence in a motion to reopen, or errors of fact or law with pertinent authority in a motion to reconsider.
@@ -357,7 +396,7 @@ The State Department Visa Bulletin is not included: its site does not allow auto
 
 The check runs every day at 11:40 UTC (6:40 a.m. Eastern in winter; 7:40 a.m. during daylight saving time). The top of the tab shows when the sources were last checked and how many cases have a citation review.
 
-**What it watches in each case.** CaseReady uses the latest citation review of each filing and stores only its profile, never the text: the precedents it cites, the immigration court and its circuit (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th), the filing's topics and whether the person appears pro se. The main topic comes from the motion type (change of venue, reopen or reconsider, in absentia order, continuance); the others come from the text (for example, asylum requested as relief).
+**What it watches in each case.** CaseReady uses the latest citation review of each filing and stores only its profile, never the text: the precedents it cites, the immigration court and its circuit (for example, San Antonio and Dallas → 5th Circuit; Chicago → 7th; Miami → 11th), the filing's topics and whether the person appears pro se. The main topic comes from the motion type (change of venue, reopen or reconsider, in absentia order, continuance; asylum for the fee payment; credibility and evidence for submitting evidence); the others come from the text (for example, asylum requested as relief).
 
 The court is read from the filing (the city, "X IMMIGRATION COURT", "AT X", or the address with its ZIP code). If a case shows **circuit not identified**, choose its court's state in **Court state**: from then on it receives its court of appeals' decisions.
 

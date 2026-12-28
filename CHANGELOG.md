@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.11 · 28 de diciembre de 2026
+- Mociones: dos tipos nuevos. **Consignar el pago de la tarifa de asilo** (recibo del portal de EOIR, tipo de tarifa, monto vigente, fecha, número A y orden del juez; avisos por pago a USCIS, pago tardío con *Matter of L-F-R-*, exención y asilo ya pretermitido) y **Consignar pruebas y documentos** (audiencia, índice, tabs, numeración, traducción certificada y plazo de 30/15 días antes de la audiencia, con el pedido de aceptar la presentación tardía). Con ejemplo y captura de cada uno (datos ficticios).
+- Novedades: los tipos nuevos aportan su tema al caso (asilo; credibilidad y prueba).
+- Corresponde al portal v18.11 y a CaseReady Local 2026.12.28.2. El manual de CaseReady Equipo sigue en la v18.07 (sin cambios para firmas).
+
 ## Manual de usuario v18.09 · 27 de diciembre de 2026
 - Cotejo de formularios: el I-589 rellenable también se lee cuando se usa como documento de comparación.
 - La dirección del inmueble de un contrato de alquiler («Premises», «Property address») cuenta como dirección actual. Con ejemplo y captura (datos ficticios).

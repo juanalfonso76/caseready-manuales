@@ -253,7 +253,7 @@ Por ahora el texto resaltado cubre eCFR y el Título 8; los precedentes de la BI
 
 **Revisión de mociones**
 
-Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, **reabrir una orden en ausencia**, reabrir y reconsiderar ante la BIA, aplazamiento (continuance), cambio de sede (venue) y otra moción.
+Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, **reabrir una orden en ausencia**, reabrir y reconsiderar ante la BIA, aplazamiento (continuance), cambio de sede (venue), **consignar el pago de la tarifa de asilo**, **consignar pruebas y documentos** y otra moción.
 
 **Moción para reabrir una orden en ausencia.** CaseReady detecta el motivo que alega el escrito y aplica sus reglas (INA § 240(b)(5)(C); 8 C.F.R. § 1003.23(b)(4)(ii)). Un motivo cuenta si el escrito lo alega, no si solo lo menciona al explicar la norma.
 
@@ -266,6 +266,45 @@ Tipos disponibles: reabrir y reconsiderar ante la corte de inmigración, **reabr
 - Solo se permite una moción de este tipo.
 - Si eliges **Reabrir** para un escrito que pide reabrir una orden en ausencia, CaseReady aplica este tipo y lo avisa en la fila **Tipo de moción**.
 - **Solicitud de alivio:** solo cuentan los formularios de alivio (I-589, I-485, EOIR-42A/B…), no el EOIR-33 ni el recibo de pago. Si no hay ninguna, queda para confirmar.
+
+**Moción para consignar el pago de la tarifa de asilo** (desde la v18.10). Pagar en el portal de EOIR no presenta nada en el expediente: esta moción lleva la prueba de pago al juez. CaseReady revisa:
+
+| Requisito | Qué busca | Fuente |
+| --- | --- | --- |
+| Prueba de pago | El recibo del portal de EOIR («Transaction Notification») con el Payment Tracking ID | 8 C.F.R. § 1103.7(a)(1); § 1003.31(g) |
+| Tipo de tarifa | Anual (AAF) o inicial de la I-589 | 8 U.S.C. §§ 1802 y 1808 |
+| Monto pagado | $100 (inicial); $102 (anual, año fiscal 2026) o $105 (anual, desde el 1 de octubre de 2026). Otro monto queda **Revisar**; si la orden fija un monto, manda la orden | 91 Fed. Reg. 61447 |
+| Fecha del pago y número A | La fecha del pago y un solo número A en el escrito y el recibo. Con varios números A, **Revisar**: con I-589 separadas, cada una necesita su pago | Preguntas frecuentes del portal de EOIR |
+| Orden del juez | La orden con su fecha y los plazos para pagar y para presentar la prueba (pueden ser distintos). Si no hay orden, es una presentación voluntaria | 8 C.F.R. § 1003.31(h) |
+
+Además avisa con **Revisar** o **Falta** si el escrito:
+- menciona un **pago a USCIS** (en un caso ante la corte se paga en EOIR: pide acreditarlo o un plazo para pagar en EOIR);
+- habla de un **pago o presentación tardía**: pide la causa justificada con una declaración y que reconozca *Matter of L-F-R-*, 29 I&N Dec. 787 (BIA 2026);
+- incluye una **solicitud de exención** (la tarifa de asilo no la admite, 8 U.S.C. § 1808(d));
+- dice que el juez **ya pretermitió o dio por abandonado el asilo**: esta moción no basta y lo debe evaluar el abogado de inmediato (reconsiderar, reabrir o apelar en 30 días). Mencionarlo como riesgo («if the fee is not paid…») no cuenta.
+
+La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica**.
+
+*Ejemplo (datos ficticios).* Ana Ejemplo Prueba, pro se, debía pagar y presentar la prueba antes del 2 de diciembre de 2026; pagó $105 el 10 de diciembre porque estuvo hospitalizada. CaseReady encuentra el recibo, el tipo de tarifa, el monto, la fecha, el número A y la orden; marca **Falta** la causa justificada con declaración y **Revisar** la mención de *Matter of L-F-R-*.
+
+[[IMG es-u-consignar-pago.png|Moción ficticia para consignar el pago de la tarifa anual de asilo hecho tarde: requisitos presentes, falta la causa justificada y queda por revisar Matter of L-F-R-.]]
+
+**Moción para consignar pruebas y documentos** (desde la v18.10). Para un paquete de pruebas o una prueba adicional antes de la audiencia. CaseReady revisa:
+
+| Requisito | Qué busca | Fuente |
+| --- | --- | --- |
+| Audiencia | Tipo, fecha y hora de la audiencia en la portada | EOIR Policy Manual, Parte II, cap. 2.3 |
+| Índice y tabs | Índice de pruebas con el número de página de cada documento y pruebas separadas con tabs (A, B, C…) | Cap. 2.3 |
+| Páginas numeradas | Número al pie en la mayoría de las páginas (si no, **Revisar**) | Cap. 2.3 |
+| Propósito y admisión | Qué prueba cada documento y el pedido de aceptarlos en el expediente (si no, **Revisar**) | Cap. 2.1 y 2.3 |
+| Traducción certificada | Si hay páginas en español, el certificado del traductor; si no lo encuentra, **Falta**. Sin páginas en otro idioma, **No aplica** | 8 C.F.R. § 1003.33 |
+| Plazo antes de la audiencia | La corte debe **recibir** las pruebas al menos 30 días antes de la audiencia individual (15 antes de la master), salvo otro plazo del juez. Si ya no da tiempo, el escrito debe pedir aceptar la presentación tardía por causa justificada; si no lo pide, **Falta**. Sin fecha de audiencia, o con persona detenida (el plazo lo fija la corte), queda para confirmar | Cap. 2.1(b); 8 C.F.R. § 1003.31(h) |
+
+La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica**.
+
+*Ejemplo (datos ficticios).* El 28 de diciembre de 2026 se revisa una moción con una declaración en español (Tab A) para una audiencia individual del 15 de enero de 2027. CaseReady encuentra la audiencia, el índice, los tabs y la numeración, y marca **Falta** en dos filas: la traducción certificada de la página en español y el pedido de aceptar la presentación tardía (quedan 18 días y el plazo general es 30).
+
+[[IMG es-u-consignar-pruebas.png|Moción ficticia para consignar pruebas a 18 días de la audiencia individual: falta la traducción certificada y el pedido de aceptar la presentación tardía.]]
 
 - **Plazo:** CaseReady calcula el vencimiento con la regla de cada tipo (por ejemplo, 90 días para reabrir y 30 para reconsiderar ante la corte, según 8 C.F.R. § 1003.23(b)(1)) y lo marca **A tiempo**, **Urgente** (7 días o menos) o **Vencido**. Son días naturales desde la fecha indicada: puede haber excepciones o reglas especiales, que confirma el abogado.
 - **Contenido mínimo:** por ejemplo, hechos nuevos y pruebas en una moción para reabrir, o errores de hecho o de derecho con autoridad pertinente en una moción para reconsiderar.
@@ -357,7 +396,7 @@ El boletín de visas del Departamento de Estado no está incluido: su sitio no p
 
 La revisión corre cada día a las 11:40 UTC (6:40 a. m. hora del Este en invierno; 7:40 a. m. con el horario de verano). Arriba de la pestaña se ve la hora de la última revisión de las fuentes y cuántos casos tienen revisión de citas.
 
-**Qué vigila de cada caso.** CaseReady usa la revisión de citas más reciente de cada escrito y guarda solo su perfil, nunca el texto: los precedentes que cita, la corte de inmigración y su circuito (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º), los temas del escrito y si la persona comparece pro se. El tema principal sale del tipo de moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento); los demás, del texto (por ejemplo, el asilo que se pide como alivio).
+**Qué vigila de cada caso.** CaseReady usa la revisión de citas más reciente de cada escrito y guarda solo su perfil, nunca el texto: los precedentes que cita, la corte de inmigración y su circuito (por ejemplo, San Antonio y Dallas → 5.º Circuito; Chicago → 7.º; Miami → 11.º), los temas del escrito y si la persona comparece pro se. El tema principal sale del tipo de moción (cambio de sede, reabrir o reconsiderar, orden en ausencia, aplazamiento; asilo para el pago de la tarifa; credibilidad y prueba para consignar pruebas); los demás, del texto (por ejemplo, el asilo que se pide como alivio).
 
 La corte se lee del escrito (la ciudad, «X IMMIGRATION COURT», «AT X» o la dirección con su código postal). Si un caso aparece con **circuito sin identificar**, elige el estado de su corte en **Estado de la corte**: desde ese momento recibe las decisiones de su tribunal de apelación.
 
