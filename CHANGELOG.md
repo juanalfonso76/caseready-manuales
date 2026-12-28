@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.17 · 28 de diciembre de 2026
+- Mociones: **Word con cambios controlados**. Carga el Word del escrito y descarga una copia con los textos sugeridos insertados como cambios controlados (autor «CaseReady»). Con ejemplo y captura (datos ficticios).
+- Corresponde al portal v18.17 y a CaseReady Local 2026.12.28.8. El manual de CaseReady Equipo sigue en la v18.07.
+
 ## Manual de usuario v18.16 · 28 de diciembre de 2026
 - **Plazos del expediente** (v18.15): plazo de la moción, audiencia y último día para presentar pruebas, más plazos añadidos por la firma; calendario .ics con aviso 7 días antes y sección de plazos en el resumen diario. También en CaseReady Local. Con ejemplo y captura.
 - **Texto sugerido para corregir** (v18.16): plantillas en inglés para las filas en Falta o Revisar de la revisión de mociones, con botón «Copiar texto». Con ejemplo y captura.

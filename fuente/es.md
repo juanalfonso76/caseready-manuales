@@ -322,6 +322,18 @@ La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica*
 
 [[IMG es-u-texto-sugerido.png|Fila «Explica la causa justificada del atraso» con su texto sugerido y el botón «Copiar texto» (datos ficticios).]]
 
+**Word con cambios controlados** (desde la v18.17). Debajo de la revisión, la sección **Word con cambios controlados** devuelve el Word del escrito con los textos sugeridos ya insertados como **cambios controlados** (autor «CaseReady»):
+
+1. Marca los textos que quieres insertar (por defecto, todos).
+2. Carga el Word (.docx) del escrito. Los PDF y los .doc antiguos no sirven.
+3. Pulsa **Descargar Word con las correcciones** y abre la copia en Word: acepta o rechaza cada cambio en **Revisar**.
+
+Los párrafos (causa justificada, posición del DHS, *Matter of L-F-R-*…) van antes de «Respectfully submitted»; la orden propuesta, el certificado de notificación, el índice y el certificado de traducción, al final, cada uno en página nueva; los textos de portada, después del título de la moción. Si el Word ya tiene firma, no se añade otra. No borra ni cambia nada del original, no usa IA y el Word no se guarda (en Local no sale de la Mac). En Word con cuadros de texto o tablas en la firma, revisa el formato.
+
+*Ejemplo (datos ficticios).* Con la moción de pago tardío de Ana Ejemplo Prueba, la copia «… - con correcciones CaseReady.docx» trae tres párrafos insertados antes de la firma: la causa justificada, *Matter of L-F-R-* y la posición del DHS.
+
+[[IMG es-u-word-cambios.png|Sección «Word con cambios controlados» con tres textos marcados y un Word de prueba cargado.]]
+
 **Reglas nuevas desde esta revisión** (desde la v18.14). Si abres una revisión guardada antes de un cambio de reglas que le afecta, aparece arriba un recuadro con la fecha de la revisión y la lista de cambios que le tocan (por ejemplo, la fila de la posición del DHS no sale en una moción ante la BIA). **Revisar otra vez** repite la revisión con el mismo escrito y las mismas opciones (tipo, fecha, representación y cotejo de datos); la anterior se conserva en **Revisiones guardadas**. En línea, el escrito tiene que estar en el lote de documentos. El cotejo de formularios tiene el mismo aviso con **Cotejar otra vez**.
 
 [[IMG es-u-reglas-nuevas.png|Aviso de reglas nuevas en una revisión guardada de prueba, con el botón «Revisar otra vez».]]

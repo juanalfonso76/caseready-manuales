@@ -322,6 +322,18 @@ The motion has no filing fee: the fee row shows **Not applicable**.
 
 [[IMG en-u-texto-sugerido.png|Row "Explains good cause for the delay" with its suggested text and the "Copy text" button (fictitious data).]]
 
+**Word with tracked changes** (since v18.17). Below the review, the **Word with tracked changes** section returns the filing's Word file with the suggested texts already inserted as **tracked changes** (author "CaseReady"):
+
+1. Check the texts you want to insert (all by default).
+2. Upload the filing's Word file (.docx). PDFs and old .doc files do not work.
+3. Click **Download Word with the corrections** and open the copy in Word: accept or reject each change under **Review**.
+
+Paragraphs (good cause, DHS position, *Matter of L-F-R-*…) go before "Respectfully submitted"; the proposed order, certificate of service, index and certificate of translation go at the end, each on a new page; cover texts go after the motion title. If the Word file already has a signature, no other one is added. It does not delete or change anything in the original, does not use AI, and the Word file is not stored (in Local it does not leave the Mac). In Word files with text boxes or tables in the signature, check the formatting.
+
+*Example (fictitious data).* With Ana Ejemplo Prueba's late payment motion, the copy "… - con correcciones CaseReady.docx" has three paragraphs inserted before the signature: good cause, *Matter of L-F-R-* and the DHS position.
+
+[[IMG en-u-word-cambios.png|"Word with tracked changes" section with three texts checked and a test Word file uploaded.]]
+
 **New rules since this review** (since v18.14). If you open a review saved before a rule change that affects it, a box at the top shows the review's date and the list of changes that apply (for example, the DHS position row does not appear for a BIA motion). **Review again** repeats the review with the same filing and options (type, date, representation and data check); the previous one stays under **Saved reviews**. Online, the filing must be in the document batch. The form check has the same notice with **Check again**.
 
 [[IMG en-u-reglas-nuevas.png|New rules notice on a saved test review, with the "Review again" button.]]
