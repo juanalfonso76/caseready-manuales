@@ -316,6 +316,16 @@ The motion has no filing fee: the fee row shows **Not applicable**.
 - **Attached EOIR-33:** read by sections: the new address is the current one, and the old one ("My OLD/FORMER address") is checked against the address on record with the court.
 - **Rules used in this review:** the rules the review relies on are also verified in eCFR each time, with their current heading.
 
+**Suggested text to fix it** (since v18.16). Rows marked **Missing** or **Review** that have a template come with **Suggested text to fix it**: an English draft, like the filing, with the name, A-number and court read in the filing itself; anything unknown stays in brackets. **Copy text** copies it to paste into Word. There are templates for the proposed order, certificate of service, pro se signature, DHS position, good cause, *Matter of L-F-R-*, index of exhibits, certificate of translation, the request to accept late evidence, the asylum fee payment paragraphs, the cover of an in absentia order and more. It does not use AI: it is a starting point the person reviews and adapts.
+
+*Example (fictitious data).* Ana Ejemplo Prueba's late payment motion is missing good cause: the row brings a "GOOD CAUSE FOR THE DELAY" paragraph with the reasons and dates in brackets.
+
+[[IMG en-u-texto-sugerido.png|Row "Explains good cause for the delay" with its suggested text and the "Copy text" button (fictitious data).]]
+
+**New rules since this review** (since v18.14). If you open a review saved before a rule change that affects it, a box at the top shows the review's date and the list of changes that apply (for example, the DHS position row does not appear for a BIA motion). **Review again** repeats the review with the same filing and options (type, date, representation and data check); the previous one stays under **Saved reviews**. Online, the filing must be in the document batch. The form check has the same notice with **Check again**.
+
+[[IMG en-u-reglas-nuevas.png|New rules notice on a saved test review, with the "Review again" button.]]
+
 [[IMG en-u-legal-next.png|Citations in the filing and the next step: "Continue to corroborate information" (fictitious data).]]
 
 [[IMG mociones-plazo.png|Deadline of a test motion to reopen: 90 days from the final order, computed and marked on time (the screen is in Spanish).]]
@@ -594,7 +604,7 @@ In **Email language** you choose whether they arrive in Spanish or English.
 
 [[IMG en-u-avisos-correo-v2.png|Each administrator's email preferences, with the instant "Review now" alert.]]
 
-- The daily summary goes out only if there were updates or new alerts; an alert already sent is not repeated.
+- The daily summary goes out if there were updates, new alerts or deadlines in the next 7 days (since v18.15, "Deadlines in the next 7 days" section); an alert already sent is not repeated, but a deadline is reminded every day until its date.
 - Emails carry no documents or filing text: only the case code, its title, the phase or the decision's name.
 - Preparers and attorneys do not get these notices: they keep receiving the phase emails for their assigned cases.
 - During daylight saving time the summary arrives one hour later (9:00 a.m. Eastern).
@@ -687,6 +697,23 @@ The **Phases** tab shows the same 7 phases as the online portal, and each card i
 3. **Notify the firm** opens an email draft for the firm (the firm's email is required when creating a case) in your mail app with the phase reached and the phase list, in the language chosen with ES / EN. CaseReady Local sends nothing: you review and send the email.
 
 [[IMG local-fases.png|Phases tab in CaseReady Local (test data, shown in Spanish).]]
+
+**Case deadlines** (since v18.15). Under **Review and delivery**, below the phases, the **Case deadlines** panel gathers the dates CaseReady read in the saved reviews and the deadlines the firm adds:
+
+| Date | Where it comes from |
+| --- | --- |
+| Motion deadline | The computed due date (for example, 90 days to reopen from the final order) |
+| Hearing | The hearing date read in the filing |
+| File evidence | In a motion to submit evidence, the last day for the court to receive it: 30 days before the individual hearing or 15 before the master calendar hearing (EOIR Policy Manual, Part II, ch. 2.1(b)) |
+| Added by the firm | A deadline with a title, date and optional note; **Remove** deletes it |
+
+Each date shows **Expired**, **Urgent** (7 days or fewer) or **Upcoming**; expired ones are hidden unless you check **Show expired**. **Download calendar (.ics)** brings every date into Google Calendar, Outlook or Mac Calendar, with a reminder 7 days before. Administrators get the deadlines in the next 7 days for every case in the **daily email summary**. These deadlines are a guide: the attorney confirms them.
+
+*Example (fictitious data).* After reviewing Ana Ejemplo Prueba's evidence motion (individual hearing on January 15, 2027), the panel shows the hearing and, with the manually added "Enviar el EOIR-33 a la corte" (January 2), an urgent deadline.
+
+[[IMG en-u-plazos.png|Test case deadlines: a manually added deadline (urgent) and the individual hearing read in the filing (upcoming).]]
+
+In CaseReady Local, the same **Case deadlines** panel is below the phases. Local does not send email: download the calendar to get the reminder 7 days before.
 
 **News in Local**
 

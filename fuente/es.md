@@ -316,6 +316,16 @@ La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica*
 - **EOIR-33 adjunto:** se lee por secciones: la dirección nueva es la actual y la anterior («My OLD/FORMER address») se coteja con la que consta ante la corte.
 - **Normas de esta revisión:** las reglas en las que se basa la revisión también se verifican en eCFR cada vez, con su encabezado vigente.
 
+**Texto sugerido para corregir** (desde la v18.16). Las filas en **Falta** o **Revisar** que tienen plantilla traen **Texto sugerido para corregirlo**: un borrador en inglés, como el escrito, con el nombre, el número A y la corte que se leen en el propio escrito; lo que no se sabe queda entre corchetes. **Copiar texto** lo copia para pegarlo en el Word. Hay plantillas para la orden propuesta, el certificado de notificación, la firma pro se, la posición del DHS, la causa justificada, *Matter of L-F-R-*, el índice de pruebas, el certificado de traducción, el pedido de aceptar pruebas tardías, los párrafos del pago de la tarifa de asilo, la portada de una orden en ausencia y otras. No usa IA: es un punto de partida que la persona revisa y adapta.
+
+*Ejemplo (datos ficticios).* En la moción de pago tardío de Ana Ejemplo Prueba falta la causa justificada: la fila trae un párrafo «GOOD CAUSE FOR THE DELAY» con los motivos y las fechas entre corchetes.
+
+[[IMG es-u-texto-sugerido.png|Fila «Explica la causa justificada del atraso» con su texto sugerido y el botón «Copiar texto» (datos ficticios).]]
+
+**Reglas nuevas desde esta revisión** (desde la v18.14). Si abres una revisión guardada antes de un cambio de reglas que le afecta, aparece arriba un recuadro con la fecha de la revisión y la lista de cambios que le tocan (por ejemplo, la fila de la posición del DHS no sale en una moción ante la BIA). **Revisar otra vez** repite la revisión con el mismo escrito y las mismas opciones (tipo, fecha, representación y cotejo de datos); la anterior se conserva en **Revisiones guardadas**. En línea, el escrito tiene que estar en el lote de documentos. El cotejo de formularios tiene el mismo aviso con **Cotejar otra vez**.
+
+[[IMG es-u-reglas-nuevas.png|Aviso de reglas nuevas en una revisión guardada de prueba, con el botón «Revisar otra vez».]]
+
 [[IMG es-u-legal-next.png|Citas del escrito y el paso siguiente: «Continuar a corroborar información» (datos ficticios).]]
 
 [[IMG mociones-plazo.png|Plazo de una moción para reabrir de prueba: 90 días desde la orden final, calculado y marcado «A tiempo».]]
@@ -592,7 +602,7 @@ En **Idioma de los correos** eliges si te llegan en español o en inglés.
 
 [[IMG es-u-avisos-correo-v2.png|Preferencias de correo de cada administrador, con el aviso inmediato de «Revisar ya».]]
 
-- El resumen diario sale solo si hubo avances o avisos nuevos; un aviso ya enviado no se repite.
+- El resumen diario sale si hubo avances, avisos nuevos o plazos en los próximos 7 días (desde la v18.15, sección «Plazos de los próximos 7 días»); un aviso ya enviado no se repite, pero un plazo se recuerda cada día hasta su fecha.
 - Los correos no llevan documentos ni texto de los escritos: solo el código del expediente, su título, la fase o el nombre de la decisión.
 - Los preparadores y abogados no reciben estos avisos: siguen recibiendo los correos de fase de los expedientes que tienen asignados.
 - En el horario de verano el resumen llega una hora más tarde (9:00 a. m., hora del Este).
@@ -685,6 +695,23 @@ La pestaña **Fases** muestra las mismas 7 fases del portal en línea, y cada ta
 3. **Avisar a la firma** abre un borrador de correo para la firma (el correo de la firma es obligatorio al crear el expediente) en tu app de correo, con la fase alcanzada y la lista de fases, en el idioma elegido con ES / EN. CaseReady Local no envía nada: tú revisas y envías el correo.
 
 [[IMG local-fases.png|Pestaña Fases en CaseReady Local (datos de prueba).]]
+
+**Plazos del expediente** (desde la v18.15). En **Revisión y entrega**, debajo de las fases, el panel **Plazos del expediente** junta las fechas que CaseReady leyó en las revisiones guardadas y los plazos que añade la firma:
+
+| Fecha | De dónde sale |
+| --- | --- |
+| Plazo de la moción | El vencimiento calculado (por ejemplo, 90 días para reabrir desde la orden final) |
+| Audiencia | La fecha de la audiencia leída en el escrito |
+| Presentar pruebas | En una moción para consignar pruebas, el último día para que la corte las reciba: 30 días antes de la audiencia individual o 15 antes de la master (EOIR Policy Manual, Parte II, cap. 2.1(b)) |
+| Añadido por la firma | Un plazo con título, fecha y nota opcional; **Quitar** lo borra |
+
+Cada fecha sale **Vencido**, **Urgente** (7 días o menos) o **Próximo**; los vencidos se ocultan salvo que marques **Mostrar los vencidos**. **Descargar calendario (.ics)** lleva todas las fechas a Google Calendar, Outlook o el Calendario de Mac, con un aviso 7 días antes. Los administradores reciben los plazos de los próximos 7 días de todos los casos en el **resumen diario** por correo. Son plazos orientativos: los confirma el abogado.
+
+*Ejemplo (datos ficticios).* Tras revisar la moción de pruebas de Ana Ejemplo Prueba (audiencia individual el 15 de enero de 2027), el panel muestra la audiencia y, con la fecha añadida a mano «Enviar el EOIR-33 a la corte» (2 de enero), un plazo urgente.
+
+[[IMG es-u-plazos.png|Plazos del expediente de prueba: un plazo añadido a mano (urgente) y la audiencia individual leída en el escrito (próxima).]]
+
+En CaseReady Local, el mismo panel **Plazos del expediente** está debajo de las fases. Local no envía correos: descarga el calendario para recibir el aviso 7 días antes.
 
 **Novedades en Local**
 
