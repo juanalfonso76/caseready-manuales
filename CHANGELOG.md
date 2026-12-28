@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.13 · 28 de diciembre de 2026
+- Cotejo de datos de mociones: la fecha de nacimiento y la nacionalidad no son requisito del escrito (EOIR Policy Manual, Parte II, cap. 2.3(c)(6)); si faltan, quedan «No consta» en lugar de ámbar. Con ejemplo (datos ficticios).
+- Revisión de forma: fila nueva **Posición del DHS** (Parte II, cap. 4.2), Presente o Revisar.
+- Corresponde al portal v18.13 y a CaseReady Local 2026.12.28.4. El manual de CaseReady Equipo sigue en la v18.07.
+
 ## Manual de usuario v18.12 · 28 de diciembre de 2026
 - Consignar el pago de la tarifa de asilo: la fila de la tasa queda **Presente** cuando hay recibo del pago (antes «No aplica»); la fecha del pago se reconoce también antes del verbo; sin orden del juez, la fila de la orden queda **No aplica: presentación voluntaria**. Detectado con un caso real del piloto.
 - Corresponde al portal v18.12 y a CaseReady Local 2026.12.28.3. El manual de CaseReady Equipo sigue en la v18.07.
