@@ -208,7 +208,7 @@ La pestaña **Mociones y citas** revisa escritos legales del expediente: mocione
 
 [[IMG es-u-mode.png|Tarjetas de «Tipo de revisión».]]
 
-4. En una moción, elige el **Tipo de moción** y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final). En **Representación** deja **Detectar en el escrito** o marca **Pro se (sin abogado)** o **Con abogado o representante**.
+4. En una moción, elige el **Tipo de moción** (desde la v18.21 CaseReady lo propone al elegir el documento, por su título y su primera página; compruébalo) y escribe la fecha que pide el formulario (por ejemplo, la fecha de la orden administrativa final). En **Representación** deja **Detectar en el escrito** o marca **Pro se (sin abogado)** o **Con abogado o representante**.
 5. Deja marcada la casilla **Cotejar los datos del escrito** (viene marcada) y pulsa **Revisar citas y moción**. El resultado queda guardado en **Revisiones guardadas** y se puede eliminar.
 6. Al final del resultado aparece **Siguiente paso: corroborar información**. Pulsa **Continuar a corroborar información** para registrar la fuente con la que confirmas cada requisito que falta, cada cita que no se pudo verificar y cada dato que no coincide (capítulo 7).
 
@@ -306,6 +306,28 @@ La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica*
 
 [[IMG es-u-consignar-pruebas.png|Moción ficticia para consignar pruebas a 18 días de la audiencia individual: falta la traducción certificada y el pedido de aceptar la presentación tardía.]]
 
+**Apelación ante la BIA (EOIR-26)** (desde la v18.21). Para apelar la decisión de un juez de inmigración. El plazo es de **30 días** desde la decisión oral o el envío de la decisión escrita, y cuenta la fecha en que la BIA la **recibe** (8 C.F.R. § 1003.38(b)). CaseReady revisa:
+
+| Requisito | Qué busca | Fuente |
+| --- | --- | --- |
+| Formulario EOIR-26 | El «Notice of Appeal» (EOIR-26) | BIA Practice Manual, cap. 3.4 |
+| Fecha de la decisión | La fecha de la decisión que se apela | Cap. 3.4(b)(4)(B) |
+| Razones concretas | La exposición de razones (casilla 6 o una hoja aparte con nombre y número A). Si las razones son generales («el juez se equivocó»), **Revisar**: la BIA puede desestimar la apelación de forma sumaria | 8 C.F.R. § 1003.1(d)(2)(i)(A); cap. 3.4(b)(4)(D)-(E) |
+| Escrito (brief) | Si dice que presentará o no un escrito aparte. Si promete uno y no lo presenta, puede desestimarse | Cap. 3.4(b)(4)(C) |
+| Copia de la decisión | Recomendada (cap. 3.4(f)); si no aparece, **Verificar en fuente oficial** | Cap. 3.4(f) |
+| Tasa | El recibo del portal de pagos de EOIR (**$1,060**) o el EOIR-26A | justice.gov/eoir (tipos de apelaciones y tasas); cap. 3.4(d) |
+| Dónde se presenta | Ante la BIA, no ante la corte; si la portada habla de la corte, **Revisar** | Cap. 3.4(b)(2) |
+
+Ante la BIA no se revisan la orden propuesta ni la posición del DHS.
+
+*Ejemplo (datos ficticios).* Ana Ejemplo Prueba apela, pro se, una decisión del 1 de diciembre de 2026. CaseReady calcula el vencimiento el 31 de diciembre (**Urgente**), encuentra el EOIR-26 y la fecha, y marca **Revisar** en las razones («The Immigration Judge was wrong and denied my case» es demasiado general) y **Falta** en el escrito (brief) y en la tasa, cada una con su texto sugerido.
+
+[[IMG es-u-apelacion-bia.png|Apelación ficticia ante la BIA: plazo de 30 días, razones demasiado generales y tasa sin recibo.]]
+
+**Aplazamiento por petición I-130 pendiente** (desde la v18.21). Para pedir que se aplace la audiencia mientras USCIS decide una I-130. El juez solo lo concede por **causa justificada** (8 C.F.R. § 1003.29) y la valora con *Matter of L-A-B-R-*, 27 I&N Dec. 405 (A.G. 2018), y *Matter of Hashmi*, 24 I&N Dec. 785 (BIA 2009): sobre todo, la probabilidad de que se apruebe la I-130 y si eso cambiaría el resultado del caso. CaseReady revisa que el escrito exponga la causa justificada e identifique la audiencia, que traiga el recibo o la aprobación de la I-130 (I-797) y, como **Revisar** si no aparecen, la probabilidad de aprobación (prima facie), la elegibilidad para ajustar estatus, los factores de *L-A-B-R-* y *Hashmi* y los aplazamientos anteriores.
+
+*Ejemplo (datos ficticios).* Un aplazamiento que solo dice «Please continue my case» queda con **Falta** en el recibo I-797 y **Revisar** en la probabilidad de aprobación, la elegibilidad para el ajuste y los factores; cada fila trae su párrafo sugerido en inglés.
+
 - **Plazo:** CaseReady calcula el vencimiento con la regla de cada tipo (por ejemplo, 90 días para reabrir y 30 para reconsiderar ante la corte, según 8 C.F.R. § 1003.23(b)(1)) y lo marca **A tiempo**, **Urgente** (7 días o menos) o **Vencido**. Son días naturales desde la fecha indicada: puede haber excepciones o reglas especiales, que confirma el abogado.
 - **Contenido mínimo:** por ejemplo, hechos nuevos y pruebas en una moción para reabrir, o errores de hecho o de derecho con autoridad pertinente en una moción para reconsiderar.
 - **Forma:** número A, título, portada, orden propuesta (corte de inmigración), certificado de notificación y firma. La comparecencia del abogado (EOIR-28 / EOIR-27) y la tasa o la exención quedan como **Verificar en fuente oficial** si no aparecen en el escrito.
@@ -339,6 +361,36 @@ Los párrafos (causa justificada, posición del DHS, *Matter of L-F-R-*…) van 
 *Ejemplo (datos ficticios).* Con la moción de pago tardío de Ana Ejemplo Prueba, la copia «… - con correcciones CaseReady.docx» trae tres párrafos insertados antes de la firma: la causa justificada, *Matter of L-F-R-* y la posición del DHS.
 
 [[IMG es-u-word-cambios.png|Sección «Word con cambios controlados» con tres textos marcados y un Word de prueba cargado.]]
+
+**Revisar todo el lote** (desde la v18.21). Si el lote tiene dos o más escritos, encima de «Revisiones guardadas» aparece **Revisar todo el lote (N escritos)**. CaseReady propone el tipo de cada escrito por su título y su primera página, sin IA; corrige el tipo si hace falta o desmarca los que no quieras revisar, y pulsa **Revisar N escritos** (en Local, **Revisar los escritos marcados**). Se revisan uno tras otro con la representación y el cotejo de datos elegidos arriba, y cada revisión queda en **Revisiones guardadas**. Las fechas de plazo no se piden: abre cada revisión con plazo e indícala.
+
+*Ejemplo (datos ficticios).* En el expediente de prueba hay una moción para consignar el pago y otra para consignar pruebas: el lote las propone con sus tipos y las revisa en una sola pulsación («Lote revisado: 2 de 2 escritos»).
+
+[[IMG es-u-lote.png|«Revisar todo el lote» con dos mociones ficticias y el tipo propuesto para cada una.]]
+
+**Datos para el cambio de dirección (EOIR-33/IC y AR-11)** (desde la v18.21). Si el cotejo de datos encontró una dirección, debajo de la revisión aparece una tabla con los datos de los dos formularios y un botón **Copiar** para cada uno:
+
+- **EOIR-33/IC** (corte de inmigración): nombre, número A, dirección nueva, dirección anterior y corte. Se presenta dentro de los **5 días hábiles** del cambio, uno por persona con caso en la corte, con copia a OPLA (8 C.F.R. § 1003.15(d)(2)), en Respondent Access, en el Case Portal de ECAS (abogados), por correo o en persona.
+- **AR-11** (USCIS): nombre, número A, fecha de nacimiento, país de nacionalidad y las dos direcciones. Dentro de los **10 días** (INA § 265; 8 C.F.R. § 265.1), en la cuenta de USCIS o en uscis.gov/addresschange. El AR-11 no cambia la dirección en la corte.
+
+Cada dato muestra de dónde sale (el escrito o un documento, con su página). Lo que no aparece queda en **Falta** y lo que no coincide con otro documento, en **Revisar**. CaseReady no rellena ni presenta los formularios: los datos se copian en el formulario oficial. Si hay varias personas, recuerda presentar un formulario para cada una.
+
+*Ejemplo (datos ficticios).* En la moción de pago de Ana Ejemplo Prueba, la dirección nueva sale de la I-589 (p. 1); la dirección anterior, la fecha de nacimiento y la nacionalidad quedan en **Falta**, y el nombre en **Revisar** porque no coincide con otro documento del lote.
+
+[[IMG es-u-direccion.png|Datos para el EOIR-33/IC y el AR-11 con su fuente, estado y botón «Copiar» (datos ficticios).]]
+
+**Paquete de presentación (Word)** (desde la v18.21). Debajo de una revisión de moción, **Armar paquete de presentación (Word)** prepara el envoltorio del escrito en el orden del Manual de la Corte (EOIR Policy Manual, Parte II, cap. 2.3):
+
+1. Marca los documentos del lote que van como pruebas (se ordenan como en la lista).
+2. Pulsa **Armar paquete** y abre el Word descargado.
+
+El Word trae la portada (Apéndice E: quien presenta, «DETAINED» si el escrito lo dice, la corte o la BIA, el nombre, el número A, el juez y la próxima audiencia, y el título), una página para colocar el escrito firmado, el **índice de pruebas con las páginas del paquete**, una pestaña («TAB A», «TAB B»…) por prueba, el certificado de traducción si alguna prueba está en español, la orden propuesta (solo ante la corte) y el certificado de notificación al final. El número A va al pie de cada página. Lo que no se sabe queda entre corchetes. No se guarda nada.
+
+*Ejemplo (datos ficticios).* Con la moción para consignar pruebas (3 páginas) y dos pruebas —una declaración en español de 2 páginas y un contrato de alquiler—, el índice dice Tab A, págs. 7–8 (con traducción certificada) y Tab B, pág. 10, y el paquete trae el certificado de traducción para el Tab A.
+
+[[IMG es-u-paquete.png|Sección «Armar paquete de presentación (Word)» con una prueba marcada.]]
+
+[[IMG paquete-word.png|Portada y índice de pruebas del Word generado (datos ficticios).]]
 
 **Reglas nuevas desde esta revisión** (desde la v18.14). Si abres una revisión guardada antes de un cambio de reglas que le afecta, aparece arriba un recuadro con la fecha de la revisión y la lista de cambios que le tocan (por ejemplo, la fila de la posición del DHS no sale en una moción ante la BIA). **Revisar otra vez** repite la revisión con el mismo escrito y las mismas opciones (tipo, fecha, representación y cotejo de datos); la anterior se conserva en **Revisiones guardadas**. En línea, el escrito tiene que estar en el lote de documentos. El cotejo de formularios tiene el mismo aviso con **Cotejar otra vez**.
 

@@ -208,7 +208,7 @@ The **Motions & citations** tab reviews legal filings in the case: motions befor
 
 [[IMG en-u-mode.png|The "Review type" cards.]]
 
-4. For a motion, choose the **Motion type** and enter the date the form asks for (for example, the date of the final administrative order). Under **Representation**, leave **Detect in the filing** or choose **Pro se (no attorney)** or **With attorney or representative**.
+4. For a motion, choose the **Motion type** (since v18.21 CaseReady suggests it when you choose the document, from its title and first page; check it) and enter the date the form asks for (for example, the date of the final administrative order). Under **Representation**, leave **Detect in the filing** or choose **Pro se (no attorney)** or **With attorney or representative**.
 5. Leave the **Check the filing's data** box ticked (it is on by default) and click **Review citations and motion**. The result is kept under **Saved reviews** and can be deleted.
 6. At the end of the result you will see **Next step: corroborate information**. Click **Continue to corroborate information** to record the source you used to confirm each missing requirement, each citation that could not be verified and each data point that does not match (chapter 7).
 
@@ -306,6 +306,29 @@ The motion has no filing fee: the fee row shows **Not applicable**.
 
 [[IMG en-u-consignar-pruebas.png|Fictitious motion to submit evidence 18 days before the individual hearing: certified translation and the request to accept the late filing are missing.]]
 
+**Appeal to the BIA (EOIR-26)** (since v18.21). To appeal an immigration judge's decision. The deadline is **30 days** from the oral decision or the mailing of the written decision, and what counts is the date the BIA **receives** it (8 C.F.R. § 1003.38(b)). CaseReady checks:
+
+| Requirement | What it looks for | Source |
+| --- | --- | --- |
+| Form EOIR-26 | The Notice of Appeal (EOIR-26) | BIA Practice Manual, ch. 3.4 |
+| Date of the decision | The date of the decision being appealed | Ch. 3.4(b)(4)(B) |
+| Specific reasons | The statement of reasons (item 6 or an attached sheet with name and A-number). If the reasons are general ("the judge was wrong"), **Review**: the BIA may summarily dismiss the appeal | 8 C.F.R. § 1003.1(d)(2)(i)(A); ch. 3.4(b)(4)(D)-(E) |
+| Brief | Whether it says a separate brief will or will not be filed. If one is promised and not filed, the appeal may be dismissed | Ch. 3.4(b)(4)(C) |
+| Copy of the decision | Encouraged (ch. 3.4(f)); if missing, **Check the official source** | Ch. 3.4(f) |
+| Fee | The EOIR Payment Portal receipt (**$1,060**) or the EOIR-26A | justice.gov/eoir (appeal types and fees); ch. 3.4(d) |
+| Where it is filed | With the BIA, not the court; if the cover page names the court, **Review** | Ch. 3.4(b)(2) |
+
+Before the BIA, the proposed order and DHS's position are not checked.
+
+*Example (fictitious data).* Ana Ejemplo Prueba appeals, pro se, a decision of December 1, 2026. CaseReady calculates the due date as December 31 (**Urgent**), finds the EOIR-26 and the date, and marks the reasons **Review** ("The Immigration Judge was wrong and denied my case" is too general) and the brief and the fee **Missing**, each with its suggested text.
+
+[[IMG en-u-apelacion-bia.png|Fictitious BIA appeal: 30-day deadline, reasons too general and fee without a receipt.]]
+
+**Continuance for a pending I-130 petition** (since v18.21). To ask that the hearing be continued while USCIS decides an I-130. The judge grants it only for **good cause** (8 C.F.R. § 1003.29) and weighs it under *Matter of L-A-B-R-*, 27 I&N Dec. 405 (A.G. 2018), and *Matter of Hashmi*, 24 I&N Dec. 785 (BIA 2009): above all, how likely the I-130 is to be approved and whether that would change the outcome of the case. CaseReady checks that the filing shows good cause and identifies the hearing, that it includes the I-130 receipt or approval (I-797) and, as **Review** if missing, the likelihood of approval (prima facie), eligibility to adjust status, the *L-A-B-R-* and *Hashmi* factors and prior continuances.
+
+*Example (fictitious data).* A continuance that only says "Please continue my case" gets **Missing** for the I-797 receipt and **Review** for likelihood of approval, eligibility to adjust and the factors; each row comes with its suggested paragraph in English.
+
+
 - **Deadline:** CaseReady computes the due date with each type's rule (for example, 90 days to reopen and 30 to reconsider before the court, under 8 C.F.R. § 1003.23(b)(1)) and marks it **On time**, **Urgent** (7 days or fewer) or **Expired**. These are calendar days from the date entered: exceptions or special rules may apply, and the attorney confirms them.
 - **Minimum content:** for example, new facts and evidence in a motion to reopen, or errors of fact or law with pertinent authority in a motion to reconsider.
 - **Format:** A-number, title, cover page, proposed order (immigration court), certificate of service and signature. The attorney's appearance (EOIR-28 / EOIR-27) and the fee or waiver show **Check the official source** when they are not in the filing.
@@ -339,6 +362,36 @@ Paragraphs (good cause, DHS position, *Matter of L-F-R-*…) go before "Respectf
 *Example (fictitious data).* With Ana Ejemplo Prueba's late payment motion, the copy "… - con correcciones CaseReady.docx" has three paragraphs inserted before the signature: good cause, *Matter of L-F-R-* and the DHS position.
 
 [[IMG en-u-word-cambios.png|"Word with tracked changes" section with three texts checked and a test Word file uploaded.]]
+
+**Review the whole batch** (since v18.21). If the batch has two or more filings, **Review the whole batch (N filings)** appears above "Saved reviews". CaseReady suggests the type of each filing from its title and first page, without AI; correct the type if needed or untick the ones you do not want reviewed, and click **Review N filings** (in Local, **Review the ticked filings**). They are reviewed one after another with the representation and data cross-check chosen above, and each review is kept under **Saved reviews**. Deadline dates are not asked for: open each review that has a deadline and enter it.
+
+*Example (fictitious data).* The test case has a motion to submit proof of payment and a motion to submit evidence: the batch suggests both types and reviews them with one click ("Batch reviewed: 2 of 2 filings").
+
+[[IMG en-u-lote.png|"Review the whole batch" with two fictitious motions and the suggested type for each.]]
+
+**Data for the change of address (EOIR-33/IC and AR-11)** (since v18.21). If the data cross-check found an address, a table with the data for both forms appears below the review, with a **Copy** button for each item:
+
+- **EOIR-33/IC** (immigration court): name, A-number, new address, previous address and court. Filed within **5 working days** of the change, one per person with a case in court, with a copy to OPLA (8 C.F.R. § 1003.15(d)(2)), in Respondent Access, in the ECAS Case Portal (attorneys), by mail or in person.
+- **AR-11** (USCIS): name, A-number, date of birth, country of citizenship and both addresses. Within **10 days** (INA § 265; 8 C.F.R. § 265.1), in the USCIS account or at uscis.gov/addresschange. The AR-11 does not change the address with the court.
+
+Each item shows where it comes from (the filing or a document, with its page). Anything not found is **Missing** and anything that does not match another document is **Review**. CaseReady does not fill in or file the forms: the data are copied into the official form. If there are several people, remember to file one form for each.
+
+*Example (fictitious data).* In Ana Ejemplo Prueba's payment motion, the new address comes from the I-589 (p. 1); the previous address, date of birth and nationality are **Missing**, and the name is **Review** because it does not match another document in the batch.
+
+[[IMG en-u-direccion.png|Data for the EOIR-33/IC and the AR-11 with source, status and "Copy" button (fictitious data).]]
+
+**Filing package (Word)** (since v18.21). Below a motion review, **Build the filing package (Word)** prepares the wrapper for the filing in the order set by the Immigration Court Practice Manual (EOIR Policy Manual, Part II, ch. 2.3):
+
+1. Tick the batch documents that go in as exhibits (they keep the order of the list).
+2. Click **Build the package** and open the downloaded Word file.
+
+The Word file has the cover page (Appendix E: who files, "DETAINED" if the filing says so, the court or the BIA, the name, the A-number, the judge and the next hearing, and the title), a page to place the signed filing, the **index of exhibits with the package page numbers**, one tab ("TAB A", "TAB B"…) per exhibit, a certificate of translation if any exhibit is in Spanish, a proposed order (court only) and the certificate of service at the end. The A-number is in the footer of every page. Anything unknown is left in brackets. Nothing is stored.
+
+*Example (fictitious data).* With the motion to submit evidence (3 pages) and two exhibits —a 2-page declaration in Spanish and a lease— the index reads Tab A, pp. 7–8 (with certified translation) and Tab B, p. 10, and the package includes the certificate of translation for Tab A.
+
+[[IMG en-u-paquete.png|"Build the filing package (Word)" section with one exhibit ticked.]]
+
+[[IMG paquete-word.png|Cover page and index of exhibits of the generated Word file (fictitious data).]]
 
 **New rules since this review** (since v18.14). If you open a review saved before a rule change that affects it, a box at the top shows the review's date and the list of changes that apply (for example, the DHS position row does not appear for a BIA motion). **Review again** repeats the review with the same filing and options (type, date, representation and data check); the previous one stays under **Saved reviews**. Online, the filing must be in the document batch. The form check has the same notice with **Check again**.
 

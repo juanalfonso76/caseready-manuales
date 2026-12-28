@@ -1,5 +1,13 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.21 · 28 de diciembre de 2026
+- Mociones: dos tipos nuevos. **Apelación ante la BIA (EOIR-26)** (30 días, 8 C.F.R. § 1003.38(b); razones concretas, escrito, copia de la decisión, tasa de $1,060 o EOIR-26A) y **Aplazamiento por petición I-130 pendiente** (causa justificada, 8 C.F.R. § 1003.29, con los factores de *L-A-B-R-* y *Hashmi*). Con ejemplos y captura de la apelación.
+- El tipo de moción se propone al elegir el documento, y **Revisar todo el lote** revisa todos los escritos del lote de una vez. Con ejemplo y captura.
+- **Datos para el cambio de dirección (EOIR-33/IC y AR-11)**, con fuente, estado y botón Copiar. Con ejemplo y captura.
+- **Armar paquete de presentación (Word)**: portada, índice de pruebas con páginas, pestañas, certificado de traducción, orden propuesta y certificado de notificación. Con ejemplo y capturas (sección y Word generado).
+- Manual de CaseReady Equipo: resumen de las herramientas nuevas.
+- Corresponde al portal v18.21 y a CaseReady Local 2026.12.28.12.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.18 · 28 de diciembre de 2026
 - **Ver solo lo pendiente** y **Exportar a PDF** en las revisiones (y la casilla en el cotejo de formularios). Con ejemplo y captura.
 - **Métricas del piloto** (pestaña en línea por firma; la plataforma ve todas) y **Métricas de este Mac** en Local. Con captura.
