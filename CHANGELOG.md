@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.26 · 29 de diciembre de 2026
+- Mociones: se retira **Armar paquete de presentación (Word)** en línea y en Local, porque no incluía el contenido del escrito ni los datos del lote. El manual explica cómo seguir (portada, índice y certificados en Word aparte; **Word con cambios controlados** sigue disponible), con ejemplo. Sin captura nueva: la función desaparece y se quitan sus capturas.
+- Corresponde al portal v18.26 y a CaseReady Local 2026.12.29.3.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.25 · 29 de diciembre de 2026
 - **Escrito (brief) ante la BIA**: plazo de 21 días desde el aviso del calendario, prórroga y BRIEFING WAIVER, contenidos recomendados, 30 páginas, número A en cada página, citas al expediente y sin tasa (BIA Practice Manual 4.6 y 4.7). Con ejemplo y captura.
 - **Páginas sin texto legible** y páginas leídas por OCR con poca confianza, en cualquier escrito.
