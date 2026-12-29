@@ -320,9 +320,28 @@ La moción no lleva tasa de presentación: la fila de la tasa queda **No aplica*
 
 Ante la BIA no se revisan la orden propuesta ni la posición del DHS.
 
+Desde la v18.24, con el formulario EOIR-26 el propio formulario cuenta como portada y título, la firma se busca en el punto 9 y la dirección y el teléfono en el punto 10; la mención impresa del EOIR-27 ya no se marca, y si no indicas la fecha de la decisión se toma del punto 2. Desde la v18.25, la decisión del juez adjunta se reconoce por su encabezado («ORDER OF THE IMMIGRATION JUDGE»), también en páginas leídas por OCR.
+
 *Ejemplo (datos ficticios).* Ana Ejemplo Prueba apela, pro se, una decisión del 1 de diciembre de 2026. CaseReady calcula el vencimiento el 31 de diciembre (**Urgente**), encuentra el EOIR-26 y la fecha, y marca **Revisar** en las razones («The Immigration Judge was wrong and denied my case» es demasiado general) y **Falta** en el escrito (brief) y en la tasa, cada una con su texto sugerido.
 
 [[IMG es-u-apelacion-bia.png|Apelación ficticia ante la BIA: plazo de 30 días, razones demasiado generales y tasa sin recibo.]]
+
+**Escrito (brief) ante la BIA** (desde la v18.25). Es el escrito que se presenta después del EOIR-26, según el calendario de escritos (briefing schedule) que envía la BIA. El plazo es de **21 días** desde el aviso del calendario; una prórroga suma 21 días y debe llegar a la BIA antes del vencimiento original, y si se decide no presentarlo se avisa por escrito con una portada «BRIEFING WAIVER» (BIA Practice Manual, cap. 4.7). CaseReady revisa:
+
+| Requisito | Qué busca | Fuente |
+| --- | --- | --- |
+| Contenidos recomendados | Hechos y trámite, cuestiones planteadas, estándar de revisión, resumen del argumento, argumento y conclusión con el remedio. Si falta uno, **Revisar** (el Manual los recomienda, no los exige) | Cap. 4.6(c)(4) |
+| Extensión | Cuerpo de 30 páginas como máximo, sin contar portada, índices, firma, certificado ni anexos; más largo necesita una «MOTION TO EXTEND PAGE LIMIT» | Cap. 4.6(b) |
+| Número A | En la portada y abajo a la derecha de cada página | Cap. 4.6(c)(2) |
+| Citas al expediente | «Tr. at», «I.J. at», «Exh.» | Cap. 4.6(c)(6) y (d) |
+| Partes | Avisa si usa «appellant/appellee», que el Manual desaconseja | Cap. 4.6(c)(5) |
+| Tasa | No aplica: el escrito no lleva tasa | Cap. 4.6(a) |
+
+*Ejemplo (datos ficticios).* Un escrito de 7 páginas con el aviso del calendario del 15 de diciembre de 2026 vence el 5 de enero de 2027 (**Urgente**). Tiene hechos, cuestiones, estándar, argumento y conclusión, pero queda en **Revisar** el resumen del argumento, el número A (solo en la portada) y las citas al expediente, cada uno con su texto sugerido; además avisa de una página en blanco.
+
+[[IMG es-u-brief-bia.png|Escrito ficticio ante la BIA: plazo de 21 días, contenidos recomendados y avisos de forma.]]
+
+**Páginas sin texto legible** (desde la v18.25). En cualquier escrito, CaseReady avisa de las páginas que no tienen texto (escaneadas sin leer o en blanco) y de las leídas por OCR con menos del 60 % de confianza, para que nadie las dé por revisadas. Las páginas de pestaña («TAB A») no cuentan.
 
 **Aplazamiento por petición I-130 pendiente** (desde la v18.21). Para pedir que se aplace la audiencia mientras USCIS decide una I-130. El juez solo lo concede por **causa justificada** (8 C.F.R. § 1003.29) y la valora con *Matter of L-A-B-R-*, 27 I&N Dec. 405 (A.G. 2018), y *Matter of Hashmi*, 24 I&N Dec. 785 (BIA 2009): sobre todo, la probabilidad de que se apruebe la I-130 y si eso cambiaría el resultado del caso. CaseReady revisa que el escrito exponga la causa justificada e identifique la audiencia, que traiga el recibo o la aprobación de la I-130 (I-797) y, como **Revisar** si no aparecen, la probabilidad de aprobación (prima facie), la elegibilidad para ajustar estatus, los factores de *L-A-B-R-* y *Hashmi* y los aplazamientos anteriores.
 

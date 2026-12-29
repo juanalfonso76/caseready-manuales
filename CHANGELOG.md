@@ -1,5 +1,11 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.25 · 29 de diciembre de 2026
+- **Escrito (brief) ante la BIA**: plazo de 21 días desde el aviso del calendario, prórroga y BRIEFING WAIVER, contenidos recomendados, 30 páginas, número A en cada página, citas al expediente y sin tasa (BIA Practice Manual 4.6 y 4.7). Con ejemplo y captura.
+- **Páginas sin texto legible** y páginas leídas por OCR con poca confianza, en cualquier escrito.
+- Apelación con el EOIR-26 (v18.24): el formulario cuenta como portada y título, firma en el punto 9, dirección y teléfono en el punto 10, sin aviso por el EOIR-27 impreso y plazo con la fecha del punto 2; decisión del juez adjunta reconocida por su encabezado (v18.25).
+- Corresponde al portal v18.25 y a CaseReady Local 2026.12.29.2.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.21 · 28 de diciembre de 2026
 - Mociones: dos tipos nuevos. **Apelación ante la BIA (EOIR-26)** (30 días, 8 C.F.R. § 1003.38(b); razones concretas, escrito, copia de la decisión, tasa de $1,060 o EOIR-26A) y **Aplazamiento por petición I-130 pendiente** (causa justificada, 8 C.F.R. § 1003.29, con los factores de *L-A-B-R-* y *Hashmi*). Con ejemplos y captura de la apelación.
 - El tipo de moción se propone al elegir el documento, y **Revisar todo el lote** revisa todos los escritos del lote de una vez. Con ejemplo y captura.

@@ -320,9 +320,28 @@ The motion has no filing fee: the fee row shows **Not applicable**.
 
 Before the BIA, the proposed order and DHS's position are not checked.
 
+Since v18.24, with Form EOIR-26 the form itself counts as the cover page and title, the signature is read from item 9 and the address and phone from item 10; the printed mention of the EOIR-27 is no longer flagged, and if you do not enter the decision date it is taken from item 2. Since v18.25, an attached judge's decision is recognized by its heading ("ORDER OF THE IMMIGRATION JUDGE"), also on pages read by OCR.
+
 *Example (fictitious data).* Ana Ejemplo Prueba appeals, pro se, a decision of December 1, 2026. CaseReady calculates the due date as December 31 (**Urgent**), finds the EOIR-26 and the date, and marks the reasons **Review** ("The Immigration Judge was wrong and denied my case" is too general) and the brief and the fee **Missing**, each with its suggested text.
 
 [[IMG en-u-apelacion-bia.png|Fictitious BIA appeal: 30-day deadline, reasons too general and fee without a receipt.]]
+
+**Brief before the BIA** (since v18.25). This is the brief filed after the EOIR-26, under the briefing schedule the BIA sends. The deadline is **21 days** from the briefing schedule notice; an extension adds 21 days and must reach the BIA before the original due date, and if you decide not to file it you notify the BIA in writing with a "BRIEFING WAIVER" cover page (BIA Practice Manual, ch. 4.7). CaseReady checks:
+
+| Requirement | What it looks for | Source |
+| --- | --- | --- |
+| Recommended contents | Facts and procedural history, issues presented, standard of review, summary of argument, argument and a conclusion stating the relief. If one is missing, **Review** (the Manual recommends them; it does not require them) | Ch. 4.6(c)(4) |
+| Length | Body of 30 pages or fewer, not counting cover page, tables, signature, certificate or exhibits; longer needs a "MOTION TO EXTEND PAGE LIMIT" | Ch. 4.6(b) |
+| A-number | On the cover page and at the bottom right of every page | Ch. 4.6(c)(2) |
+| Record cites | "Tr. at", "I.J. at", "Exh." | Ch. 4.6(c)(6) and (d) |
+| Parties | Warns if it uses "appellant/appellee", which the Manual discourages | Ch. 4.6(c)(5) |
+| Fee | Not applicable: a brief has no fee | Ch. 4.6(a) |
+
+*Example (fictitious data).* A 7-page brief with a briefing schedule notice of December 15, 2026 is due January 5, 2027 (**Urgent**). It has facts, issues, standard, argument and conclusion, but the summary of argument, the A-number (cover page only) and the record cites are left as **Review**, each with its suggested text; it also flags a blank page.
+
+[[IMG en-u-brief-bia.png|Fictitious BIA brief: 21-day deadline, recommended contents and form notices.]]
+
+**Pages without readable text** (since v18.25). In any filing, CaseReady flags pages with no text (scanned and unread, or blank) and pages read by OCR with less than 60% confidence, so nobody treats them as reviewed. Tab pages ("TAB A") do not count.
 
 **Continuance for a pending I-130 petition** (since v18.21). To ask that the hearing be continued while USCIS decides an I-130. The judge grants it only for **good cause** (8 C.F.R. § 1003.29) and weighs it under *Matter of L-A-B-R-*, 27 I&N Dec. 405 (A.G. 2018), and *Matter of Hashmi*, 24 I&N Dec. 785 (BIA 2009): above all, how likely the I-130 is to be approved and whether that would change the outcome of the case. CaseReady checks that the filing shows good cause and identifies the hearing, that it includes the I-130 receipt or approval (I-797) and, as **Review** if missing, the likelihood of approval (prima facie), eligibility to adjust status, the *L-A-B-R-* and *Hashmi* factors and prior continuances.
 
