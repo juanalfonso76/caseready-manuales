@@ -398,18 +398,9 @@ Cada dato muestra de dónde sale (el escrito o un documento, con su página). Lo
 
 [[IMG es-u-direccion.png|Datos para el EOIR-33/IC y el AR-11 con su fuente, estado y botón «Copiar» (datos ficticios).]]
 
-**Paquete de presentación (Word)** (desde la v18.21). Debajo de una revisión de moción, **Armar paquete de presentación (Word)** prepara el envoltorio del escrito en el orden del Manual de la Corte (EOIR Policy Manual, Parte II, cap. 2.3):
+**Paquete de presentación.** Desde la v18.26, CaseReady ya no arma el paquete de presentación en Word, porque no incluía el contenido del escrito ni los datos del lote. La portada, el índice de pruebas, las pestañas y los certificados se preparan en Word aparte. La revisión sigue indicando qué falta (portada, número A en cada página, certificado de notificación, traducciones) y el **Word con cambios controlados** sigue disponible.
 
-1. Marca los documentos del lote que van como pruebas (se ordenan como en la lista).
-2. Pulsa **Armar paquete** y abre el Word descargado.
-
-El Word trae la portada (Apéndice E: quien presenta, «DETAINED» si el escrito lo dice, la corte o la BIA, el nombre, el número A, el juez y la próxima audiencia, y el título), una página para colocar el escrito firmado, el **índice de pruebas con las páginas del paquete**, una pestaña («TAB A», «TAB B»…) por prueba, el certificado de traducción si alguna prueba está en español, la orden propuesta (solo ante la corte) y el certificado de notificación al final. El número A va al pie de cada página. Lo que no se sabe queda entre corchetes. No se guarda nada.
-
-*Ejemplo (datos ficticios).* Con la moción para consignar pruebas (3 páginas) y dos pruebas —una declaración en español de 2 páginas y un contrato de alquiler—, el índice dice Tab A, págs. 7–8 (con traducción certificada) y Tab B, pág. 10, y el paquete trae el certificado de traducción para el Tab A.
-
-[[IMG es-u-paquete.png|Sección «Armar paquete de presentación (Word)» con una prueba marcada.]]
-
-[[IMG paquete-word.png|Portada y índice de pruebas del Word generado (datos ficticios).]]
+*Ejemplo (datos ficticios).* Tras revisar la moción para consignar pruebas de Ana Ejemplo Prueba, la tabla marca en **Falta** el certificado de notificación; se añade en el Word del propio escrito, con el texto sugerido de esa fila.
 
 **Reglas nuevas desde esta revisión** (desde la v18.14). Si abres una revisión guardada antes de un cambio de reglas que le afecta, aparece arriba un recuadro con la fecha de la revisión y la lista de cambios que le tocan (por ejemplo, la fila de la posición del DHS no sale en una moción ante la BIA). **Revisar otra vez** repite la revisión con el mismo escrito y las mismas opciones (tipo, fecha, representación y cotejo de datos); la anterior se conserva en **Revisiones guardadas**. En línea, el escrito tiene que estar en el lote de documentos. El cotejo de formularios tiene el mismo aviso con **Cotejar otra vez**.
 

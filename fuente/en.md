@@ -399,18 +399,9 @@ Each item shows where it comes from (the filing or a document, with its page). A
 
 [[IMG en-u-direccion.png|Data for the EOIR-33/IC and the AR-11 with source, status and "Copy" button (fictitious data).]]
 
-**Filing package (Word)** (since v18.21). Below a motion review, **Build the filing package (Word)** prepares the wrapper for the filing in the order set by the Immigration Court Practice Manual (EOIR Policy Manual, Part II, ch. 2.3):
+**Filing package.** Since v18.26, CaseReady no longer builds the filing package in Word, because it did not include the content of the filing or the data from the batch. The cover page, index of exhibits, tabs and certificates are prepared separately in Word. The review still shows what is missing (cover page, A-number on every page, certificate of service, translations), and **Word with tracked changes** is still available.
 
-1. Tick the batch documents that go in as exhibits (they keep the order of the list).
-2. Click **Build the package** and open the downloaded Word file.
-
-The Word file has the cover page (Appendix E: who files, "DETAINED" if the filing says so, the court or the BIA, the name, the A-number, the judge and the next hearing, and the title), a page to place the signed filing, the **index of exhibits with the package page numbers**, one tab ("TAB A", "TAB B"…) per exhibit, a certificate of translation if any exhibit is in Spanish, a proposed order (court only) and the certificate of service at the end. The A-number is in the footer of every page. Anything unknown is left in brackets. Nothing is stored.
-
-*Example (fictitious data).* With the motion to submit evidence (3 pages) and two exhibits —a 2-page declaration in Spanish and a lease— the index reads Tab A, pp. 7–8 (with certified translation) and Tab B, p. 10, and the package includes the certificate of translation for Tab A.
-
-[[IMG en-u-paquete.png|"Build the filing package (Word)" section with one exhibit ticked.]]
-
-[[IMG paquete-word.png|Cover page and index of exhibits of the generated Word file (fictitious data).]]
+*Example (fictitious data).* After reviewing Ana Ejemplo Prueba's motion to submit evidence, the table marks the certificate of service as **Missing**; it is added in the filing's own Word file, using the suggested text for that row.
 
 **New rules since this review** (since v18.14). If you open a review saved before a rule change that affects it, a box at the top shows the review's date and the list of changes that apply (for example, the DHS position row does not appear for a BIA motion). **Review again** repeats the review with the same filing and options (type, date, representation and data check); the previous one stays under **Saved reviews**. Online, the filing must be in the document batch. The form check has the same notice with **Check again**.
 
