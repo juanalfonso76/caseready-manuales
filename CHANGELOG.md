@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.28 · 30 de diciembre de 2026
+- **Drive solo para Forms Preparer**: la carpeta de Google Drive existe solo en los expedientes de Forms Preparer (revisión de US$99); las firmas de CaseReady Equipo cargan los documentos directamente.
+- **Traducciones en Drive**: se lee la subcarpeta Traducciones y lo importado lleva «Traducción ·» en el nombre, para que la revisión previa cuente la traducción. Con ejemplo (datos ficticios). Sin captura nueva: la carpeta de Drive solo se ve con un expediente real.
+- Corresponde al portal v18.28 y a CaseReady Local 2026.12.29.4.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.27 · 30 de diciembre de 2026
 - **Archivos con varios documentos**: si un archivo trae varios documentos, CaseReady propone separarlo en uno por archivo con **Separar en N documentos** (en línea y en Local). Con ejemplo y captura en los dos idiomas (datos ficticios).
 - Corresponde al portal v18.27 y a CaseReady Local 2026.12.29.4.

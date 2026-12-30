@@ -63,8 +63,12 @@ Mientras el sistema procesa algo que tarda (leer documentos o archivos de Drive,
 Los documentos se cargan como un **lote** del expediente. La extracción de texto y el OCR se hacen en el servidor, sin IA; el archivo original temporal se elimina tras la lectura.
 
 1. En **Documentos y Drive**, pulsa **Nuevo lote de documentos reales**.
-2. Carga PDF, PNG o JPEG con **Cargar PDF, PNG o JPEG**, o impórtalos desde la **carpeta privada del expediente** en Google Drive.
+2. Carga PDF, PNG o JPEG con **Cargar PDF, PNG o JPEG**, o impórtalos desde la **carpeta privada del expediente** en Google Drive. Desde la v18.28, la carpeta de Drive solo existe en los expedientes de Forms Preparer (la revisión de US$99); las firmas de CaseReady Equipo cargan los documentos directamente, y sus datos no pasan por el Drive de otra firma.
 3. Revisa el texto de cada página. Las páginas marcadas **OCR: cotejo obligatorio** vienen de una imagen: compáralas con el original. Desde la v17.76 las páginas escaneadas se leen a 300 ppp y terminan con la marca «[Texto leído por OCR · confianza N %]», la confianza media que da el lector de texto. En el cotejo de datos, cada dato que sale de una de esas páginas lleva la etiqueta **OCR**, y si solo difiere en una página escaneada queda **Revisar** (puede ser un error de lectura), no **No coincide**. La confianza es de toda la página: un número suelto (un importe, un dígito del número A) puede estar mal aunque la confianza sea alta, así que confirma los datos importantes en el original.
+**Traducciones en Drive** (desde la v18.28). CaseReady lee también la subcarpeta **Traducciones** de la carpeta del cliente (la de **Condiciones del país** sigue sin leerse). Lo que se importa desde ahí lleva «Traducción ·» delante del nombre, para que la revisión previa cuente la traducción.
+
+*Ejemplo (datos ficticios).* El cliente sube el acta de nacimiento en español a **Biográficos** y su traducción certificada a **Traducciones**, con el nombre «acta_en.pdf». Al importar las dos, el lote muestra «Traducción · acta_en.pdf» y la revisión previa ya no avisa de «Documentos en español sin certificado de traducción»: solo pide confirmar que la traducción cubre el acta.
+
 4. Para cada documento elige **Aprobar**, **Marcar con observación** (con nota) o déjalo pendiente. El cliente ve este estado en su portal.
 
 | Límite por lote | Valor |

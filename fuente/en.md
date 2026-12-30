@@ -63,8 +63,12 @@ While the system works on something that takes time (reading documents or Drive 
 Documents are loaded as a **batch** for the case. Text extraction and OCR run on the server, without AI; the temporary original file is deleted after reading.
 
 1. In **Documents & Drive**, click **New batch of real documents**.
-2. Load PDF, PNG or JPEG files, or import them from the case's **private Google Drive folder**.
+2. Load PDF, PNG or JPEG files, or import them from the case's **private Google Drive folder**. Since v18.28, the Drive folder only exists for Forms Preparer cases (the US$99 review); CaseReady Team firms load documents directly, and their data never goes through another firm's Drive.
 3. Review each page's text. Pages marked **OCR: check required** come from an image: compare them with the original. Since v17.76 scanned pages are read at 300 dpi and end with the mark "[Texto leído por OCR · confianza N %]" (text read by OCR, average confidence). In the data check, each value that comes from one of those pages carries the **OCR** tag, and a value that only differs on a scanned page shows **Review** (it may be a reading error), not **Don't match**. Confidence is for the whole page: a single number (an amount, a digit of the A-number) can be wrong even when confidence is high, so confirm key data in the original.
+**Translations in Drive** (since v18.28). CaseReady also reads the **Translations** (Traducciones) subfolder of the client's folder (the **Country Conditions** folder is still not read). Files imported from there get "Traducción ·" in front of their name, so the pre-filing review counts the translation.
+
+*Example (fictitious data).* The client uploads the Spanish birth certificate to **Biographical** and its certified translation to **Translations**, named "acta_en.pdf". After importing both, the batch shows "Traducción · acta_en.pdf" and the pre-filing review no longer warns of "Spanish documents without a translation certificate": it only asks you to confirm the translation covers the certificate.
+
 4. For each document choose **Approve**, **Mark with observation** (with a note) or leave it pending. The client sees this status in their portal.
 
 | Limit per batch | Value |
