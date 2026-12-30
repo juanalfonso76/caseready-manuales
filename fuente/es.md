@@ -9,7 +9,18 @@ Hay dos ediciones con la misma imagen (barra lateral oscura, acentos dorados y e
 | Portal en línea | formspreparer.com/caseready | Administradores, preparadores, revisores y clientes | Claude (Anthropic), solo con autorización |
 | CaseReady Local | La Mac del preparador (http://127.0.0.1:3217) | Uso personal del preparador | Claude (recomendado) u Ollama en la Mac; también Gemini o ChatGPT con el botón IA |
 
-El portal en línea sirve a la vez para la **Revisión por caso** (el servicio de US$99 que hace el equipo de Forms Preparer) y para **CaseReady Equipo**, la suscripción por usuario para firmas. Cada firma trabaja en su propio espacio y solo ve sus datos. Lo propio de las firmas (equipo, invitaciones, marca, suscripción y acceso de soporte) está en el **Manual de CaseReady Equipo**.
+El portal en línea sirve a la vez para la **Revisión por caso** (el servicio que hace el equipo de Forms Preparer, en dos niveles: exprés US$99 y completa US$249) y para **CaseReady Equipo**, la suscripción por usuario para firmas. Cada firma trabaja en su propio espacio y solo ve sus datos. Lo propio de las firmas (equipo, invitaciones, marca, suscripción y acceso de soporte) está en el **Manual de CaseReady Equipo**.
+
+**Niveles de la revisión por caso** (desde la v18.29). Al pagar se elige el nivel, y el expediente lo muestra con sus límites, para el cliente y para el equipo:
+
+| Nivel | Precio | Alcance y límites |
+|---|---|---|
+| Exprés | US$99 | Un formulario de USCIS con sus documentos de identidad y pruebas, hasta 20 páginas. Cotejo de datos, edición y tasa vigentes, alertas, pruebas que faltan y duplicados. No incluye escritos ni mociones ante la corte. |
+| Completa | US$249 | Hasta 4 formularios relacionados, o un escrito o moción ante la corte o la BIA con sus anexos, hasta 50 páginas. Todo lo de la exprés, más el cotejo entre formularios y la verificación de citas y mociones. |
+
+En los dos: informe en 48 horas desde que el expediente está completo y pago no reembolsable. Lo que pasa de 50 páginas o de 4 formularios se cotiza antes de empezar.
+
+*Ejemplo (datos ficticios).* Ana Ejemplo Prueba paga la completa para un I-130, I-130A, I-485 e I-864 de 38 páginas. Su expediente se llama «CaseReady · Revisión completa» y, bajo el título, dice «Revisión completa · US$249» con su alcance. Si hubiera pagado la exprés para esos cuatro formularios, el equipo le avisa que pasa del límite antes de empezar.
 
 **Principios que aplican en todo el manual**
 
@@ -63,7 +74,7 @@ Mientras el sistema procesa algo que tarda (leer documentos o archivos de Drive,
 Los documentos se cargan como un **lote** del expediente. La extracción de texto y el OCR se hacen en el servidor, sin IA; el archivo original temporal se elimina tras la lectura.
 
 1. En **Documentos y Drive**, pulsa **Nuevo lote de documentos reales**.
-2. Carga PDF, PNG o JPEG con **Cargar PDF, PNG o JPEG**, o impórtalos desde la **carpeta privada del expediente** en Google Drive. Desde la v18.28, la carpeta de Drive solo existe en los expedientes de Forms Preparer (la revisión de US$99); las firmas de CaseReady Equipo cargan los documentos directamente, y sus datos no pasan por el Drive de otra firma.
+2. Carga PDF, PNG o JPEG con **Cargar PDF, PNG o JPEG**, o impórtalos desde la **carpeta privada del expediente** en Google Drive. Desde la v18.28, la carpeta de Drive solo existe en los expedientes de Forms Preparer (la revisión por caso); las firmas de CaseReady Equipo cargan los documentos directamente, y sus datos no pasan por el Drive de otra firma.
 3. Revisa el texto de cada página. Las páginas marcadas **OCR: cotejo obligatorio** vienen de una imagen: compáralas con el original. Desde la v17.76 las páginas escaneadas se leen a 300 ppp y terminan con la marca «[Texto leído por OCR · confianza N %]», la confianza media que da el lector de texto. En el cotejo de datos, cada dato que sale de una de esas páginas lleva la etiqueta **OCR**, y si solo difiere en una página escaneada queda **Revisar** (puede ser un error de lectura), no **No coincide**. La confianza es de toda la página: un número suelto (un importe, un dígito del número A) puede estar mal aunque la confianza sea alta, así que confirma los datos importantes en el original.
 **Traducciones en Drive** (desde la v18.28). CaseReady lee también la subcarpeta **Traducciones** de la carpeta del cliente (la de **Condiciones del país** sigue sin leerse). Lo que se importa desde ahí lleva «Traducción ·» delante del nombre, para que la revisión previa cuente la traducción.
 

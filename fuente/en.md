@@ -9,7 +9,18 @@ There are two editions with the same look (dark sidebar, gold accents and the Ca
 | Online portal | formspreparer.com/caseready | Administrators, preparers, reviewers and clients | Claude (Anthropic), only with authorization |
 | CaseReady Local | The preparer's Mac (http://127.0.0.1:3217) | The preparer's personal use | Claude (recommended) or Ollama on the Mac; also Gemini or ChatGPT through the AI button |
 
-The online portal serves both the **Per-case review** (the US$99 service done by the Forms Preparer team) and **CaseReady Team**, the per-user subscription for firms. Each firm works in its own space and only sees its own data. Firm-specific features (team, invitations, branding, subscription and support access) are covered in the **CaseReady Team Guide**.
+The online portal serves both the **Per-case review** (the service done by the Forms Preparer team, at two levels: express US$99 and full US$249) and **CaseReady Team**, the per-user subscription for firms. Each firm works in its own space and only sees its own data. Firm-specific features (team, invitations, branding, subscription and support access) are covered in the **CaseReady Team Guide**.
+
+**Per-case review levels** (since v18.29). The level is chosen at payment, and the case shows it with its limits, to the client and to the team:
+
+| Level | Price | Scope and limits |
+|---|---|---|
+| Express | US$99 | One USCIS form with its identity documents and evidence, up to 20 pages. Data check, current edition and fee, alerts, missing evidence and duplicates. Does not include court filings or motions. |
+| Full | US$249 | Up to 4 related forms, or one filing or motion before the court or the BIA with its exhibits, up to 50 pages. Everything in express, plus the check across forms and the review of citations and motions. |
+
+Both: report within 48 hours of a complete case file, and payment is non-refundable. Anything past 50 pages or 4 forms is quoted before work starts.
+
+*Example (fictitious data).* Ana Ejemplo Prueba pays for the full review for an I-130, I-130A, I-485 and I-864 totaling 38 pages. Her case is named "CaseReady · Full review" and, under the title, it says "Full review · US$249" with its scope. Had she paid for express for those four forms, the team tells her it goes past the limit before starting.
 
 **Principles that apply throughout this guide**
 
@@ -63,7 +74,7 @@ While the system works on something that takes time (reading documents or Drive 
 Documents are loaded as a **batch** for the case. Text extraction and OCR run on the server, without AI; the temporary original file is deleted after reading.
 
 1. In **Documents & Drive**, click **New batch of real documents**.
-2. Load PDF, PNG or JPEG files, or import them from the case's **private Google Drive folder**. Since v18.28, the Drive folder only exists for Forms Preparer cases (the US$99 review); CaseReady Team firms load documents directly, and their data never goes through another firm's Drive.
+2. Load PDF, PNG or JPEG files, or import them from the case's **private Google Drive folder**. Since v18.28, the Drive folder only exists for Forms Preparer cases (the per-case review); CaseReady Team firms load documents directly, and their data never goes through another firm's Drive.
 3. Review each page's text. Pages marked **OCR: check required** come from an image: compare them with the original. Since v17.76 scanned pages are read at 300 dpi and end with the mark "[Texto leído por OCR · confianza N %]" (text read by OCR, average confidence). In the data check, each value that comes from one of those pages carries the **OCR** tag, and a value that only differs on a scanned page shows **Review** (it may be a reading error), not **Don't match**. Confidence is for the whole page: a single number (an amount, a digit of the A-number) can be wrong even when confidence is high, so confirm key data in the original.
 **Translations in Drive** (since v18.28). CaseReady also reads the **Translations** (Traducciones) subfolder of the client's folder (the **Country Conditions** folder is still not read). Files imported from there get "Traducción ·" in front of their name, so the pre-filing review counts the translation.
 

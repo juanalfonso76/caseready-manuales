@@ -12,7 +12,7 @@ Repositorio con todas las ediciones del manual de usuario de CaseReady by formsp
 
 Desde la v18.09, el nombre de cada PDF lleva su idioma y su versión (por ejemplo, «CaseReady - Manual de usuario ES v18.09.pdf»).
 
-**Edición vigente:** Manual de usuario v18.28 · 30 de diciembre de 2026; Manual de CaseReady Equipo v18.28 · 30 de diciembre de 2026
+**Edición vigente:** Manual de usuario v18.29 · 30 de diciembre de 2026; Manual de CaseReady Equipo v18.28 · 30 de diciembre de 2026
 
 ## Cómo publicar una edición nueva
 

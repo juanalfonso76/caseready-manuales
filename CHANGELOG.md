@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.29 · 30 de diciembre de 2026
+- **Dos niveles de la revisión por caso**: exprés US$99 (un formulario de USCIS, hasta 20 páginas, sin mociones) y completa US$249 (hasta 4 formularios relacionados o una moción ante la corte o la BIA, hasta 50 páginas). El expediente muestra el nivel y sus límites. Con ejemplo (datos ficticios); sin captura nueva (el nivel solo aparece en expedientes pagados).
+- El Manual de CaseReady Equipo no cambia (sigue en v18.28).
+- Corresponde al portal v18.29 y a CaseReady Local 2026.12.29.4.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.28 · 30 de diciembre de 2026
 - **Drive solo para Forms Preparer**: la carpeta de Google Drive existe solo en los expedientes de Forms Preparer (revisión de US$99); las firmas de CaseReady Equipo cargan los documentos directamente.
 - **Traducciones en Drive**: se lee la subcarpeta Traducciones y lo importado lleva «Traducción ·» en el nombre, para que la revisión previa cuente la traducción. Con ejemplo (datos ficticios). Sin captura nueva: la carpeta de Drive solo se ve con un expediente real.
