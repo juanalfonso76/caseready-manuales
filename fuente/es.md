@@ -95,6 +95,16 @@ Cada página cuenta contra el presupuesto mensual de IA. Usa esta opción solo p
 
 **PDF rellenables:** CaseReady lee también los valores escritos en los campos del formulario (por ejemplo, el número A del I-589). Aparecen al final de la página bajo «Datos escritos en los campos del formulario».
 
+**Archivos con varios documentos** (desde la v18.27). CaseReady funciona mejor con un documento por archivo: así coteja el formulario con cada prueba, ve qué documentos en español no tienen traducción y detecta copias repetidas. Si un archivo del lote trae varios documentos (un escrito con sus anexos o pruebas escaneadas juntas), aparece la tarjeta **Archivos con varios documentos** con la propuesta: qué documentos encontró y en qué páginas.
+
+- CaseReady reconoce las portadas «EXHIBIT A», «Tab 3» o «Anexo B» y los documentos con encabezado conocido: NTA, pasaporte, I-94, actas de nacimiento, órdenes del juez, avisos de audiencia, declaraciones, avisos I-797, EOIR-28 y EOIR-33. Un documento sin portada ni encabezado conocido (un contrato, una carta) queda con la parte anterior: ponle una portada «EXHIBIT» o súbelo aparte.
+- **Separar en N documentos** reemplaza el archivo por sus partes, cada una con su título y sus páginas. No se separa nada sin pulsarlo, para no partir un formulario largo por error.
+- En línea, las partes entran en el lote (hasta 12 documentos). En Local, el archivo original va a la papelera del expediente y se puede recuperar.
+
+*Ejemplo (datos ficticios).* Expediente_FICTICIO.pdf trae un I-131 (p. 1), el pasaporte (p. 2) y el acta de nacimiento (p. 3). Sin separar, no hay un documento aparte con el que cotejar el I-131. Tras **Separar en 3 documentos**, el cotejo marca **No coincide** la fecha de nacimiento: 03/15/1990 en el I-131 frente a 14/03/1990 en el pasaporte y el acta.
+
+[[IMG es-u-separar.png|Tarjeta «Archivos con varios documentos» con la propuesta para un archivo ficticio.]]
+
 **Duplicados**
 
 - Al cargar un archivo que ya está en el lote, aparece un aviso: **copia exacta** o **versión parecida en un X %**.

@@ -1,5 +1,9 @@
 # Historial de ediciones del manual
 
+## Manual de usuario y Manual de CaseReady Equipo v18.27 · 30 de diciembre de 2026
+- **Archivos con varios documentos**: si un archivo trae varios documentos, CaseReady propone separarlo en uno por archivo con **Separar en N documentos** (en línea y en Local). Con ejemplo y captura en los dos idiomas (datos ficticios).
+- Corresponde al portal v18.27 y a CaseReady Local 2026.12.29.4.
+
 ## Manual de usuario y Manual de CaseReady Equipo v18.26 · 29 de diciembre de 2026
 - Mociones: se retira **Armar paquete de presentación (Word)** en línea y en Local, porque no incluía el contenido del escrito ni los datos del lote. El manual explica cómo seguir (portada, índice y certificados en Word aparte; **Word con cambios controlados** sigue disponible), con ejemplo. Sin captura nueva: la función desaparece y se quitan sus capturas.
 - Corresponde al portal v18.26 y a CaseReady Local 2026.12.29.3.

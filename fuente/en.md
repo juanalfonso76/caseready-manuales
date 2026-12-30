@@ -95,6 +95,16 @@ Each page counts against the monthly AI budget. Use this option only for handwri
 
 **Fillable PDFs:** CaseReady also reads the values typed into form fields (for example, the A-Number on the I-589). They appear at the end of the page under "Data written in the form fields".
 
+**Files with several documents** (since v18.27). CaseReady works best with one document per file: that way it checks the form against each piece of evidence, sees which Spanish documents have no translation and catches repeated copies. If a file in the batch contains several documents (a filing with its exhibits, or evidence scanned together), the **Files with several documents** card shows the proposal: which documents it found and on which pages.
+
+- CaseReady recognizes "EXHIBIT A", "Tab 3" or "Anexo B" cover pages and documents with a known heading: NTA, passport, I-94, birth certificates, immigration judge orders, hearing notices, declarations, I-797 notices, EOIR-28 and EOIR-33. A document with no cover page or known heading (a lease, a letter) stays with the previous part: give it an "EXHIBIT" cover page or upload it separately.
+- **Split into N documents** replaces the file with its parts, each with its own title and pages. Nothing is split until you click it, so a long form is never split by mistake.
+- Online, the parts go into the batch (up to 12 documents). In Local, the original file goes to the case trash and can be restored.
+
+*Example (fictitious data).* Expediente_FICTICIO.pdf contains an I-131 (p. 1), the passport (p. 2) and the birth certificate (p. 3). Unsplit, there is no separate document to check the I-131 against. After **Split into 3 documents**, the check marks the date of birth as **Does not match**: 03/15/1990 on the I-131 versus 14/03/1990 on the passport and birth certificate.
+
+[[IMG en-u-separar.png|"Files with several documents" card with the proposal for a fictitious file.]]
+
 **Duplicates**
 
 - When you load a file already in the batch, a warning says whether it is an **exact copy** or a **version X% similar**.
