@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.32 · 2 de enero de 2027
+- **Cotejo de PDF rellenables**: el número A, los nombres y el recibo se toman de lo escrito en cada casilla (se saltan «N/A», segundo nombre, intérprete y contacto de la empresa); el número A con una casilla por dígito también se lee. El I-907 ahora coteja el número A. Con ejemplo (datos ficticios); sin captura nueva.
+- El Manual de CaseReady Equipo no cambia (sigue en v18.28).
+- Corresponde al portal v18.32 y a CaseReady Local 2027.01.02.3.
+
 ## Manual de usuario v18.31 · 2 de enero de 2027
 - **I-907, menos avisos falsos**: «N/A» en el segundo nombre, el contacto de la empresa o el intérprete ya no da alerta; se reconoce la firma «Requestor's Signature»; el recibo I-797 escaneado cuenta como formulario principal aunque el OCR lea «1-140»; con E13 o E21 la tasa indica 45 días hábiles. Con ejemplo (datos ficticios); sin captura nueva.
 - El Manual de CaseReady Equipo no cambia (sigue en v18.28).

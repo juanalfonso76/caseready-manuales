@@ -152,7 +152,7 @@ El cotejo pone lado a lado los datos de la **planilla** (el formulario llenado, 
 | I-864A · Miembro del hogar | Datos del miembro del hogar y del inmigrante patrocinado |
 | I-131 · Documento de viaje | Identidad, número A, recibo, nacionalidad e I-94 |
 | I-693 · Examen médico | Identidad, número A y dirección en EE. UU. |
-| I-907 · Procesamiento prémium | Identidad y recibo del caso relacionado |
+| I-907 · Procesamiento prémium | Número A, nombre y apellidos, y recibo del caso relacionado |
 | I-765 · Permiso de trabajo | Identidad, número A, recibo e I-94 |
 | N-400 · Naturalización | Identidad, número A y datos de residencia |
 
@@ -211,6 +211,8 @@ Cada formulario guarda sus ediciones aceptadas, la tasa vigente, la página ofic
 *Ejemplo (datos ficticios).* El lote de Lucía Modelo trae un I-907 y un I-765 con categoría (c)(8). La revisión previa marca en alta «I-765 posiblemente no elegible para prémium»: el procesamiento prémium del I-765 solo existe para OPT y STEM OPT, categorías (c)(3)(A), (B) y (C). Si el I-765 fuera (c)(3)(B), mostraría la tasa del I-907 con el I-765 ($1,780) y el plazo de 30 días hábiles.
 
 *Ejemplo (datos ficticios).* El lote de Ana Modelo trae un I-907 para un I-140 EB-2 NIW (E21) y su recibo I-797 escaneado. El I-907 dice «N/A» en el segundo nombre y en el contacto de la empresa: eso es correcto y no da alerta. La revisión reconoce el recibo aunque el escaneo lea «1-140», muestra la tasa de $2,965 con el plazo de 45 días hábiles y solo avisa en alta si falta la fecha junto a «Requestor's Signature».
+
+En los PDF rellenables, el cotejo toma cada dato de lo escrito en su casilla: si debajo de «Given Name» está impreso «Middle Name», el nombre sale igual de la casilla (ANA, no «Middle Name»). Se saltan los «N/A» y las casillas del segundo nombre, el intérprete y el contacto de la empresa. El número A escrito con una casilla por dígito («A- 1 2 3 4 5 6 7 8 9», como en el I-140) también se lee.
 
 **Instrucciones de llenado de uscis.gov**
 

@@ -152,7 +152,7 @@ The form check places the **form** (the filled-in form, for example the I-589) s
 | I-864A · Household member contract | Household member and sponsored immigrant data |
 | I-131 · Travel document | Identity, A-number, receipt, nationality and I-94 |
 | I-693 · Medical exam | Identity, A-number and U.S. address |
-| I-907 · Premium processing | Identity and receipt of the related case |
+| I-907 · Premium processing | A-Number, given and family names, and receipt of the related case |
 | I-765 · Employment authorization | Identity, A-number, receipt and I-94 |
 | N-400 · Naturalization | Identity, A-number and residence data |
 
@@ -211,6 +211,8 @@ Each form stores its accepted editions, current fee, the official USCIS page the
 *Example (fictitious data).* Lucía Modelo's batch has an I-907 and an I-765 with category (c)(8). The pre-filing review flags, as high, "I-765 possibly not eligible for premium processing": premium processing for the I-765 only exists for OPT and STEM OPT, categories (c)(3)(A), (B) and (C). If the I-765 were (c)(3)(B), it would show the I-907 fee with the I-765 ($1,780) and the 30-business-day timeframe.
 
 *Example (fictitious data).* Ana Modelo's batch has an I-907 for an I-140 EB-2 NIW (E21) and its scanned I-797 receipt. The I-907 says "N/A" in the middle name and in the company contact: that is correct and raises no alert. The review recognizes the receipt even if the scan reads "1-140", shows the $2,965 fee with the 45-business-day timeframe, and only raises a high alert if the date next to "Requestor's Signature" is missing.
+
+In fillable PDFs, the data check takes each value from what is typed in its box: if "Middle Name" is printed under "Given Name", the name still comes from the box (ANA, not "Middle Name"). "N/A" values and the middle name, interpreter and company contact boxes are skipped. An A-Number written one digit per box ("A- 1 2 3 4 5 6 7 8 9", as on the I-140) is also read.
 
 **Filing instructions from uscis.gov**
 
