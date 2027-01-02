@@ -204,11 +204,13 @@ Cada formulario guarda sus ediciones aceptadas, la tasa vigente, la página ofic
 | I-131 | Permiso de viaje: desde *Matter of Delcarmen-Lara* (BIA 2026) salir con un I-512L cuenta como salida para la inadmisibilidad de 3 o 10 años; lo valora el abogado | Alta |
 | I-485 | Direcciones de envío nuevas desde el 1/12/2026 (plazo de gracia con matasellos hasta el 4/1/2027); el I-765 y el I-131 pagan aparte | Media / Info |
 | I-693 | Debe ir en el mismo paquete que el I-485; sobre sellado del cirujano civil (en línea: guardar original y sobre); edición 03/09/23 según la fecha de firma | Alta / Media |
-| I-907 | Formulario principal o recibo I-797 en el lote; I-765 solo OPT (c)(3)(A)/(B)/(C) e I-539 solo a F, M o J; «N/A» o «None» en nombres; un solo I-907 por formulario; dirección nueva desde el 1/12/2026 | Alta / Media |
+| I-907 | Formulario principal o recibo I-797 en el lote; I-765 solo OPT (c)(3)(A)/(B)/(C) e I-539 solo a F, M o J; «N/A» o «None» en el nombre o apellido obligatorio (no en el segundo nombre, el contacto de la empresa ni el intérprete); un solo I-907 por formulario; dirección nueva desde el 1/12/2026 | Alta / Media |
 | I-765 | Edición 09/15/26 no aceptada; asilo (c)(8): 150 días de I-589 pendiente y tarifa adicional de $570 en pago separado; direcciones nuevas | Alta / Media |
 | N-400 | Edición nueva 01/30/26 (pide usuarios de redes sociales de los últimos 5 años); desde el 19/1/2027 solo esa edición. Parte 10 y tarifa (completa, reducida o exención); la reducción y la exención solo en papel; se puede presentar 90 días antes de cumplir la residencia | Media / Info |
 
 *Ejemplo (datos ficticios).* El lote de Lucía Modelo trae un I-907 y un I-765 con categoría (c)(8). La revisión previa marca en alta «I-765 posiblemente no elegible para prémium»: el procesamiento prémium del I-765 solo existe para OPT y STEM OPT, categorías (c)(3)(A), (B) y (C). Si el I-765 fuera (c)(3)(B), mostraría la tasa del I-907 con el I-765 ($1,780) y el plazo de 30 días hábiles.
+
+*Ejemplo (datos ficticios).* El lote de Ana Modelo trae un I-907 para un I-140 EB-2 NIW (E21) y su recibo I-797 escaneado. El I-907 dice «N/A» en el segundo nombre y en el contacto de la empresa: eso es correcto y no da alerta. La revisión reconoce el recibo aunque el escaneo lea «1-140», muestra la tasa de $2,965 con el plazo de 45 días hábiles y solo avisa en alta si falta la fecha junto a «Requestor's Signature».
 
 **Instrucciones de llenado de uscis.gov**
 

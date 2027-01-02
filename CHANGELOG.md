@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.31 · 2 de enero de 2027
+- **I-907, menos avisos falsos**: «N/A» en el segundo nombre, el contacto de la empresa o el intérprete ya no da alerta; se reconoce la firma «Requestor's Signature»; el recibo I-797 escaneado cuenta como formulario principal aunque el OCR lea «1-140»; con E13 o E21 la tasa indica 45 días hábiles. Con ejemplo (datos ficticios); sin captura nueva.
+- El Manual de CaseReady Equipo no cambia (sigue en v18.28).
+- Corresponde al portal v18.31 y a CaseReady Local 2027.01.02.2.
+
 ## Manual de usuario v18.30 · 2 de enero de 2027
 - **Formulario I-907 (procesamiento prémium)**: cotejo (identidad y recibo del caso relacionado), edición 04/01/24, tasa según el formulario principal y alertas propias (elegibilidad del I-765 y del I-539, «N/A» en nombres, un solo I-907 por formulario, dirección nueva). Con ejemplo (datos ficticios); sin captura nueva.
 - Verificado en uscis.gov el 02/01/2027. El Manual de CaseReady Equipo no cambia (sigue en v18.28).

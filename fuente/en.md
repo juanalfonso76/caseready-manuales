@@ -204,11 +204,13 @@ Each form stores its accepted editions, current fee, the official USCIS page the
 | I-131 | Advance parole: since *Matter of Delcarmen-Lara* (BIA 2026), leaving on an I-512L counts as a departure for the 3- or 10-year bar; the attorney assesses it | High |
 | I-485 | New mailing addresses since 12/1/2026 (grace period for postmarks through 1/4/2027); the I-765 and I-131 pay separate fees | Medium / Info |
 | I-693 | Must be in the same package as the I-485; civil surgeon's sealed envelope (online: keep the original and envelope); 03/09/23 edition depends on the signature date | High / Medium |
-| I-907 | Main form or I-797 receipt in the batch; I-765 only OPT (c)(3)(A)/(B)/(C) and I-539 only to F, M or J; "N/A" or "None" in names; only one I-907 per form; new filing address since 12/1/2026 | High / Medium |
+| I-907 | Main form or I-797 receipt in the batch; I-765 only OPT (c)(3)(A)/(B)/(C) and I-539 only to F, M or J; "N/A" or "None" in a required given or family name (not in the middle name, the company contact or the interpreter); only one I-907 per form; new filing address since 12/1/2026 | High / Medium |
 | I-765 | 09/15/26 edition not accepted; asylum (c)(8): 150 days of pending I-589 and a separate $570 additional fee; new addresses | High / Medium |
 | N-400 | New 01/30/26 edition (asks for social media usernames from the last 5 years); from 1/19/2027 only that edition. Part 10 and fee (full, reduced or waiver); reduced fee and waiver paper only; may file 90 days before meeting the residence requirement | Medium / Info |
 
 *Example (fictitious data).* Lucía Modelo's batch has an I-907 and an I-765 with category (c)(8). The pre-filing review flags, as high, "I-765 possibly not eligible for premium processing": premium processing for the I-765 only exists for OPT and STEM OPT, categories (c)(3)(A), (B) and (C). If the I-765 were (c)(3)(B), it would show the I-907 fee with the I-765 ($1,780) and the 30-business-day timeframe.
+
+*Example (fictitious data).* Ana Modelo's batch has an I-907 for an I-140 EB-2 NIW (E21) and its scanned I-797 receipt. The I-907 says "N/A" in the middle name and in the company contact: that is correct and raises no alert. The review recognizes the receipt even if the scan reads "1-140", shows the $2,965 fee with the 45-business-day timeframe, and only raises a high alert if the date next to "Requestor's Signature" is missing.
 
 **Filing instructions from uscis.gov**
 
