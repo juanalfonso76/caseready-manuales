@@ -1,5 +1,10 @@
 # Historial de ediciones del manual
 
+## Manual de usuario v18.30 · 2 de enero de 2027
+- **Formulario I-907 (procesamiento prémium)**: cotejo (identidad y recibo del caso relacionado), edición 04/01/24, tasa según el formulario principal y alertas propias (elegibilidad del I-765 y del I-539, «N/A» en nombres, un solo I-907 por formulario, dirección nueva). Con ejemplo (datos ficticios); sin captura nueva.
+- Verificado en uscis.gov el 02/01/2027. El Manual de CaseReady Equipo no cambia (sigue en v18.28).
+- Corresponde al portal v18.30 y a CaseReady Local 2027.01.02.1.
+
 ## Manual de usuario v18.29 · 30 de diciembre de 2026
 - **Dos niveles de la revisión por caso**: exprés US$99 (un formulario de USCIS, hasta 20 páginas, sin mociones) y completa US$249 (hasta 4 formularios relacionados o una moción ante la corte o la BIA, hasta 50 páginas). El expediente muestra el nivel y sus límites. Con ejemplo (datos ficticios); sin captura nueva (el nivel solo aparece en expedientes pagados).
 - El Manual de CaseReady Equipo no cambia (sigue en v18.28).

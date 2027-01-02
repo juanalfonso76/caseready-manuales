@@ -152,6 +152,7 @@ The form check places the **form** (the filled-in form, for example the I-589) s
 | I-864A · Household member contract | Household member and sponsored immigrant data |
 | I-131 · Travel document | Identity, A-number, receipt, nationality and I-94 |
 | I-693 · Medical exam | Identity, A-number and U.S. address |
+| I-907 · Premium processing | Identity and receipt of the related case |
 | I-765 · Employment authorization | Identity, A-number, receipt and I-94 |
 | N-400 · Naturalization | Identity, A-number and residence data |
 
@@ -191,6 +192,7 @@ Each form stores its accepted editions, current fee, the official USCIS page the
 | I-485 | 09/18/26 | $1,440 paper / $1,390 online; under 14 with a parent $950 / $900 |
 | I-589 | 07/28/26 | $100 + annual asylum fee while the case is pending |
 | I-693 | 01/20/25 (03/09/23 only if the doctor signed by 07/02/2025) | $0 to USCIS; the civil surgeon charges separately |
+| I-907 | 04/01/24 | Depends on the main form: I-129 $2,965 ($1,780 if H-2B or R); I-140 $2,965; I-539 (F, M, J) $2,075; I-765 (OPT) $1,780; paid separately |
 | I-765 | 08/21/25 (09/15/26 not accepted) | $520 paper / $470 online; initial asylum (c)(8) $0 + $570 additional |
 | I-864 and I-864A | 08/24/26 | $0 to USCIS |
 | N-400 | 01/30/26 (01/20/25 only until 1/18/2027) | $760 paper / $710 online; reduced $380 paper only |
@@ -202,8 +204,11 @@ Each form stores its accepted editions, current fee, the official USCIS page the
 | I-131 | Advance parole: since *Matter of Delcarmen-Lara* (BIA 2026), leaving on an I-512L counts as a departure for the 3- or 10-year bar; the attorney assesses it | High |
 | I-485 | New mailing addresses since 12/1/2026 (grace period for postmarks through 1/4/2027); the I-765 and I-131 pay separate fees | Medium / Info |
 | I-693 | Must be in the same package as the I-485; civil surgeon's sealed envelope (online: keep the original and envelope); 03/09/23 edition depends on the signature date | High / Medium |
+| I-907 | Main form or I-797 receipt in the batch; I-765 only OPT (c)(3)(A)/(B)/(C) and I-539 only to F, M or J; "N/A" or "None" in names; only one I-907 per form; new filing address since 12/1/2026 | High / Medium |
 | I-765 | 09/15/26 edition not accepted; asylum (c)(8): 150 days of pending I-589 and a separate $570 additional fee; new addresses | High / Medium |
 | N-400 | New 01/30/26 edition (asks for social media usernames from the last 5 years); from 1/19/2027 only that edition. Part 10 and fee (full, reduced or waiver); reduced fee and waiver paper only; may file 90 days before meeting the residence requirement | Medium / Info |
+
+*Example (fictitious data).* Lucía Modelo's batch has an I-907 and an I-765 with category (c)(8). The pre-filing review flags, as high, "I-765 possibly not eligible for premium processing": premium processing for the I-765 only exists for OPT and STEM OPT, categories (c)(3)(A), (B) and (C). If the I-765 were (c)(3)(B), it would show the I-907 fee with the I-765 ($1,780) and the 30-business-day timeframe.
 
 **Filing instructions from uscis.gov**
 
